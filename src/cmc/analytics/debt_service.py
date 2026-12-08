@@ -36,7 +36,11 @@ def analyze(s: Statement, loan: LoanRequest) -> tuple[list[Metric], dict[str, fl
     interest = s.interest_expense if s.interest_expense is not None else (0.0 if e is not None else None)
     cf = None if e is None or tax is None else e - tax
     base_ds = None if interest is None else interest + pay
-    cons_ds = None if base_ds is None or s.bank_loans_short is None else base_ds + s.bank_loans_short
+    # an omitted line in a complete balance sheet means zero (the model skips empty rows)
+    short = s.bank_loans_short
+    if short is None and not s.abbreviated and s.liabilities is not None:
+        short = 0.0
+    cons_ds = None if base_ds is None or short is None else base_ds + short
     refs = [ref(s, "operating_profit"), ref(s, "depreciation"), ref(s, "income_tax"),
             ref(s, "interest_expense"), loan_ref]
 

@@ -182,3 +182,11 @@ def test_signal_zero_interest_is_ok_and_missing_vzz_unknown():
     sig = run_signals([s], dscr=None)
     for code in ("negative_ebitda", "low_interest_cover", "low_dscr", "revenue_drop", "losses_two_years"):
         assert sig[code].status == "unknown", code
+
+
+def test_conservative_dscr_treats_omitted_short_loans_as_zero_in_full_statement():
+    loan = LoanRequest(amount=5000, purpose="x", years=5, rate_pct=6.5)
+    _, sens = debt_service.analyze(stmt(bank_loans_short=None), loan)
+    assert sens["dscr_conservative"] == pytest.approx(sens["dscr_base"], abs=TOL)
+    _, sens = debt_service.analyze(stmt(bank_loans_short=None, abbreviated=True), loan)
+    assert sens["dscr_conservative"] is None
