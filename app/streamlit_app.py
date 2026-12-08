@@ -5,6 +5,7 @@ Run: uv run streamlit run app/streamlit_app.py
 from __future__ import annotations
 
 import csv
+import re
 from datetime import date
 
 import pandas as pd
@@ -321,7 +322,40 @@ with tab_analysis:
                 st.markdown("\n".join(f"- {w}" for w in a.data_warnings))
 
 with tab_memo:
-    st.info("Návrh credit memo a export do DOCX přibude ve fázi 4.")
+    a = st.session_state.get("analysis")
+    loan = st.session_state.get("loan")
+    if a is None:
+        st.info("Memo lze vygenerovat až po úspěšné analýze (záložka Analýza).")
+    else:
+        st.write("Memo napíše AI z hotových, spočítaných hodnot. Každé číslo se ověřuje proti podkladům; "
+                 "neověřená čísla jsou :orange-background[zvýrazněna].")
+        if st.button("Vygenerovat credit memo (placené volání AI)", type="primary"):
+            from cmc.memo import generate as memo_gen
+            llm.reset_usage()
+            with st.status("Generuji memo…", expanded=True) as status:
+                try:
+                    memo = memo_gen.generate(a, result, loan, progress=lambda m: status.write(m))
+                    st.session_state["memo"] = memo
+                    status.update(label="Memo vygenerováno", state="complete", expanded=False)
+                except Exception as exc:
+                    status.update(label="Generování selhalo", state="error")
+                    st.error(f"{type(exc).__name__}: {exc}")
+            st.session_state["usage"] = llm.usage.summary()
+        memo = st.session_state.get("memo")
+        if memo is not None and memo.out_dir and a.profile.ico in str(memo.out_dir):
+            v = memo.validation
+            c = st.columns(3)
+            c[0].metric("Čísel v textu", v["numbers"])
+            c[1].metric("Ověřeno", v["verified"])
+            c[2].metric("Neověřeno / věty bez zdroje", f"{v['unverified']} / {v['sentences_without_citation']}")
+            d1, d2 = st.columns(2)
+            d1.download_button("Stáhnout DOCX", (memo.out_dir / "memo.docx").read_bytes(),
+                               file_name=f"credit_memo_{a.profile.ico}.docx",
+                               mime="application/vnd.openxmlformats-officedocument.wordprocessingml.document")
+            d2.download_button("Stáhnout Markdown", memo.markdown.encode("utf-8"),
+                               file_name=f"credit_memo_{a.profile.ico}.md", mime="text/markdown")
+            st.markdown(re.sub(r"==([^=]+)==", r":orange-background[\1]", memo.markdown))
+            st.caption(f"Uloženo do `{memo.out_dir}`")
 
 with tab_run:
     u = st.session_state.get("usage") or {}
