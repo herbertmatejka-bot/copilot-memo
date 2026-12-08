@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="cs" class="ff ff-1">
+	<head><script type="text/javascript" src="./wicket/resource/org.apache.wicket.resource.JQueryResourceReference/jquery/jquery-1.11.1.min-ver-8101D596B2B8FA35FE3A634EA342D7C3.js"></script>
+
+		<title>Veřejný rejstřík a Sbírka listin - Ministerstvo spravedlnosti České republiky</title>
+
+		<link rel="shortcut icon" href="./resource/images/favicon.ico" type="image/x-icon">
+
+		<!--
+		<link rel="stylesheet" href="./style.css" type="text/css" />
+		 -->
+
+		<link rel="stylesheet" href="./resource/css/reset.css" media="screen">
+		<link rel="stylesheet" href="./resource/css/base.css" media="screen">
+		<link rel="stylesheet" href="./resource/css/layout.css" media="screen">
+		<link rel="stylesheet" href="./resource/css/drop-down-menu.css" media="screen">
+		<link rel="stylesheet" href="./resource/css/columns.css" media="screen">
+		<link rel="stylesheet" href="./resource/css/tables.css" media="screen">
+		<link rel="stylesheet" href="./resource/css/forms.css" media="screen">
+		<link rel="stylesheet" href="./resource/css/buttons.css" media="screen">
+		<link rel="stylesheet" href="./resource/css/messages.css" media="screen">
+		<link rel="stylesheet" href="./resource/css/icons.css" media="screen">
+		<link rel="stylesheet" href="./resource/css/typo.css" media="screen">
+		<link rel="stylesheet" href="./resource/css/search.css" media="screen">
+		<link rel="stylesheet" href="./resource/css/vypis.css" media="screen">
+		<link rel="stylesheet" href="./resource/css/tooltip.css" media="screen">
+		<link rel="stylesheet" href="./resource/css/ias.css" media="screen">
+		<link rel="stylesheet" href="./resource/css/ajax.css" media="screen">
+		<link rel="stylesheet" href="./resource/css/intform.css" media="screen">
+		<link rel="stylesheet" href="./resource/css/dynamic.css" media="screen">
+		<link rel="stylesheet" href="./resource/css/jquery-ui-1.8.17.custom.css" media="screen">
+
+		<link rel="stylesheet" href="./resource/css/print.css" media="print">
+
+		<script src="./resource/js/modernizr-latest.js"></script><!-- feature detection -->
+
+		<script>
+/*<![CDATA[*/
+
+			var APP = {
+				_ready : [],
+				_load : [],
+				run : function(fn,onload){var q=APP[onload?'_load':'_ready'];if(fn){if(q&&typeof q.push==='function'){q.push(fn);}else{fn();}}}
+			};
+		
+/*]]>*/
+</script>
+		<script>
+/*<![CDATA[*/
+
+			APP.Strings = {
+				invalidAjaxResponse : 'CHYBA - při zpracování požadavku došlo k interní chybě.'
+			};
+		
+/*]]>*/
+</script>
+
+		<script src="./resource/js/app-ias.js"></script>
+		<script src="./resource/js/app-tools.js"></script>
+		<script src="./resource/js/modules/drop-down-menu.js"></script>
+		<script src="./resource/js/modules/placeholder.js"></script>
+		<script src="./resource/js/modules/tooltip.js"></script>
+		<script src="./resource/js/modules/message-panel.js"></script>
+
+		<style type="text/css">
+/*<![CDATA[*/
+
+			/* CSS pre nove vypisy */
+			div.vr-hlavicka{font-weight:bold;}
+			.vr-child .vr-child div.vr-child {margin-left: 5mm}
+			.vr-child .vr-child div.vr-hlavicka {margin-left: 5mm}
+			.underline span {border-bottom: 1px solid black;}
+			.underline .nounderline {border-bottom-style: none}
+			.preformatted { white-space: pre-wrap; }
+			.iq_alert {
+				padding: 20px;
+				background-color: #f44336;
+				color: white;
+				text-align: center;
+			}
+		
+/*]]>*/
+</style>
+
+		<!--[if lte IE 6 ]>
+		<script src="./resource/js/supersleight-min.js"></script>
+		<![endif]-->
+		<style>
+/*<![CDATA[*/
+
+			@media print {
+				#chatbot {
+					display: none !important;
+				}
+			}
+		
+/*]]>*/
+</style>
+<script type="text/javascript" src="./wicket/resource/org.apache.wicket.ajax.AbstractDefaultAjaxBehavior/res/js/wicket-event-jquery.min-ver-7C4C4A31B92F211E7D61B1BF2BA81B39.js"></script>
+<script type="text/javascript" src="./wicket/resource/org.apache.wicket.ajax.AbstractDefaultAjaxBehavior/res/js/wicket-ajax-jquery.min-ver-116260811FE9679D5DDCC60F7AE641BD.js"></script>
+<meta http-equiv="X-UA-Compatible" content="IE=EmulateIE9" /><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><link rel="stylesheet" type="text/css" href="./wicket/resource/cz.corpus.isror.ui.internet.InternetBasePage/basepage-ver-F0FB650D42CA79C149B4023B5F69BE5C.css" />
+<script type="text/javascript" src="./wicket/resource/cz.corpus.grools.function.JavaScriptFunction/lib-ver-500AA971F6707ED2FBC2DECD679E5755.js"></script>
+<script type="text/javascript" src="./wicket/resource/cz.corpus.isror.ui.internet.analytics.GoogleAnalyticsJs/google-analytics.js"></script>
+</head>
+<body>
+	<div id="page">
+        <div class="iq_alert">
+			<span><strong>Nový portál pro obchodní rejstřík a evidenci sveřenských fondů, který běží v ověřovacím provozu, se aktuálně upravuje.</strong></span>
+		</div>
+		<div id="page-h" class="noprint">
+			<a id="logo" href="./vypis-sl-firma?-1.ILinkListener-htmlContainer-logo&amp;subjektId=949174"></a>
+			<hr class="hidden">
+		</div>
+		<div id="page-c">
+			<div id="frag-rejstrik-switchComp-wholebead">
+				
+	<div class="section">
+		<div class="vypis-h">
+			<div class="inner">
+				<h1>Sbírka listin</h1>
+				<h2>Strojírny Prostějov s.r.o.</h2>
+				<a class="vypis-print noprint" onclick="print(); return false;" href="#">Vytisknout</a>
+			</div>
+		</div>
+		<div class="section-c">
+			<div class="inner">
+				<p class="noprint">
+					
+				</p>
+				<table>
+					<colgroup>
+						<col width="200">
+						<col>
+					</colgroup>
+					<tbody>
+						
+	<tr>
+		<th class="title" colspan="2">Základní identifikační údaje</th>
+	</tr>
+	<tr class="subrow">
+		<th>Spisová značka:</th>
+		<td>
+<span style="white-space: nowrap;">C 140217 vedená u Krajského soudu v Brně</span>
+</td>
+	</tr>
+	<tr class="subrow">
+		<th>Obchodní jméno:</th>
+		<td>Strojírny Prostějov s.r.o.</td>
+	</tr>
+	<tr class="subrow" id="id1">
+		<th>Identifikační číslo:</th>
+		<td><span>
+	<span class="nowrap">055<span style="margin-left: 0.5em"></span>16<span style="margin-left: 0.5em"></span>269</span>
+</span> <span class="noprint">(viz <a href="./rejstrik-$firma?ico=5516269">obchodní rejstřík</a>)</span></td>
+	</tr>
+	<tr>
+		<th class="title" colspan="2">Adresa</th>
+	</tr>
+	<tr class="subrow">
+		<th>Sídlo společnosti:</th>
+		<td id="id2">
+	<div>
+	<span>
+		<span>Kojetínská 3700/5, 796 01  Prostějov</span>
+		
+	</span>
+	
+	
+	
+	
+</div>
+</td>
+	</tr>
+
+					</tbody>
+				</table>
+			</div>
+		</div>
+	</div>
+	<hr class="print">
+
+				
+	
+	<div class="section">
+		<div class="section-h noprint">
+			<div class="inner">
+				<h2>Přehled listin</h2>
+			</div>
+		</div>
+
+		<div class="section-c">
+			<div class="inner">
+				<div id="id3">
+  
+</div>
+				<table class="list">
+					<colgroup>
+						<col>
+						<col>
+						<col width="120">
+						<col width="120">
+						<col width="120">
+						<col width="30">
+						<col width="30">
+					</colgroup>
+					<thead>
+						<tr>
+							<th>Číslo listiny</th>
+							<th>Typ listiny</th>
+							<th>Vznik listiny</th>
+							<th>Došlo na soud</th>
+							<th>Založeno do SL</th>
+							<th colspan="2">Stránek</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td><a href="./vypis-sl-detail?dokument=88133077&amp;subjektId=949174&amp;spis=1403435"><span>C&nbsp;140217/SL18/KSBR</span></a></td>
+							<td><span>
+	<span class="symbol">ostatní</span>
+</span> <span>rozhodnutí jediného společníka</span></td>
+							<td>25.8.2025</td>
+							<td>27.8.2025</td>
+							<td>12.9.2025</td>
+							<td class="center">2</td>
+							<td class="center"><span class="i-16 hint i-document" title="Dokument byl digitalizován." alt="Dokument byl digitalizován.">&nbsp;</span></td>
+						</tr><tr>
+							<td><a href="./vypis-sl-detail?dokument=87344310&amp;subjektId=949174&amp;spis=1403435"><span>C&nbsp;140217/SL17/KSBR</span></a></td>
+							<td><span>
+	<span class="symbol">účetní závěrka [2024]</span>
+</span> <span> - předána prostřednictvím správce daně z příjmů k 06.07.2025</span></td>
+							<td>6.7.2025</td>
+							<td>15.7.2025</td>
+							<td>15.7.2025</td>
+							<td class="center"></td>
+							<td class="center"><span class="i-16 hint i-document" title="Dokument byl digitalizován." alt="Dokument byl digitalizován.">&nbsp;</span></td>
+						</tr><tr>
+							<td><a href="./vypis-sl-detail?dokument=86756939&amp;subjektId=949174&amp;spis=1403435"><span>C&nbsp;140217/SL13/KSBR</span></a></td>
+							<td><span>
+	<span class="symbol">ostatní</span>
+</span> <span>rozhodnutí jedin. společníka</span></td>
+							<td>16.5.2025</td>
+							<td>29.5.2025</td>
+							<td>6.6.2025</td>
+							<td class="center">2</td>
+							<td class="center"><span class="i-16 hint i-document" title="Dokument byl digitalizován." alt="Dokument byl digitalizován.">&nbsp;</span></td>
+						</tr><tr>
+							<td><a href="./vypis-sl-detail?dokument=81749416&amp;subjektId=949174&amp;spis=1403435"><span>C&nbsp;67866/SL12/KSOS</span></a></td>
+							<td><span>
+	<span class="symbol">notářský zápis [NZ 417/2024]</span>
+</span> <span>zakladatelská listina v projektu fúze</span></td>
+							<td>31.5.2024</td>
+							<td></td>
+							<td>1.6.2024</td>
+							<td class="center">28</td>
+							<td class="center"><span class="i-16 hint i-document" title="Dokument byl digitalizován." alt="Dokument byl digitalizován.">&nbsp;</span></td>
+						</tr><tr>
+							<td><a href="./vypis-sl-detail?dokument=81590430&amp;subjektId=949174&amp;spis=1403435"><span>C&nbsp;67866/SL11/KSOS</span></a></td>
+							<td><span>
+	<span class="symbol">účetní závěrka [2023]</span>
+</span> <span> - předána prostřednictvím správce daně z příjmů k 22.05.2024</span></td>
+							<td>22.5.2024</td>
+							<td>22.5.2024</td>
+							<td>22.5.2024</td>
+							<td class="center"></td>
+							<td class="center"><span class="i-16 hint i-document" title="Dokument byl digitalizován." alt="Dokument byl digitalizován.">&nbsp;</span></td>
+						</tr><tr>
+							<td><a href="./vypis-sl-detail?dokument=81223852&amp;subjektId=949174&amp;spis=1403435"><span>C&nbsp;67866/SL10/KSOS</span></a></td>
+							<td><span>
+	<span class="symbol">projekt fúze</span>
+</span> <span></span></td>
+							<td>26.4.2024</td>
+							<td>26.4.2024</td>
+							<td>29.4.2024</td>
+							<td class="center">12</td>
+							<td class="center"><span class="i-16 hint i-document" title="Dokument byl digitalizován." alt="Dokument byl digitalizován.">&nbsp;</span></td>
+						</tr><tr>
+							<td><a href="./vypis-sl-detail?dokument=80889915&amp;subjektId=949174&amp;spis=1403435"><span>C&nbsp;67866/SL9/KSOS</span></a></td>
+							<td><span>
+	<span class="symbol">účetní závěrka [2021]</span>
+</span> <span></span></td>
+							<td></td>
+							<td>5.4.2024</td>
+							<td>9.4.2024</td>
+							<td class="center">2</td>
+							<td class="center"><span class="i-16 hint i-document" title="Dokument byl digitalizován." alt="Dokument byl digitalizován.">&nbsp;</span></td>
+						</tr><tr>
+							<td><a href="./vypis-sl-detail?dokument=76976137&amp;subjektId=949174&amp;spis=1403435"><span>C&nbsp;67866/SL8/KSOS</span></a></td>
+							<td><span>
+	<span class="symbol">účetní závěrka [2022]</span>
+</span> <span> - předána prostřednictvím správce daně z příjmů k 24.05.2023</span></td>
+							<td>24.5.2023</td>
+							<td>24.5.2023</td>
+							<td>1.6.2023</td>
+							<td class="center"></td>
+							<td class="center"><span class="i-16 hint i-document" title="Dokument byl digitalizován." alt="Dokument byl digitalizován.">&nbsp;</span></td>
+						</tr><tr>
+							<td><a href="./vypis-sl-detail?dokument=72194017&amp;subjektId=949174&amp;spis=1403435"><span>C&nbsp;67866/SL7/KSOS</span></a></td>
+							<td><span>
+	<span class="symbol">účetní závěrka [2020]</span>
+</span> <span></span></td>
+							<td></td>
+							<td>17.6.2022</td>
+							<td>20.6.2022</td>
+							<td class="center">4</td>
+							<td class="center"><span class="i-16 hint i-document" title="Dokument byl digitalizován." alt="Dokument byl digitalizován.">&nbsp;</span></td>
+						</tr><tr>
+							<td><a href="./vypis-sl-detail?dokument=72194014&amp;subjektId=949174&amp;spis=1403435"><span>C&nbsp;67866/SL6/KSOS</span></a></td>
+							<td><span>
+	<span class="symbol">účetní závěrka [2019]</span>
+</span> <span></span></td>
+							<td></td>
+							<td>17.6.2022</td>
+							<td>20.6.2022</td>
+							<td class="center">5</td>
+							<td class="center"><span class="i-16 hint i-document" title="Dokument byl digitalizován." alt="Dokument byl digitalizován.">&nbsp;</span></td>
+						</tr><tr>
+							<td><a href="./vypis-sl-detail?dokument=59411947&amp;subjektId=949174&amp;spis=1403435"><span>C&nbsp;67866/SL5/KSOS</span></a></td>
+							<td><span>
+	<span class="symbol">účetní závěrka [2018]</span>
+</span> <span>vč. přílohy</span></td>
+							<td></td>
+							<td>8.9.2019</td>
+							<td>22.10.2019</td>
+							<td class="center">3</td>
+							<td class="center"><span class="i-16 hint i-document" title="Dokument byl digitalizován." alt="Dokument byl digitalizován.">&nbsp;</span></td>
+						</tr><tr>
+							<td><a href="./vypis-sl-detail?dokument=59412017&amp;subjektId=949174&amp;spis=1403435"><span>C&nbsp;67866/SL4/KSOS</span></a></td>
+							<td><span>
+	<span class="symbol">účetní závěrka [2017]</span>
+</span> <span>vč. přílohy</span></td>
+							<td></td>
+							<td>8.9.2019</td>
+							<td>22.10.2019</td>
+							<td class="center">3</td>
+							<td class="center"><span class="i-16 hint i-document" title="Dokument byl digitalizován." alt="Dokument byl digitalizován.">&nbsp;</span></td>
+						</tr><tr>
+							<td><a href="./vypis-sl-detail?dokument=59239963&amp;subjektId=949174&amp;spis=1403435"><span>C&nbsp;67866/SL3/KSOS</span></a></td>
+							<td><span>
+	<span class="symbol">účetní závěrka [2016]</span>
+</span> <span>Příloha</span></td>
+							<td></td>
+							<td>26.8.2019</td>
+							<td>8.10.2019</td>
+							<td class="center">2</td>
+							<td class="center"><span class="i-16 hint i-document" title="Dokument byl digitalizován." alt="Dokument byl digitalizován.">&nbsp;</span></td>
+						</tr><tr>
+							<td><a href="./vypis-sl-detail?dokument=59239962&amp;subjektId=949174&amp;spis=1403435"><span>C&nbsp;67866/SL2/KSOS</span></a></td>
+							<td><span>
+	<span class="symbol">účetní závěrka [2016]</span>
+</span> <span>Rozvaha,  VZZ</span></td>
+							<td></td>
+							<td>26.8.2019</td>
+							<td>8.10.2019</td>
+							<td class="center">3</td>
+							<td class="center"><span class="i-16 hint i-document" title="Dokument byl digitalizován." alt="Dokument byl digitalizován.">&nbsp;</span></td>
+						</tr><tr>
+							<td><a href="./vypis-sl-detail?dokument=45934140&amp;subjektId=949174&amp;spis=1403435"><span>C&nbsp;67866/SL1/KSOS</span></a></td>
+							<td><span>
+	<span class="symbol">notářský zápis [Nz 836/2016]</span>
+</span> <span></span></td>
+							<td>12.10.2016</td>
+							<td></td>
+							<td>31.10.2016</td>
+							<td class="center">5</td>
+							<td class="center"><span class="i-16 hint i-document" title="Dokument byl digitalizován." alt="Dokument byl digitalizován.">&nbsp;</span></td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+		</div>
+	</div>
+
+	
+
+			</div>
+		</div>
+		<div id="page-f" class="noprint">
+			<div id="page-f-links">
+				<ul class="links1">
+					<li><a href="./soudy">Rejstříkové soudy</a></li>
+					<li><a href="https://or.justice.cz/ias/ui/rejstrik">Obchodní rejstřík</a></li>
+					<li><a href="http://upadci.justice.cz/">Evidence úpadců</a></li>
+					<li><a href="https://isir.justice.cz/isir/common/index.do">Insolvenční rejstřík</a></li>
+					<li><a href="https://esf.justice.cz/ias/isesf/rejstrik">Svěřenské fondy</a></li>
+					<li><a href="https://esm.justice.cz/ias/issm/rejstrik">Skuteční majitelé</a></li>
+				</ul>
+				<ul class="links2">
+					<li><a href="./napoveda">Jak na to?</a></li>
+					<li><a href="./rejstrik-$firma">Veřejný rejstřík podle subjektů</a></li>
+					<li><a href="./rejstrik-$spolecnici">Veřejný rejstřík podle právnických osob v angažmá</a></li>
+					<li><a href="./rejstrik-$osoba">Veřejný rejstřík podle fyzických osob v angažmá</a></li>
+					<li><a href="http://www.businessinfo.cz/cs/clanky/obchodni-spolecnosti-zalozeni-vznik-opu-13164.html">Průvodce: Jak založit firmu / společnost</a></li>
+					<li><a href="http://www.komora.cz/hk-cr/inmp/lang_1/Default.aspx">Informační místa pro podnikatele</a></li>
+					<li><a href="./podani">Podání do veřejného rejstříku</a></li>
+					<li><a href="./vzorsmlouvy">Vzor společenské smlouvy pro založení s. r. o.</a></li>
+				</ul>
+				<ul class="links3">
+
+					<li><a href="./zr">Automatické aktualizace ze základních registrů</a></li>
+					<li><a href="./evypisy">Co s elektronickým výpisem</a></li>
+					<li><a href="http://www.businessinfo.cz/">Portál pro podnikatele: BusinessInfo.cz</a></li>
+					<li><a href="./podminky">Podmínky provozu</a></li>
+					<li><a href="/ias/ui/download/Informace_GDPR_ISVR-2.pdf">Ochrana osobních údajů</a></li>
+					<li><a href="./podpora">Technická podpora</a></li>
+				</ul>
+			</div>
+			<span id="footer-logo"></span>
+			<p class="center">
+				&copy; Ministerstvo spravedlnosti České republiky<br>
+				Verze aplikace: <span>15.9.2</span>
+			</p>
+		</div>
+	</div>
+	<script charset="utf-8" defer="" src="https://chatbot-mspcr-storage.predu.sk/52f8e636-2b74-42f6-a8c1-33e3f5e9e8c4/webchat/integration-script.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+# Thresholds, scorecard and runtime settings. Code reads these; never hardcode them.
+signals:
+  negative_equity:        {severity: high,   rule: "equity < 0"}
+  losses_two_years:       {severity: high,   rule: "net_profit < 0 in last 2 years"}
+  revenue_drop:           {severity: medium, threshold: -0.20}
+  high_leverage:          {severity: medium, threshold: 4.0}     # čistý dluh / EBITDA
+  low_interest_cover:     {severity: medium, threshold: 2.0}
+  low_dscr:               {severity: high,   threshold: 1.2}
+  low_current_ratio:      {severity: low,    threshold: 1.0}
+  negative_ebitda:        {severity: high}
+  insolvency:             {severity: high}                        # ISIR, jakékoli řízení za 5 let
+  late_or_missing_filing: {severity: medium, months_after_year_end: 12}
+  young_company:          {severity: low,    years: 2}
+  audit_qualification:    {severity: high}                        # výhrada / going concern
+  identity_check_failed:  {severity: low}                         # kvalita dat
+scorecard:
+  in05_points: {above_1_6: 0, grey: 2, below_0_9: 4, unknown: 2}
+  severity_points: {high: 3, medium: 2, low: 1}
+  grades: {A: [0, 1], B: [2, 3], C: [4, 5], D: [6, 8], E: [9, 999]}
+  force_E_if: [insolvency]
+covenants:
+  max_net_debt_ebitda: {headroom: 1.0, cap: 4.5}
+  min_dscr: 1.2
+  reporting: "roční účetní závěrka do 6 měsíců, pololetní výkazy do 3 měsíců"
+
+http:
+  timeout_s: 30
+  max_retries: 3
+  min_interval_s:          # per-host politeness delay
+    or.justice.cz: 1.0
+    isir.justice.cz: 1.0
+    ares.gov.cz: 0.2
+
+llm:
+  max_tokens: 16000
+  # USD per 1M tokens (Anthropic list prices, checked 2026-12-08)
+  pricing_usd_per_mtok:
+    claude-sonnet-5-5: {input: 2.0, output: 10.0, cache_read: 0.10}
+    claude-opus-5-5:   {input: 4.0, output: 20.0, cache_read: 0.20}
+    claude-haiku-5-5:  {input: 0.10, output: 0.50, cache_read: 0.01}
