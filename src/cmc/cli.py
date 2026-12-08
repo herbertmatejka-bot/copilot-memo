@@ -36,7 +36,7 @@ def main(argv: list[str] | None = None) -> int:
     r.add_argument("--amount", type=float, required=True, help="částka úvěru v tis. Kč")
     r.add_argument("--purpose", default="provozní úvěr")
     r.add_argument("--years", type=int, required=True, help="splatnost v letech")
-    r.add_argument("--rate", type=float, required=True, help="úroková sazba v % p. a.")
+    r.add_argument("--rate", type=float, required=True, help="úroková sazba v %% p. a.")
     r.add_argument("--pdf", action="append", default=[], help="ručně dodaná závěrka (lze opakovat)")
     r.add_argument("--no-registry", action="store_true", help="nestahovat ze Sbírky listin (jen --pdf / cache)")
     r.add_argument("--statement-years", type=int, default=3)
