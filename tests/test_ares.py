@@ -70,3 +70,9 @@ def test_parse_profile_without_vr():
 def test_not_found_payload_detected():
     assert ares.is_not_found(load("notfound.json"))
     assert not ares.is_not_found(load("05516269_basic.json"))
+
+
+def test_primary_nace_from_res():
+    p = ares.parse_profile(load("05516269_basic.json"), load("05516269_vr.json"), load("05516269_res.json"))
+    assert p.nace_primary == "28920"
+    assert ares.parse_primary_nace(None) is None

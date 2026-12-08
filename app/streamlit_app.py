@@ -11,6 +11,7 @@ import pandas as pd
 import streamlit as st
 
 from cmc import config, llm, pipeline
+from cmc.analytics import in05 as in05_mod, metrics as metrics_mod, scorecard, signals as signals_mod
 from cmc.extraction.fields import FIELDS
 from cmc.models import LoanRequest
 
@@ -80,9 +81,11 @@ if submitted:
         )
         status.update(label="Data načtena" if not result.errors else "Načteno s chybami",
                       state="complete" if not result.errors else "error", expanded=False)
+    loan_req = LoanRequest(amount=amount, purpose=purpose, years=int(years_loan), rate_pct=rate)
     st.session_state["result"] = result
+    st.session_state["analysis"] = pipeline.analyze(result, loan_req)
     st.session_state["usage"] = llm.usage.summary()
-    st.session_state["loan"] = LoanRequest(amount=amount, purpose=purpose, years=int(years_loan), rate_pct=rate)
+    st.session_state["loan"] = loan_req
 
 result: pipeline.DataResult | None = st.session_state.get("result")
 
@@ -228,12 +231,94 @@ with tab_data:
             for w in result.warnings:
                 st.markdown(f"- {w}")
 
+def fmt_metric(value: float | None, unit: str) -> str:
+    if value is None:
+        return "—"
+    if unit == "%":
+        return fmt_num(value, 1) + " %"
+    if unit == "x":
+        return fmt_num(value, 2) + "x"
+    if unit == "dny":
+        return fmt_num(value, 0) + " dní"
+    if unit == "index":
+        return fmt_num(value, 2)
+    return fmt_num(value, 0)
+
+
+STATUS_ICON = {"triggered": "🔴 spuštěn", "ok": "🟢 v pořádku", "unknown": "⚪ neověřeno"}
+SEVERITY = {"high": "vysoká", "medium": "střední", "low": "nízká"}
+GRADE_COLOR = {"A": "green", "B": "green", "C": "orange", "D": "red", "E": "red"}
+
 with tab_analysis:
-    st.info("Finanční analýza (ukazatele, IN05, DSCR, rizikové signály, stupeň A–E) přibude ve fázi 3.")
+    a = st.session_state.get("analysis")
     loan: LoanRequest | None = st.session_state.get("loan")
-    if loan:
-        st.write(f"Zadaný úvěr: {fmt_num(loan.amount)} tis. Kč, {loan.purpose}, {loan.years} let, "
-                 f"{fmt_num(loan.rate_pct, 2)} % p. a. [Vstup analytika]")
+    if a is None:
+        st.info("Analýzu nelze provést – nejsou k dispozici vytěžené výkazy. "
+                "Zkontrolujte záložku Data (extrakce, ruční nahrání PDF).")
+    else:
+        last_year = a.statements[0].year
+        rec = scorecard.RECOMMENDATION[a.grade]
+        c = st.columns(4)
+        c[0].markdown(f"### Stupeň rizika: :{GRADE_COLOR[a.grade]}[{a.grade}]")
+        c[0].caption(f"{a.score_points} bodů · doporučení: **{rec}**")
+        z = in05_mod.zone(a.in05)
+        c[1].metric(f"IN05 ({last_year})", fmt_metric(a.in05, "index"),
+                    help="Neumaierová, Neumaier (2005). Zóny: > 1,6 tvorba hodnoty, 0,9–1,6 šedá zóna, < 0,9 ohrožení.")
+        c[1].caption(in05_mod.ZONE_LABELS.get(z, "nelze spočítat"))
+        c[2].metric("Pro forma DSCR", fmt_metric(a.sensitivity.get("dscr_base"), "x"))
+        c[2].caption("konzervativně " + fmt_metric(a.sensitivity.get("dscr_conservative"), "x"))
+        ann = metrics_mod.get(a.metrics, "annuity_annual")
+        c[3].metric("Roční splátka nového úvěru", fmt_metric(ann.value if ann else None, "tis. Kč") + " tis. Kč")
+        if loan:
+            c[3].caption(f"{fmt_num(loan.amount)} tis. Kč, {loan.years} let, {fmt_num(loan.rate_pct, 2)} % p. a.")
+
+        _, _, breakdown = scorecard.score(a.in05, a.signals)
+        st.caption("Body: " + ", ".join(
+            f"{'IN05' if k == 'in05' else signals_mod.LABELS.get(k, k)} {v}" for k, v in breakdown.items()))
+
+        st.subheader("Rizikové signály")
+        order = {"triggered": 0, "unknown": 1, "ok": 2}
+        rows = [{"Stav": STATUS_ICON[s_.status], "Signál": signals_mod.LABELS.get(s_.code, s_.code),
+                 "Závažnost": SEVERITY[s_.severity], "Zdůvodnění": s_.evidence}
+                for s_ in sorted(a.signals, key=lambda x: (order[x.status], x.severity != "high"))]
+        st.dataframe(pd.DataFrame(rows), hide_index=True, width="stretch")
+
+        st.subheader("Finanční ukazatele")
+        years = [s_.year for s_ in a.statements]
+        names = list(metrics_mod.LABELS) + ["in05"]
+        rows = []
+        for n in names:
+            row = {"Ukazatel": metrics_mod.LABELS.get(n, "IN05")}
+            unit = "index"
+            for y in years:
+                m = metrics_mod.get(a.metrics, n, y)
+                unit = m.unit if m else unit
+                row[str(y)] = fmt_metric(m.value if m else None, unit)
+            m_last = metrics_mod.get(a.metrics, n, last_year)
+            row["Obor (MPO)"] = fmt_metric(m_last.benchmark, unit) if m_last and m_last.benchmark is not None else "—"
+            row["Vzorec"] = m_last.formula if m_last else ""
+            rows.append(row)
+        st.dataframe(pd.DataFrame(rows), hide_index=True, width="stretch", height=38 * (len(rows) + 1))
+        if all(m.benchmark is None for m in a.metrics):
+            st.caption("Oborové srovnání: data MPO zatím nejsou doplněna v `data/benchmarks/mpo_nace2.csv`.")
+
+        st.subheader("Dluhová služba a citlivost")
+        sens_labels = {"dscr_base": "Základní scénář", "dscr_conservative": "Konzervativní (+ krátkodobé úvěry)",
+                       "dscr_ebitda_minus_10": "EBITDA −10 %", "dscr_ebitda_minus_20": "EBITDA −20 %",
+                       "dscr_rate_plus_2": "Sazba +2 p. b."}
+        st.dataframe(pd.DataFrame([{"Scénář": sens_labels[k], "DSCR": fmt_metric(v, "x"),
+                                    "Splňuje 1,2x": "—" if v is None else ("✅" if v >= 1.2 else "❌")}
+                                   for k, v in a.sensitivity.items()]), hide_index=True, width="stretch")
+        st.caption("Předpoklad: splátky jistiny stávajících úvěrů z výkazů neznáme. Základní DSCR počítá "
+                   "s vykázanými úroky a anuitou nového úvěru; konzervativní varianta navíc se splacením "
+                   "krátkodobých bankovních úvěrů do 1 roku.")
+
+        st.subheader("Navržené kovenanty")
+        st.markdown("\n".join(f"- {c_}" for c_ in a.covenants))
+
+        if a.data_warnings:
+            with st.expander(f"Upozornění k datům ({len(a.data_warnings)})"):
+                st.markdown("\n".join(f"- {w}" for w in a.data_warnings))
 
 with tab_memo:
     st.info("Návrh credit memo a export do DOCX přibude ve fázi 4.")

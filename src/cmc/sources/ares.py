@@ -3,6 +3,7 @@
 Endpoints (verified 2026-12-08):
   basic:  GET {BASE}/ekonomicke-subjekty/{ico}      – name, legal form, address, NACE, founding date
   VR:     GET {BASE}/ekonomicke-subjekty-vr/{ico}   – commercial-register record incl. statutory bodies
+  RES:    GET {BASE}/ekonomicke-subjekty-res/{ico}  – statistical register: primary NACE, staff category
 Unknown IČO returns HTTP 404 with {"kod": "NENALEZENO", ...}.
 """
 from __future__ import annotations
@@ -111,7 +112,17 @@ def parse_statutory(vr: dict[str, Any]) -> tuple[list[str], str | None]:
     return labels, rec.get("stavSubjektu")
 
 
-def parse_profile(basic: dict[str, Any], vr: dict[str, Any] | None) -> CompanyProfile:
+def parse_primary_nace(res: dict[str, Any] | None) -> str | None:
+    records = (res or {}).get("zaznamy") or []
+    if not records:
+        return None
+    rec = next((r for r in records if r.get("primarniZaznam")), records[0])
+    code = rec.get("czNacePrevazujici2008") or rec.get("czNacePrevazujici")
+    return code if code and code.isdigit() else None
+
+
+def parse_profile(basic: dict[str, Any], vr: dict[str, Any] | None,
+                  res: dict[str, Any] | None = None) -> CompanyProfile:
     code = basic.get("pravniForma") or ""
     founded = basic.get("datumVzniku")
     nace: list[str] = []
@@ -126,6 +137,7 @@ def parse_profile(basic: dict[str, Any], vr: dict[str, Any] | None) -> CompanyPr
         founded=date.fromisoformat(founded) if founded else None,
         address=(basic.get("sidlo") or {}).get("textovaAdresa", ""),
         nace=nace,
+        nace_primary=parse_primary_nace(res),
         statutory=statutory,
         status=status,
     )
@@ -149,16 +161,21 @@ def fetch_raw(ico: str, *, refresh: bool = False) -> dict[str, Any]:
         raise InvalidIco(f"Neplatné IČO: {ico!r}")
     path = config.company_cache_dir(ico) / "ares.json"
     if path.exists() and not refresh:
-        return json.loads(path.read_text(encoding="utf-8"))
+        raw = json.loads(path.read_text(encoding="utf-8"))
+        if "res" not in raw:  # caches from before RES was used
+            raw["res"] = _get_json(f"{BASE}/ekonomicke-subjekty-res/{ico}")
+            path.write_text(json.dumps(raw, ensure_ascii=False), encoding="utf-8")
+        return raw
     basic = _get_json(f"{BASE}/ekonomicke-subjekty/{ico}")
     if basic is None or is_not_found(basic):
         raise CompanyNotFound(f"IČO {ico} nebylo v ARES nalezeno")
     vr = _get_json(f"{BASE}/ekonomicke-subjekty-vr/{ico}")
-    raw = {"basic": basic, "vr": vr}
+    res = _get_json(f"{BASE}/ekonomicke-subjekty-res/{ico}")
+    raw = {"basic": basic, "vr": vr, "res": res}
     path.write_text(json.dumps(raw, ensure_ascii=False), encoding="utf-8")
     return raw
 
 
 def get_profile(ico: str, *, refresh: bool = False) -> CompanyProfile:
     raw = fetch_raw(ico, refresh=refresh)
-    return parse_profile(raw["basic"], raw["vr"])
+    return parse_profile(raw["basic"], raw["vr"], raw.get("res"))

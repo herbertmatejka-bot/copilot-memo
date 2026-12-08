@@ -15,7 +15,9 @@ from typing import Callable
 from cmc import config, llm
 from cmc.extraction import checks, llm_extract, xml_statements
 from cmc.extraction.checks import CheckReport
-from cmc.models import CompanyProfile, FilingDocument, IsirResult, Statement
+from cmc.analytics import benchmarks, covenants, debt_service, in05, metrics, scorecard, signals
+from cmc.models import (AnalysisResult, CompanyProfile, FilingDocument, IsirResult, LoanRequest,
+                        Statement)
 from cmc.sources import ares, isir, sbirka_listin as sl
 
 log = logging.getLogger(__name__)
@@ -142,6 +144,43 @@ def gather(ico: str, *, years: int = 3, uploads: list[tuple[str, bytes]] | None 
         llm_extract.save_statements(ico, res.statements)
     progress("Hotovo")
     return res
+
+
+def analyze(data: DataResult, loan: LoanRequest, *, nace2: str | None = None,
+            audit: dict | None = None) -> AnalysisResult | None:
+    """Phase 3: metrics, IN05, debt service, benchmarks, signals, grade. None if no statements."""
+    if data.profile is None or not data.statements:
+        return None
+    stmts = sorted(data.statements, key=lambda s: s.year, reverse=True)
+    last = stmts[0]
+    nace2 = nace2 or (data.profile.nace_primary or "")[:2] or None
+    ms = metrics.compute_metrics(stmts)
+    in05_by_year = [in05.compute(s) for s in stmts]
+    ds_metrics, sensitivity = debt_service.analyze(last, loan)
+    all_metrics = benchmarks.apply(ms + in05_by_year + ds_metrics, nace2)
+    in05_last = in05_by_year[0]
+    sigs = signals.evaluate(statements=stmts, metrics=all_metrics, in05=in05_last,
+                            dscr=sensitivity["dscr_base"], profile=data.profile, isir=data.isir,
+                            documents=data.all_documents, checks=data.checks, audit=audit)
+    points, grade, _ = scorecard.score(in05_last.value, sigs)
+    nd_e = metrics.get(all_metrics, "net_debt_ebitda", last.year)
+    warnings = list(data.warnings)
+    for c in data.checks:
+        warnings += [f"{c.year}: {f}" for f in c.failures]
+    unknown = [signals.LABELS[s.code] for s in sigs if s.status == "unknown"]
+    if unknown:
+        warnings.append(f"Neověřené signály ({len(unknown)}): " + ", ".join(unknown))
+    if last.abbreviated:
+        warnings.append(f"Výkazy za rok {last.year} jsou ve zkráceném rozsahu nebo bez VZZ – "
+                        "ukazatele z VZZ nejsou k dispozici")
+    if not nace2:
+        warnings.append("Převažující NACE není známo – srovnání s oborem nedostupné")
+    return AnalysisResult(
+        profile=data.profile, statements=stmts, metrics=all_metrics, signals=sigs,
+        in05=in05_last.value, grade=grade, score_points=points,
+        covenants=covenants.propose(nd_e.value if nd_e else None),
+        sensitivity=sensitivity, data_warnings=warnings,
+    )
 
 
 def usage_summary() -> dict:

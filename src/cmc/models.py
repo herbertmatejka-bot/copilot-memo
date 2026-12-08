@@ -25,6 +25,7 @@ class CompanyProfile(BaseModel):
     founded: date | None = None
     address: str
     nace: list[str] = Field(default_factory=list)
+    nace_primary: str | None = None  # převažující činnost (ARES/RES), used for benchmarks
     statutory: list[str] = Field(default_factory=list)  # "jméno – funkce"
     status: str | None = None  # e.g. "AKTIVNI" (from the commercial register)
 
