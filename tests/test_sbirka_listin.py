@@ -24,6 +24,7 @@ def test_subject_id_from_search():
     ("účetní závěrka , zpráva auditora r. 2009", [2009]),
     ("účetní závěrka , zpráva auditora r.2007", [2007]),
     ("účetní závěrka 2010 příloha+cash flow", [2010]),
+    ("účetní závěrka , zpráva auditora r.2006 B 2033", [2006]),
     ("notářský zápis [NZ 417/2024] zakladatelská listina", []),
     ("ostatní rozhodnutí jediného společníka", []),
 ])
@@ -80,3 +81,28 @@ def test_detail_files_single_pdf():
     files = sl.parse_detail_files(read("sl_detail_89522237.html"))
     assert len(files) == 1
     assert files[0].pages == 67 and files[0].name.endswith(".pdf")
+
+
+def _doc(doc_type, filed):
+    from cmc.models import FilingDocument
+    return FilingDocument(number="X", doc_type=doc_type, years=sl.parse_years(doc_type),
+                          filed_on=filed, detail_url="u", is_financial=sl.is_financial_type(doc_type))
+
+
+def test_pick_skips_opening_balance_sheet():
+    docs = [_doc("účetní závěrka [2026] zahajovací rozvaha", date(2026, 12, 1)),
+            _doc("účetní závěrka [2025] , výroční zpráva [2025]", date(2026, 7, 1))]
+    assert [d.years for d in sl.pick_financial_statements(docs)] == [[2025]]
+
+
+def test_pick_prefers_individual_over_consolidated():
+    docs = [_doc("účetní závěrka [2025] , výroční zpráva [2025] konsolidovaná", date(2026, 7, 8)),
+            _doc("účetní závěrka [2025]", date(2026, 6, 1))]
+    picked = sl.pick_financial_statements(docs)
+    assert len(picked) == 1 and "konsolid" not in picked[0].doc_type
+
+
+def test_unnamed_file_has_empty_name():
+    html = '<table><tr><td><a href="/ias/content/download?id=abc">(603 kB, počet stran: 25)</a></td></tr></table>'
+    f = sl.parse_detail_files(html)[0]
+    assert f.name == "" and f.size_kb == 603 and f.pages == 25

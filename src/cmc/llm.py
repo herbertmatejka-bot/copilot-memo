@@ -14,6 +14,7 @@ import base64
 import hashlib
 import json
 import logging
+import os
 import time
 from dataclasses import asdict, dataclass, field
 from pathlib import Path
@@ -36,11 +37,25 @@ class LLMError(RuntimeError):
 
 
 def client() -> anthropic.Anthropic:
+    """Anthropic SDK client, pointed either at Anthropic or at OpenRouter's Messages endpoint."""
     global _client
     if _client is None:
         # SDK retries 408/409/429/5xx and connection errors; 3 attempts total like the rest.
-        _client = anthropic.Anthropic(max_retries=2, timeout=600.0)
+        if config.provider() == "openrouter":
+            key = os.getenv("OPENROUTER_API_KEY", "").strip()
+            if not key:
+                raise LLMError("Chybí OPENROUTER_API_KEY v .env")
+            # OpenRouter expects "Authorization: Bearer <key>" -> auth_token, not api_key
+            _client = anthropic.Anthropic(base_url=config.OPENROUTER_BASE_URL, auth_token=key,
+                                          api_key=None, max_retries=2, timeout=600.0)
+        else:
+            _client = anthropic.Anthropic(max_retries=2, timeout=600.0)
     return _client
+
+
+def _price_key(model: str) -> str:
+    """'anthropic/claude-sonnet-5.5' (OpenRouter) -> 'claude-sonnet-5-5'."""
+    return model.split("/", 1)[-1].replace(".", "-")
 
 
 # --- Usage / cost tracking -------------------------------------------------------------------
@@ -65,6 +80,7 @@ class UsageLog:
 
     def summary(self) -> dict[str, Any]:
         return {
+            "provider": config.provider(),
             "model": config.model_name(),
             "prompt_versions": dict(self.prompts),
             "calls": [asdict(c) for c in self.calls],
@@ -83,7 +99,7 @@ def reset_usage() -> None:
 
 
 def cost_usd(model: str, input_tokens: int, output_tokens: int, cache_read_tokens: int = 0) -> float:
-    prices = config.rules()["llm"]["pricing_usd_per_mtok"].get(model)
+    prices = config.rules()["llm"]["pricing_usd_per_mtok"].get(_price_key(model))
     if prices is None:
         log.warning("No pricing for model %s; cost recorded as 0", model)
         return 0.0

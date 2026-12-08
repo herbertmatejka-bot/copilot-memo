@@ -30,7 +30,9 @@ Pipeline: `ARES + Sbírka listin + ISIR` → `extrakce výkazů (LLM)` → `anal
 
 - Python 3.12, `uv` (nebo `pip` + `requirements.txt`), Pydantic v2, httpx, BeautifulSoup4, pandas,
   anthropic SDK, Streamlit, python-docx, pytest, python-dotenv, PyYAML.
-- Model: `claude-sonnet-5-5`, nastavitelný přes `CMC_MODEL` v `.env`. API klíč v `ANTHROPIC_API_KEY`.
+- Model: `claude-sonnet-5-5`, nastavitelný přes `CMC_MODEL` v `.env`. Poskytovatel přes `CMC_PROVIDER`:
+  `openrouter` (výchozí v `.env`, klíč `OPENROUTER_API_KEY`, model `anthropic/claude-sonnet-5.5`, anthropic SDK
+  s `base_url=https://openrouter.ai/api`) nebo `anthropic` (klíč `ANTHROPIC_API_KEY`).
 - `.env` nikdy necommituj; drž `.env.example`.
 
 ## Konvence

@@ -71,3 +71,16 @@ def test_refusal_raises(fake):
     fake([fake_resp(None, stop="refusal")])
     with pytest.raises(llm.LLMError):
         llm.call_structured("extract", Out)
+
+
+def test_cost_openrouter_slug():
+    assert llm.cost_usd("anthropic/claude-sonnet-5.5", 1_000_000, 0) == pytest.approx(2.0)
+
+
+def test_provider_default_models(monkeypatch):
+    from cmc import config
+    monkeypatch.delenv("CMC_MODEL", raising=False)
+    monkeypatch.setenv("CMC_PROVIDER", "openrouter")
+    assert config.model_name() == "anthropic/claude-sonnet-5.5"
+    monkeypatch.setenv("CMC_PROVIDER", "anthropic")
+    assert config.model_name() == "claude-sonnet-5-5"

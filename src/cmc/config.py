@@ -17,11 +17,23 @@ RULES_PATH = ROOT / "config" / "rules.yaml"
 
 load_dotenv(ROOT / ".env")
 
-DEFAULT_MODEL = "claude-sonnet-5-5"
+DEFAULT_MODELS = {
+    "anthropic": "claude-sonnet-5-5",
+    "openrouter": "anthropic/claude-sonnet-5.5",
+}
+OPENROUTER_BASE_URL = "https://openrouter.ai/api"
+
+
+def provider() -> str:
+    """LLM provider: "openrouter" (Anthropic-compatible Messages endpoint) or "anthropic"."""
+    p = (os.getenv("CMC_PROVIDER") or "anthropic").strip().lower()
+    if p not in DEFAULT_MODELS:
+        raise ValueError(f"Neznámý CMC_PROVIDER={p!r}; použijte 'openrouter' nebo 'anthropic'")
+    return p
 
 
 def model_name() -> str:
-    return os.getenv("CMC_MODEL") or DEFAULT_MODEL
+    return (os.getenv("CMC_MODEL") or "").strip() or DEFAULT_MODELS[provider()]
 
 
 def contact() -> str:
