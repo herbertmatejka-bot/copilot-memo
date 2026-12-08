@@ -68,3 +68,16 @@ def test_generate_validates_regenerates_and_exports(analysis, monkeypatch, tmp_p
     assert highlighted == ["99 999"]
     assert "NÁVRH" in doc.sections[0].header.paragraphs[0].text
     assert len(doc.tables) == 3
+
+
+def test_analyst_correction_changes_analysis_and_source_tag(analysis):
+    from cmc import format as fmt
+    a, data = analysis
+    corrected = pipeline.apply_corrections(data, {(2025, "operating_profit"): -2000.0})
+    s = corrected.statements[0]
+    assert s.operating_profit == -2000.0 and s.sources["operating_profit"].kind == "input"
+    assert fmt.statement_tag(s, "operating_profit") == "[Vstup analytika]"
+    a2 = pipeline.analyze(corrected, LOAN)
+    assert {x.code: x.status for x in a2.signals}["negative_ebitda"] == "triggered"
+    assert any("Ručně opraveno" in w for w in a2.data_warnings)
+    assert data.statements[0].operating_profit == 800  # original untouched

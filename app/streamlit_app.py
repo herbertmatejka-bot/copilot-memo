@@ -69,22 +69,56 @@ with st.sidebar.form("inputs"):
     uploads = st.file_uploader("Nebo nahrát závěrky (PDF)", type=["pdf"], accept_multiple_files=True)
     extract = st.checkbox("Vytěžit výkazy pomocí AI (placené volání)", value=True,
                           help="Již vytěžená PDF se berou z cache a nic nestojí.")
-    submitted = st.form_submit_button("Načíst data", type="primary", width="stretch")
+    use_cache = st.checkbox("Použít cache rejstříků", value=True,
+                            help="Vypnuto = znovu stáhnout ARES, ISIR a seznam listin.")
+    make_memo = st.checkbox("Rovnou vygenerovat memo (AI)", value=False)
+    submitted = st.form_submit_button("Vytvořit analýzu", type="primary", width="stretch")
 
 st.sidebar.caption(f"Model: `{config.model_name()}` · poskytovatel: `{config.provider()}`")
 
+
+class StepTimer:
+    """Progress callback that also measures how long each step took."""
+
+    def __init__(self, status):
+        self.status, self.steps, self._t, self._name = status, [], None, None
+
+    def __call__(self, message: str) -> None:
+        import time
+        now = time.monotonic()
+        if self._name is not None:
+            self.steps.append({"Krok": self._name, "Doba (s)": round(now - self._t, 1)})
+        self._name, self._t = message, now
+        self.status.write(message)
+
+    def finish(self) -> list[dict]:
+        self("Hotovo")
+        return [s for s in self.steps if s["Krok"] != "Hotovo"]
+
+
 if submitted:
     llm.reset_usage()
-    with st.status("Načítám data…", expanded=True) as status:
+    loan_req = LoanRequest(amount=amount, purpose=purpose, years=int(years_loan), rate_pct=rate)
+    st.session_state.pop("memo", None)
+    with st.status("Zpracovávám…", expanded=True) as status:
+        timer = StepTimer(status)
         result = pipeline.gather(
             ico, years=n_years, uploads=[(u.name, u.getvalue()) for u in uploads or []],
-            use_registry=use_registry, extract=extract, progress=lambda m: status.write(m),
+            use_registry=use_registry, extract=extract, refresh=not use_cache, progress=timer,
         )
-        status.update(label="Data načtena" if not result.errors else "Načteno s chybami",
+        timer("Analýza a scorecard")
+        analysis = pipeline.analyze(result, loan_req)
+        if make_memo and analysis is not None:
+            from cmc.memo import generate as memo_gen
+            try:
+                st.session_state["memo"] = memo_gen.generate(analysis, result, loan_req, progress=timer)
+            except Exception as exc:
+                st.error(f"Generování memo selhalo: {type(exc).__name__}: {exc}")
+        st.session_state["timings"] = timer.finish()
+        status.update(label="Hotovo" if not result.errors else "Dokončeno s chybami",
                       state="complete" if not result.errors else "error", expanded=False)
-    loan_req = LoanRequest(amount=amount, purpose=purpose, years=int(years_loan), rate_pct=rate)
     st.session_state["result"] = result
-    st.session_state["analysis"] = pipeline.analyze(result, loan_req)
+    st.session_state["analysis"] = analysis
     st.session_state["usage"] = llm.usage.summary()
     st.session_state["loan"] = loan_req
 
@@ -93,7 +127,7 @@ result: pipeline.DataResult | None = st.session_state.get("result")
 st.markdown(":orange[**NÁVRH – vygenerováno AI, vyžaduje kontrolu analytika**]")
 if result is None:
     st.title("Credit Memo Copilot")
-    st.info("Zadejte IČO vlevo (nebo vyberte firmu ze vzorku) a klikněte na **Načíst data**.")
+    st.info("Zadejte IČO vlevo (nebo vyberte firmu ze vzorku) a klikněte na **Vytvořit analýzu**.")
     st.stop()
 
 for e in result.errors:
@@ -177,17 +211,40 @@ with tab_data:
         st.info("Žádné vytěžené výkazy. Zapněte extrakci nebo nahrajte PDF závěrky.")
     else:
         years = [s.year for s in stmts]
+        st.caption("Hodnoty lze opravit přímo v tabulce (dvojklik na buňku) a pak kliknout na **Přepočítat**. "
+                   "Opravená hodnota se v memu cituje jako [Vstup analytika].")
         rows = []
         for f in FIELDS:
-            row = {"Výkaz": "Rozvaha" if f.kind == "rozvaha" else "VZZ", "Položka": f.label}
+            row = {"pole": f.name, "Výkaz": "Rozvaha" if f.kind == "rozvaha" else "VZZ", "Položka": f.label}
             for s in stmts:
-                row[str(s.year)] = fmt_num(getattr(s, f.name))
+                row[str(s.year)] = getattr(s, f.name)
             rows.append(row)
-        check_row = {"Výkaz": "Kontrola", "Položka": "Účetní identity"}
-        for c_ in result.checks:
-            check_row[str(c_.year)] = "✅ v pořádku" if c_.passed else "❌ nesoulad"
-        rows.append(check_row)
-        st.dataframe(pd.DataFrame(rows), hide_index=True, width="stretch", height=38 * len(rows))
+        original = pd.DataFrame(rows)
+        edited = st.data_editor(
+            original, hide_index=True, width="stretch", height=36 * (len(rows) + 1),
+            disabled=["pole", "Výkaz", "Položka"], key=f"editor_{result.ico}",
+            column_config={"pole": None, **{str(y): st.column_config.NumberColumn(str(y), format="localized")
+                                            for y in years}},
+        )
+        st.markdown("**Účetní identity:** " + " · ".join(
+            f"{c_.year} {'✅' if c_.passed else '❌'}" for c_ in result.checks))
+        if st.button("Přepočítat s opravenými hodnotami"):
+            edits = {}
+            for i, f in enumerate(FIELDS):
+                for y in years:
+                    old, new = original.at[i, str(y)], edited.at[i, str(y)]
+                    old = None if pd.isna(old) else float(old)
+                    new = None if pd.isna(new) else float(new)
+                    if old != new:
+                        edits[(y, f.name)] = new
+            if edits:
+                corrected = pipeline.apply_corrections(result, edits)
+                st.session_state["result"] = corrected
+                st.session_state["analysis"] = pipeline.analyze(corrected, st.session_state["loan"])
+                st.session_state.pop("memo", None)
+                st.rerun()
+            else:
+                st.info("Žádná hodnota nebyla změněna.")
         abbreviated = [str(s.year) for s in stmts if s.abbreviated]
         if abbreviated:
             st.warning("Zkrácený rozsah nebo chybí VZZ za roky: " + ", ".join(abbreviated)
@@ -367,6 +424,10 @@ with tab_run:
     c[2].metric("Cena", f"${u.get('total_cost_usd', 0):.3f}")
     st.caption(f"Model `{u.get('model', config.model_name())}`, poskytovatel `{u.get('provider', config.provider())}`. "
                "Výsledky extrakce se ukládají do cache – stejné PDF se nikdy nevytěžuje dvakrát.")
+    timings = st.session_state.get("timings")
+    if timings:
+        st.subheader("Doba kroků")
+        st.dataframe(pd.DataFrame(timings), hide_index=True, width="stretch")
     if u.get("prompt_versions"):
         st.write("Verze promptů:", u["prompt_versions"])
     if u.get("calls"):

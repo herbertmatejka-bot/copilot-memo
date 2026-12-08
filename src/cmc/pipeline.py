@@ -13,7 +13,7 @@ from pathlib import Path
 from typing import Callable
 
 from cmc import config, llm
-from cmc.extraction import checks, llm_extract, xml_statements
+from cmc.extraction import audit as audit_mod, checks, llm_extract, xml_statements
 from cmc.extraction.checks import CheckReport
 from cmc.analytics import benchmarks, covenants, debt_service, in05, metrics, scorecard, signals
 from cmc.models import (AnalysisResult, CompanyProfile, FilingDocument, IsirResult, LoanRequest,
@@ -45,6 +45,7 @@ class DataResult:
     checks: list[CheckReport] = field(default_factory=list)
     warnings: list[str] = field(default_factory=list)
     errors: list[str] = field(default_factory=list)
+    audit: dict | None = None  # auditor's opinion of the newest filing (None = not found / not run)
 
 
 def _noop(_: str) -> None:
@@ -73,7 +74,8 @@ def _xml_ground_truth(paths: list[Path]) -> dict[int, Statement]:
 
 
 def gather(ico: str, *, years: int = 3, uploads: list[tuple[str, bytes]] | None = None,
-           use_registry: bool = True, extract: bool = True, progress: Progress = _noop) -> DataResult:
+           use_registry: bool = True, extract: bool = True, refresh: bool = False,
+           progress: Progress = _noop) -> DataResult:
     """Collect everything known about a company. Never raises for source failures."""
     ico = ares.normalize_ico(ico)
     res = DataResult(ico=ico)
@@ -83,13 +85,13 @@ def gather(ico: str, *, years: int = 3, uploads: list[tuple[str, bytes]] | None 
 
     progress("ARES: profil firmy")
     try:
-        res.profile = ares.get_profile(ico)
+        res.profile = ares.get_profile(ico, refresh=refresh)
     except Exception as exc:
         res.errors.append(f"ARES: {exc}")
         return res
 
     progress("ISIR: insolvenční rejstřík")
-    res.isir = isir.check(ico)
+    res.isir = isir.check(ico, refresh=refresh)
     if res.isir.status == "unknown":
         res.warnings.append(f"ISIR se nepodařilo ověřit: {res.isir.note}")
 
@@ -101,7 +103,7 @@ def gather(ico: str, *, years: int = 3, uploads: list[tuple[str, bytes]] | None 
     if use_registry:
         progress("Sbírka listin: seznam listin")
         try:
-            res.all_documents = sl.list_documents(ico)
+            res.all_documents = sl.list_documents(ico, refresh=refresh)
             picked = sl.pick_financial_statements(res.all_documents, years=years)
             if not picked:
                 res.warnings.append("Ve Sbírce listin nebyla nalezena žádná účetní závěrka")
@@ -135,6 +137,15 @@ def gather(ico: str, *, years: int = 3, uploads: list[tuple[str, bytes]] | None 
                 dr.error = f"extrakce selhala: {type(exc).__name__}: {str(exc)[:200]}"
         res.docs.append(dr)
 
+    if extract:
+        newest = next((dr for dr in res.docs if dr.extraction), None)
+        if newest is not None:
+            progress("Výrok auditora (AI)")
+            try:
+                res.audit = audit_mod.extract(ico, newest.files)
+            except Exception as exc:
+                res.warnings.append(f"Výrok auditora se nepodařilo zjistit: {type(exc).__name__}")
+
     # manual uploads are the analyst's choice: they go first and win year conflicts
     exts.sort(key=lambda e: not e.doc_number.startswith("Ruční"))
     res.statements, merge_warnings = llm_extract.merge_years(exts)
@@ -144,6 +155,23 @@ def gather(ico: str, *, years: int = 3, uploads: list[tuple[str, bytes]] | None 
         llm_extract.save_statements(ico, res.statements)
     progress("Hotovo")
     return res
+
+
+def apply_corrections(data: DataResult, edits: dict[tuple[int, str], float | None]) -> DataResult:
+    """Analyst's manual corrections {(year, field): value}; source becomes [Vstup analytika]."""
+    from cmc.models import SourceRef
+    stmts = []
+    for s in data.statements:
+        upd = {f: v for (y, f), v in edits.items() if y == s.year}
+        if upd:
+            sources = dict(s.sources) | {f: SourceRef(kind="input", year=s.year) for f in upd}
+            s = s.model_copy(update=upd | {"sources": sources})
+        stmts.append(s)
+    new = DataResult(**{**data.__dict__})
+    new.statements = stmts
+    new.checks = [checks.check_statement(s) for s in stmts]
+    new.warnings = list(data.warnings) + [f"Ručně opraveno analytikem: {y} {f}" for (y, f) in edits]
+    return new
 
 
 def analyze(data: DataResult, loan: LoanRequest, *, nace2: str | None = None,
@@ -161,7 +189,7 @@ def analyze(data: DataResult, loan: LoanRequest, *, nace2: str | None = None,
     in05_last = in05_by_year[0]
     sigs = signals.evaluate(statements=stmts, metrics=all_metrics, in05=in05_last,
                             dscr=sensitivity["dscr_base"], profile=data.profile, isir=data.isir,
-                            documents=data.all_documents, checks=data.checks, audit=audit)
+                            documents=data.all_documents, checks=data.checks, audit=audit or data.audit)
     points, grade, _ = scorecard.score(in05_last.value, sigs)
     nd_e = metrics.get(all_metrics, "net_debt_ebitda", last.year)
     warnings = list(data.warnings)

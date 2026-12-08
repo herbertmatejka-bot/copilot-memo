@@ -39,6 +39,8 @@ def metric_display(value: float | None, unit: str) -> str | None:
 def statement_tag(s: Statement, field: str) -> str:
     f = BY_NAME[field]
     ref = s.sources.get(field)
+    if ref is not None and ref.kind == "input":
+        return "[Vstup analytika]"
     line = ref.line if ref and ref.line else f.line
     kind = "Rozvaha" if f.kind == "rozvaha" else "VZZ"
     return f"[{kind} {s.year}, ř. {line}]"
