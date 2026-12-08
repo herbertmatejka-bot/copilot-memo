@@ -24,6 +24,9 @@ Pipeline: `ARES + Sbírka listin + ISIR` → `extrakce výkazů (LLM)` → `anal
    je `None` a memo to výslovně uvede.
 5. **Rozsah drž.** Nepřidávej funkce mimo plán (žádné přihlašování, databáze uživatelů, deploy do cloudu,
    ML model na default). Když něco v plánu nejde, zastav se a napiš proč a jaké jsou možnosti.
+   *Výjimka schválená Herbertem 8. 12. 2026:* veřejné **read-only demo** na Renderu (`render.yaml`,
+   `CMC_DEMO=1`). Zobrazuje jen uložené snímky z `data/demo/` (`scripts/build_demo.py`), nevolá AI ani
+   rejstříky a na serveru není API klíč. Plnohodnotný běh zůstává lokální.
 6. **Demo nesmí záviset na justice.cz.** Vždy musí fungovat ruční nahrání PDF a běh z cache.
 
 ## Technologie
@@ -60,4 +63,5 @@ uv run pytest -q                          # testy
 uv run python -m cmc.cli run --ico 12345678 --amount 5000 --purpose "provozní úvěr" --years 5 --rate 6.5
 uv run streamlit run app/streamlit_app.py # UI
 uv run python eval/run_eval.py            # evaluace na vzorku
+uv run python scripts/build_demo.py       # snímky pro veřejné demo (data/demo/)
 ```

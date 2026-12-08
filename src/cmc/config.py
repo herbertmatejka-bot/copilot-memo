@@ -14,6 +14,7 @@ CACHE_DIR = ROOT / "data" / "cache"
 RUNS_DIR = ROOT / "runs"
 PROMPTS_DIR = ROOT / "prompts"
 RULES_PATH = ROOT / "config" / "rules.yaml"
+DEMO_DIR = ROOT / "data" / "demo"
 
 load_dotenv(ROOT / ".env")
 
@@ -30,6 +31,11 @@ def provider() -> str:
     if p not in DEFAULT_MODELS:
         raise ValueError(f"Neznámý CMC_PROVIDER={p!r}; použijte 'openrouter' nebo 'anthropic'")
     return p
+
+
+def demo_mode() -> bool:
+    """CMC_DEMO=1: read-only public demo. Only stored snapshots, no LLM calls, no network."""
+    return os.getenv("CMC_DEMO", "").strip().lower() in ("1", "true", "yes")
 
 
 def model_name() -> str:

@@ -1,0 +1,4130 @@
+{
+ "version": 1,
+ "created_at": "2026-12-08T20:24:09",
+ "ico": "46357238",
+ "profile": {
+  "ico": "46357238",
+  "name": "1.zemědělská a.s. Chorušice akciová společnost",
+  "legal_form": "a.s.",
+  "founded": "1994-05-13",
+  "address": "č.p. 118, 27737 Chorušice",
+  "nace": [
+   "01",
+   "011",
+   "02",
+   "03220",
+   "25620",
+   "3317",
+   "3812",
+   "4520",
+   "49410",
+   "6920",
+   "7490",
+   "75000",
+   "35110"
+  ],
+  "nace_primary": "011",
+  "statutory": [
+   "Miroslav Hrdlička – předseda představenstva",
+   "Jaromír Novotný – místopředseda představenstva",
+   "Jan Šubert – člen představenstva",
+   "Jaroslav Pelant – člen představenstva",
+   "Jiřina Štamberková – člen představenstva",
+   "Jaroslav Tuček – člen představenstva",
+   "Jan Havel – člen představenstva",
+   "Radek Dvořák – člen představenstva"
+  ],
+  "status": "AKTIVNI"
+ },
+ "isir": {
+  "status": "none",
+  "proceedings": [],
+  "checked_at": "2026-12-08T16:04:07+00:00",
+  "note": null
+ },
+ "all_documents": [
+  {
+   "number": "B 2548/SL97/MSPH",
+   "doc_type": "účetní závěrka [2025] - předána prostřednictvím správce daně z příjmů k 08.07.2026",
+   "years": [
+    2025
+   ],
+   "created_on": "2026-07-08",
+   "received_on": "2026-07-08",
+   "filed_on": "2026-07-08",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL96/MSPH",
+   "doc_type": "účetní závěrka [2024] - předána prostřednictvím správce daně z příjmů k 06.07.2025",
+   "years": [
+    2024
+   ],
+   "created_on": "2025-07-06",
+   "received_on": "2025-07-15",
+   "filed_on": "2025-07-16",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=87353188&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL93/MSPH",
+   "doc_type": "notářský zápis [NZ 796/2025] , stanovy společnosti",
+   "years": [],
+   "created_on": "2025-06-18",
+   "received_on": null,
+   "filed_on": "2025-06-24",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=86990263&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL92/MSPH",
+   "doc_type": "ostatní zápis z VH",
+   "years": [],
+   "created_on": "2024-06-14",
+   "received_on": "2024-08-02",
+   "filed_on": "2024-08-12",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=82751106&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL91/MSPH",
+   "doc_type": "ostatní zápis z představenstva",
+   "years": [],
+   "created_on": "2024-06-14",
+   "received_on": "2024-08-02",
+   "filed_on": "2024-08-12",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=82751066&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL90/MSPH",
+   "doc_type": "účetní závěrka [2023] - předána prostřednictvím správce daně z příjmů k 21.07.2024",
+   "years": [
+    2023
+   ],
+   "created_on": "2024-07-21",
+   "received_on": "2024-07-21",
+   "filed_on": "2024-07-21",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=82467289&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL89/MSPH",
+   "doc_type": "účetní závěrka [2022] - předána prostřednictvím správce daně z příjmů k 08.07.2023",
+   "years": [
+    2022
+   ],
+   "created_on": "2023-07-08",
+   "received_on": "2023-07-15",
+   "filed_on": "2023-07-16",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=77598906&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL88/MSPH",
+   "doc_type": "účetní závěrka [2021] , zpráva auditora [2021]",
+   "years": [
+    2021
+   ],
+   "created_on": "2021-12-31",
+   "received_on": "2022-09-15",
+   "filed_on": "2022-09-20",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=73354523&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL87/MSPH",
+   "doc_type": "účetní závěrka [2021] , výroční zpráva [2021] , zpráva auditora [2021]",
+   "years": [
+    2021
+   ],
+   "created_on": "2021-12-31",
+   "received_on": "2022-09-15",
+   "filed_on": "2022-09-20",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=73354440&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL86/MSPH",
+   "doc_type": "výroční zpráva [2020]",
+   "years": [
+    2020
+   ],
+   "created_on": "2020-12-31",
+   "received_on": "2021-06-29",
+   "filed_on": "2021-07-28",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=67340579&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL85/MSPH",
+   "doc_type": "účetní závěrka [2020]",
+   "years": [
+    2020
+   ],
+   "created_on": "2020-12-31",
+   "received_on": "2021-06-29",
+   "filed_on": "2021-07-28",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=67340576&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL84/MSPH",
+   "doc_type": "zpráva auditora za rok 2020",
+   "years": [
+    2020
+   ],
+   "created_on": "2020-12-31",
+   "received_on": "2021-06-29",
+   "filed_on": "2021-07-28",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=67340574&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL83/MSPH",
+   "doc_type": "stanovy společnosti",
+   "years": [],
+   "created_on": "2021-06-28",
+   "received_on": "2021-07-14",
+   "filed_on": "2021-07-26",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=67538639&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL82/MSPH",
+   "doc_type": "notářský zápis [NZ 66/2021]",
+   "years": [],
+   "created_on": "2021-06-28",
+   "received_on": "2021-07-14",
+   "filed_on": "2021-07-26",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=67538628&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL81/MSPH",
+   "doc_type": "ostatní zápis z VH",
+   "years": [],
+   "created_on": "2021-06-18",
+   "received_on": "2021-07-14",
+   "filed_on": "2021-07-26",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=67538473&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL80/MSPH",
+   "doc_type": "účetní závěrka [2019]",
+   "years": [
+    2019
+   ],
+   "created_on": "2019-12-31",
+   "received_on": "2020-06-29",
+   "filed_on": "2020-07-10",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=62354507&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL79/MSPH",
+   "doc_type": "zpráva auditora za rok 2019",
+   "years": [
+    2019
+   ],
+   "created_on": "2019-12-31",
+   "received_on": "2020-06-29",
+   "filed_on": "2020-07-10",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=62354545&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL78/MSPH",
+   "doc_type": "výroční zpráva [2019]",
+   "years": [
+    2019
+   ],
+   "created_on": "2019-12-31",
+   "received_on": "2020-06-29",
+   "filed_on": "2020-07-10",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=62354600&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL77/MSPH",
+   "doc_type": "účetní závěrka [2017] Příloha",
+   "years": [
+    2017
+   ],
+   "created_on": "2017-12-31",
+   "received_on": "2020-05-26",
+   "filed_on": "2020-05-27",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=61841133&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL76/MSPH",
+   "doc_type": "stanovy společnosti",
+   "years": [],
+   "created_on": "2019-06-14",
+   "received_on": "2019-06-20",
+   "filed_on": "2019-06-25",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=57974651&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL75/MSPH",
+   "doc_type": "notářský zápis [NZ 134/2019]",
+   "years": [],
+   "created_on": "2019-06-17",
+   "received_on": "2019-06-20",
+   "filed_on": "2019-06-25",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=57974586&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL74/MSPH",
+   "doc_type": "ostatní zápis z předst.",
+   "years": [],
+   "created_on": "2019-06-14",
+   "received_on": "2019-06-20",
+   "filed_on": "2019-06-25",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=57974338&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL73/MSPH",
+   "doc_type": "ostatní zápis z VH",
+   "years": [],
+   "created_on": "2019-06-14",
+   "received_on": "2019-06-20",
+   "filed_on": "2019-06-25",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=57974268&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL72/MSPH",
+   "doc_type": "účetní závěrka [2018] , výroční zpráva [2018] , zpráva auditora [2018]",
+   "years": [
+    2018
+   ],
+   "created_on": "2018-12-31",
+   "received_on": "2019-06-18",
+   "filed_on": "2019-06-19",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=57886052&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL71/MSPH",
+   "doc_type": "účetní závěrka [2017] VZZ",
+   "years": [
+    2017
+   ],
+   "created_on": "2017-12-31",
+   "received_on": "2018-07-26",
+   "filed_on": "2018-08-02",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=53901073&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL70/MSPH",
+   "doc_type": "účetní závěrka [2017] rozvaha",
+   "years": [
+    2017
+   ],
+   "created_on": "2017-12-31",
+   "received_on": "2018-07-26",
+   "filed_on": "2018-08-02",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=53899878&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL69/MSPH",
+   "doc_type": "výroční zpráva [2017]",
+   "years": [
+    2017
+   ],
+   "created_on": "2017-12-31",
+   "received_on": "2018-07-26",
+   "filed_on": "2018-08-02",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=53905669&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL68/MSPH",
+   "doc_type": "zpráva auditora",
+   "years": [],
+   "created_on": "2017-12-31",
+   "received_on": "2018-06-27",
+   "filed_on": "2018-07-17",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=53669138&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL67/MSPH",
+   "doc_type": "výroční zpráva [2016]",
+   "years": [
+    2016
+   ],
+   "created_on": "2016-12-31",
+   "received_on": "2017-06-09",
+   "filed_on": "2017-07-07",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=49214044&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL66/MSPH",
+   "doc_type": "zpráva auditora 2016",
+   "years": [
+    2016
+   ],
+   "created_on": "2016-12-31",
+   "received_on": "2017-06-09",
+   "filed_on": "2017-06-20",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=49009865&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL65/MSPH",
+   "doc_type": "účetní závěrka [2016]",
+   "years": [
+    2016
+   ],
+   "created_on": "2016-12-31",
+   "received_on": "2017-06-09",
+   "filed_on": "2017-06-15",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=48946511&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL64/MSPH",
+   "doc_type": "výroční zpráva [2015]",
+   "years": [
+    2015
+   ],
+   "created_on": "2015-12-31",
+   "received_on": "2016-06-27",
+   "filed_on": "2016-07-15",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=44517477&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL63/MSPH",
+   "doc_type": "zpráva auditora",
+   "years": [],
+   "created_on": "2015-12-31",
+   "received_on": "2016-06-27",
+   "filed_on": "2016-07-15",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=44523041&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL62/MSPH",
+   "doc_type": "účetní závěrka [2015]",
+   "years": [
+    2015
+   ],
+   "created_on": "2015-12-31",
+   "received_on": "2016-06-27",
+   "filed_on": "2016-07-14",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=44517259&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL61/MSPH",
+   "doc_type": "účetní závěrka [2015] Příloha",
+   "years": [
+    2015
+   ],
+   "created_on": "2015-12-31",
+   "received_on": "2016-06-27",
+   "filed_on": "2016-07-14",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=44517405&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL60/MSPH",
+   "doc_type": "zpráva auditora za rok 2014",
+   "years": [
+    2014
+   ],
+   "created_on": "2014-12-31",
+   "received_on": "2015-08-28",
+   "filed_on": "2015-09-01",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=40201359&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL59/MSPH",
+   "doc_type": "výroční zpráva [2014]",
+   "years": [
+    2014
+   ],
+   "created_on": "2014-12-31",
+   "received_on": "2015-08-28",
+   "filed_on": "2015-09-01",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=40201379&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL58/MSPH",
+   "doc_type": "účetní závěrka [2014]",
+   "years": [
+    2014
+   ],
+   "created_on": "2014-12-31",
+   "received_on": "2015-08-28",
+   "filed_on": "2015-09-01",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=40201392&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL57/MSPH",
+   "doc_type": "ostatní zápis o volbě představenstva",
+   "years": [],
+   "created_on": "2014-06-20",
+   "received_on": "2014-07-02",
+   "filed_on": "2014-10-30",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=20134722&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL56/MSPH",
+   "doc_type": "notářský zápis , stanovy společnosti NZ 63/2014",
+   "years": [],
+   "created_on": "2014-06-23",
+   "received_on": "2014-07-02",
+   "filed_on": "2014-10-30",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=20134668&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL55/MSPH",
+   "doc_type": "výroční zpráva [2013]",
+   "years": [
+    2013
+   ],
+   "created_on": "2013-12-31",
+   "received_on": "2014-07-28",
+   "filed_on": "2014-09-16",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=17929225&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL54/MSPH",
+   "doc_type": "účetní závěrka [2013] rozvaha, VZZ",
+   "years": [
+    2013
+   ],
+   "created_on": "2013-12-31",
+   "received_on": "2014-07-28",
+   "filed_on": "2014-09-16",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=17929224&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL53/MSPH",
+   "doc_type": "zpráva auditora",
+   "years": [],
+   "created_on": "2014-05-19",
+   "received_on": "2014-07-28",
+   "filed_on": "2014-09-16",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=17929223&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL52/MSPH",
+   "doc_type": "účetní závěrka [2012]",
+   "years": [
+    2012
+   ],
+   "created_on": "2012-12-31",
+   "received_on": "2013-10-30",
+   "filed_on": "2013-11-07",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=17335165&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL51/MSPH",
+   "doc_type": "zpráva auditora r. 2012",
+   "years": [
+    2012
+   ],
+   "created_on": "2012-12-31",
+   "received_on": "2013-10-30",
+   "filed_on": "2013-11-07",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=17335164&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL50/MSPH",
+   "doc_type": "výroční zpráva [2012]",
+   "years": [
+    2012
+   ],
+   "created_on": "2012-12-31",
+   "received_on": "2013-10-30",
+   "filed_on": "2013-11-07",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=17335163&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL49/MSPH",
+   "doc_type": "účetní závěrka [2012]",
+   "years": [
+    2012
+   ],
+   "created_on": "2012-12-31",
+   "received_on": "2013-08-16",
+   "filed_on": "2013-09-06",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=17229580&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL48/MSPH",
+   "doc_type": "stanovy společnosti",
+   "years": [],
+   "created_on": "2013-06-21",
+   "received_on": "2013-07-11",
+   "filed_on": "2013-08-12",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=17178234&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL47/MSPH",
+   "doc_type": "notářský zápis NZ 39/2013",
+   "years": [],
+   "created_on": "2013-06-25",
+   "received_on": "2013-07-11",
+   "filed_on": "2013-08-12",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=17178233&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL46/MSPH",
+   "doc_type": "výroční zpráva za rok 2011",
+   "years": [
+    2011
+   ],
+   "created_on": "2012-06-14",
+   "received_on": "2012-09-19",
+   "filed_on": "2012-10-02",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=16674009&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL45/MSPH",
+   "doc_type": "účetní závěrka -příloha za rok 2011",
+   "years": [
+    2011
+   ],
+   "created_on": "2011-12-31",
+   "received_on": "2012-08-13",
+   "filed_on": "2012-09-07",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=16633088&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL44/MSPH",
+   "doc_type": "účetní závěrka -VZaZ za rok 2011",
+   "years": [
+    2011
+   ],
+   "created_on": "2011-12-31",
+   "received_on": "2012-08-13",
+   "filed_on": "2012-09-07",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=16633087&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL43/MSPH",
+   "doc_type": "zpráva auditora -za rok 2011",
+   "years": [
+    2011
+   ],
+   "created_on": "2011-12-31",
+   "received_on": "2012-08-13",
+   "filed_on": "2012-09-07",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=16633086&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL42/MSPH",
+   "doc_type": "účetní závěrka -rozvaha za rok 2011",
+   "years": [
+    2011
+   ],
+   "created_on": "2011-12-31",
+   "received_on": "2012-08-13",
+   "filed_on": "2012-09-07",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=16633085&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL41/MSPH",
+   "doc_type": "účetní závěrka , výroční zpráva r. 2010",
+   "years": [
+    2010
+   ],
+   "created_on": "2010-12-31",
+   "received_on": "2011-07-13",
+   "filed_on": "2011-07-13",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=14615446&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL40/MSPH",
+   "doc_type": "zpráva auditora za rok 2009",
+   "years": [
+    2009
+   ],
+   "created_on": "2009-12-31",
+   "received_on": "2010-07-07",
+   "filed_on": "2010-07-09",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=14615444&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL39/MSPH",
+   "doc_type": "výroční zpráva za rok 2009",
+   "years": [
+    2009
+   ],
+   "created_on": "2009-12-31",
+   "received_on": "2010-07-07",
+   "filed_on": "2010-07-09",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=14615441&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL38/MSPH",
+   "doc_type": "účetní závěrka r.2009-příloha",
+   "years": [
+    2009
+   ],
+   "created_on": "2009-12-31",
+   "received_on": "2010-07-07",
+   "filed_on": "2010-07-09",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=14615438&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL37/MSPH",
+   "doc_type": "účetní závěrka r.2009",
+   "years": [
+    2009
+   ],
+   "created_on": "2009-12-31",
+   "received_on": "2010-07-07",
+   "filed_on": "2010-07-09",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=14615434&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL36/MSPH",
+   "doc_type": "podpisové vzory 7x",
+   "years": [],
+   "created_on": "2009-06-19",
+   "received_on": null,
+   "filed_on": "2009-08-17",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=14615431&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL35/MSPH",
+   "doc_type": "ostatní -zápis o jedání řádné VH.",
+   "years": [],
+   "created_on": "2009-06-19",
+   "received_on": null,
+   "filed_on": "2009-08-17",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=14615427&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL34/MSPH",
+   "doc_type": "stanovy společnosti",
+   "years": [],
+   "created_on": "2009-06-19",
+   "received_on": null,
+   "filed_on": "2009-08-17",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=14615424&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL33/MSPH",
+   "doc_type": "ostatní -zápis o volbě předsedy",
+   "years": [],
+   "created_on": "2009-06-19",
+   "received_on": null,
+   "filed_on": "2009-08-17",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=14615421&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL32/MSPH",
+   "doc_type": "notářský zápis NZ 39/2009",
+   "years": [],
+   "created_on": "2009-06-24",
+   "received_on": null,
+   "filed_on": "2009-08-17",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=14615418&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL31/MSPH",
+   "doc_type": "výroční zpráva r. 2008",
+   "years": [
+    2008
+   ],
+   "created_on": "2009-05-25",
+   "received_on": "2009-08-10",
+   "filed_on": "2009-08-13",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=14615416&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL30/MSPH",
+   "doc_type": "účetní závěrka 2008",
+   "years": [
+    2008
+   ],
+   "created_on": "2008-12-31",
+   "received_on": "2009-08-07",
+   "filed_on": "2009-08-07",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=14615414&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL29/MSPH",
+   "doc_type": "účetní závěrka 2008-příloha",
+   "years": [
+    2008
+   ],
+   "created_on": "2008-12-31",
+   "received_on": "2009-08-07",
+   "filed_on": "2009-08-07",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=14615412&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL28/MSPH",
+   "doc_type": "stanovy společnosti",
+   "years": [],
+   "created_on": "2009-06-19",
+   "received_on": "2009-07-30",
+   "filed_on": "2009-08-04",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=14615410&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL27/MSPH",
+   "doc_type": "podpisové vzory 7x",
+   "years": [],
+   "created_on": "2009-06-19",
+   "received_on": "2009-07-30",
+   "filed_on": "2009-08-04",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=14615408&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL26/MSPH",
+   "doc_type": "ostatní zápis z představenstva",
+   "years": [],
+   "created_on": "2009-06-19",
+   "received_on": "2009-07-30",
+   "filed_on": "2009-08-04",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=14615406&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL25/MSPH",
+   "doc_type": "ostatní zápis z VH",
+   "years": [],
+   "created_on": "2009-06-19",
+   "received_on": "2009-07-30",
+   "filed_on": "2009-08-04",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=14615404&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL24/MSPH",
+   "doc_type": "účetní závěrka - příloha r.2007",
+   "years": [
+    2007
+   ],
+   "created_on": "2007-12-31",
+   "received_on": "2008-07-21",
+   "filed_on": "2008-07-25",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=14615403&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL23/MSPH",
+   "doc_type": "účetní závěrka , zpráva auditora - r.2007",
+   "years": [
+    2007
+   ],
+   "created_on": "2007-12-31",
+   "received_on": "2008-07-21",
+   "filed_on": "2008-07-25",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=14615401&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL22/MSPH",
+   "doc_type": "ostatní - zápis představenstva",
+   "years": [],
+   "created_on": "2007-05-11",
+   "received_on": "2007-09-18",
+   "filed_on": "2007-09-20",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=14615398&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL21/MSPH",
+   "doc_type": "účetní závěrka r.2006",
+   "years": [
+    2006
+   ],
+   "created_on": "2006-12-31",
+   "received_on": "2007-07-19",
+   "filed_on": "2007-07-31",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=14615396&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL20/MSPH",
+   "doc_type": "účetní závěrka [2005] , výroční zpráva [2005] , zpráva auditora [2005]",
+   "years": [
+    2005
+   ],
+   "created_on": "2005-12-31",
+   "received_on": "2006-06-28",
+   "filed_on": "2006-07-10",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=14615394&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL19/MSPH",
+   "doc_type": "ostatní zápis o jednání řádné VH",
+   "years": [],
+   "created_on": "2004-06-25",
+   "received_on": null,
+   "filed_on": "2005-01-13",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=14615391&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL18/MSPH",
+   "doc_type": "notářský zápis [NZ 72/2004] NZ 72/2004",
+   "years": [],
+   "created_on": "2004-06-28",
+   "received_on": null,
+   "filed_on": "2005-01-13",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=14615388&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL16/MSPH",
+   "doc_type": "ostatní zápis ze zasedání představenst",
+   "years": [],
+   "created_on": "2004-06-25",
+   "received_on": null,
+   "filed_on": "2005-01-13",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=14615380&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL14/MSPH",
+   "doc_type": "účetní závěrka [2003] , zpráva auditora [2003]",
+   "years": [
+    2003
+   ],
+   "created_on": "2003-12-31",
+   "received_on": null,
+   "filed_on": "2005-01-13",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=14615372&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL9/MSPH",
+   "doc_type": "ostatní zápis z VH",
+   "years": [],
+   "created_on": null,
+   "received_on": null,
+   "filed_on": "2002-12-20",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=14615355&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL8/MSPH",
+   "doc_type": "ostatní , zpráva auditora [2001]",
+   "years": [
+    2001
+   ],
+   "created_on": null,
+   "received_on": null,
+   "filed_on": "2002-12-20",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=14615351&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL7/MSPH",
+   "doc_type": "notářský zápis [NZ 89/2002]",
+   "years": [],
+   "created_on": "2002-06-24",
+   "received_on": null,
+   "filed_on": "2002-12-20",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=14615350&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL6/MSPH",
+   "doc_type": "stanovy společnosti",
+   "years": [],
+   "created_on": "2001-06-22",
+   "received_on": null,
+   "filed_on": "2002-08-09",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=14615346&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL5/MSPH",
+   "doc_type": "notářský zápis [NZ 93/2001]",
+   "years": [],
+   "created_on": "2001-06-27",
+   "received_on": null,
+   "filed_on": "2002-08-09",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=14615342&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL4/MSPH",
+   "doc_type": "notářský zápis [NZ 81/1999]",
+   "years": [],
+   "created_on": "1999-06-30",
+   "received_on": null,
+   "filed_on": "2000-03-16",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=14615338&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL3/MSPH",
+   "doc_type": "účetní závěrka r.1996,1998,1999",
+   "years": [
+    1996
+   ],
+   "created_on": null,
+   "received_on": null,
+   "filed_on": null,
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=14615334&subjektId=447683&spis=75202",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL2/MSPH",
+   "doc_type": "stanovy společnosti",
+   "years": [],
+   "created_on": "1994-03-04",
+   "received_on": null,
+   "filed_on": null,
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=14615330&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 2548/SL1/MSPH",
+   "doc_type": "notářský zápis [NZ 109/1997]",
+   "years": [],
+   "created_on": "1997-07-14",
+   "received_on": null,
+   "filed_on": null,
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=14615326&subjektId=447683&spis=75202",
+   "is_financial": false,
+   "files": []
+  }
+ ],
+ "docs": [
+  {
+   "doc": {
+    "number": "B 2548/SL97/MSPH",
+    "doc_type": "účetní závěrka [2025] - předána prostřednictvím správce daně z příjmů k 08.07.2026",
+    "years": [
+     2025
+    ],
+    "created_on": "2026-07-08",
+    "received_on": "2026-07-08",
+    "filed_on": "2026-07-08",
+    "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+    "is_financial": true,
+    "files": []
+   },
+   "files": [
+    "UZ-452100104855-20260703-115648.xml",
+    "UZ-452100104855-20260703-115648.pdf"
+   ],
+   "extraction": {
+    "doc_number": "B 2548/SL97/MSPH",
+    "pdf": "UZ-452100104855-20260703-115648.pdf",
+    "pages_sent": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "output": {
+     "company_name": null,
+     "unit": "tis. Kč",
+     "framework": "cz_gaap",
+     "consolidated": false,
+     "abbreviated": false,
+     "has_income_statement": true,
+     "years": [
+      {
+       "year": 2025,
+       "period_end": "2025-12-31",
+       "items": [
+        {
+         "field": "total_assets",
+         "value": 222876.0,
+         "line": "AKTIVA CELKEM",
+         "page": 1
+        },
+        {
+         "field": "fixed_assets",
+         "value": 148800.0,
+         "line": "B.",
+         "page": 1
+        },
+        {
+         "field": "current_assets",
+         "value": 72669.0,
+         "line": "C.",
+         "page": 1
+        },
+        {
+         "field": "inventories",
+         "value": 52710.0,
+         "line": "C.I.",
+         "page": 1
+        },
+        {
+         "field": "receivables",
+         "value": 17925.0,
+         "line": "C.II.",
+         "page": 1
+        },
+        {
+         "field": "short_term_receivables",
+         "value": 17925.0,
+         "line": "C.II.2.",
+         "page": 1
+        },
+        {
+         "field": "trade_receivables",
+         "value": 4332.0,
+         "line": "C.II.2.1.",
+         "page": 1
+        },
+        {
+         "field": "cash",
+         "value": 2034.0,
+         "line": "C.IV.",
+         "page": 1
+        },
+        {
+         "field": "total_liabilities_equity",
+         "value": 222876.0,
+         "line": "PASIVA CELKEM",
+         "page": 3
+        },
+        {
+         "field": "equity",
+         "value": 131620.0,
+         "line": "A.",
+         "page": 3
+        },
+        {
+         "field": "profit_current",
+         "value": 2702.0,
+         "line": "A.V",
+         "page": 3
+        },
+        {
+         "field": "liabilities",
+         "value": 89503.0,
+         "line": "C.",
+         "page": 3
+        },
+        {
+         "field": "long_term_liabilities",
+         "value": 69546.0,
+         "line": "C.I.",
+         "page": 3
+        },
+        {
+         "field": "short_term_liabilities",
+         "value": 19957.0,
+         "line": "C.II.",
+         "page": 3
+        },
+        {
+         "field": "bank_loans_long",
+         "value": 60311.0,
+         "line": "C.I.2.",
+         "page": 3
+        },
+        {
+         "field": "bank_loans_short",
+         "value": 10522.0,
+         "line": "C.II.2.",
+         "page": 3
+        },
+        {
+         "field": "trade_payables",
+         "value": 7055.0,
+         "line": "C.II.4.",
+         "page": 3
+        },
+        {
+         "field": "revenue_products_services",
+         "value": 127037.0,
+         "line": "I.",
+         "page": 4
+        },
+        {
+         "field": "revenue_goods",
+         "value": 1777.0,
+         "line": "II.",
+         "page": 4
+        },
+        {
+         "field": "cogs_material",
+         "value": 97991.0,
+         "line": "A.",
+         "page": 4
+        },
+        {
+         "field": "personnel_costs",
+         "value": 26585.0,
+         "line": "D.",
+         "page": 4
+        },
+        {
+         "field": "depreciation",
+         "value": 18185.0,
+         "line": "E.",
+         "page": 4
+        },
+        {
+         "field": "operating_profit",
+         "value": 5589.0,
+         "line": "*",
+         "page": 4
+        },
+        {
+         "field": "interest_expense",
+         "value": 2834.0,
+         "line": "J.",
+         "page": 5
+        },
+        {
+         "field": "profit_before_tax",
+         "value": 3518.0,
+         "line": "**",
+         "page": 5
+        },
+        {
+         "field": "income_tax",
+         "value": 816.0,
+         "line": "L.",
+         "page": 5
+        },
+        {
+         "field": "net_profit",
+         "value": 2702.0,
+         "line": "***",
+         "page": 5
+        },
+        {
+         "field": "total_revenues",
+         "value": 143004.0,
+         "line": "*",
+         "page": 5
+        }
+       ]
+      },
+      {
+       "year": 2024,
+       "period_end": "2024-12-31",
+       "items": [
+        {
+         "field": "total_assets",
+         "value": 204279.0,
+         "line": "AKTIVA CELKEM",
+         "page": 1
+        },
+        {
+         "field": "fixed_assets",
+         "value": 134196.0,
+         "line": "B.",
+         "page": 1
+        },
+        {
+         "field": "current_assets",
+         "value": 62568.0,
+         "line": "C.",
+         "page": 1
+        },
+        {
+         "field": "inventories",
+         "value": 43947.0,
+         "line": "C.I.",
+         "page": 1
+        },
+        {
+         "field": "receivables",
+         "value": 17599.0,
+         "line": "C.II.",
+         "page": 1
+        },
+        {
+         "field": "short_term_receivables",
+         "value": 17599.0,
+         "line": "C.II.2.",
+         "page": 1
+        },
+        {
+         "field": "trade_receivables",
+         "value": 5279.0,
+         "line": "C.II.2.1.",
+         "page": 1
+        },
+        {
+         "field": "cash",
+         "value": 1022.0,
+         "line": "C.IV.",
+         "page": 1
+        },
+        {
+         "field": "total_liabilities_equity",
+         "value": 204279.0,
+         "line": "PASIVA CELKEM",
+         "page": 3
+        },
+        {
+         "field": "equity",
+         "value": 131671.0,
+         "line": "A.",
+         "page": 3
+        },
+        {
+         "field": "profit_current",
+         "value": 2362.0,
+         "line": "A.V",
+         "page": 3
+        },
+        {
+         "field": "liabilities",
+         "value": 70403.0,
+         "line": "C.",
+         "page": 3
+        },
+        {
+         "field": "long_term_liabilities",
+         "value": 51128.0,
+         "line": "C.I.",
+         "page": 3
+        },
+        {
+         "field": "short_term_liabilities",
+         "value": 19275.0,
+         "line": "C.II.",
+         "page": 3
+        },
+        {
+         "field": "bank_loans_long",
+         "value": 42797.0,
+         "line": "C.I.2.",
+         "page": 3
+        },
+        {
+         "field": "bank_loans_short",
+         "value": 11999.0,
+         "line": "C.II.2.",
+         "page": 3
+        },
+        {
+         "field": "trade_payables",
+         "value": 4870.0,
+         "line": "C.II.4.",
+         "page": 3
+        },
+        {
+         "field": "revenue_products_services",
+         "value": 115806.0,
+         "line": "I.",
+         "page": 4
+        },
+        {
+         "field": "revenue_goods",
+         "value": 4599.0,
+         "line": "II.",
+         "page": 4
+        },
+        {
+         "field": "cogs_material",
+         "value": 99827.0,
+         "line": "A.",
+         "page": 4
+        },
+        {
+         "field": "personnel_costs",
+         "value": 26087.0,
+         "line": "D.",
+         "page": 4
+        },
+        {
+         "field": "depreciation",
+         "value": 16224.0,
+         "line": "E.",
+         "page": 4
+        },
+        {
+         "field": "operating_profit",
+         "value": 5370.0,
+         "line": "*",
+         "page": 4
+        },
+        {
+         "field": "interest_expense",
+         "value": 2833.0,
+         "line": "J.",
+         "page": 5
+        },
+        {
+         "field": "profit_before_tax",
+         "value": 3090.0,
+         "line": "**",
+         "page": 5
+        },
+        {
+         "field": "income_tax",
+         "value": 728.0,
+         "line": "L.",
+         "page": 5
+        },
+        {
+         "field": "net_profit",
+         "value": 2362.0,
+         "line": "***",
+         "page": 5
+        },
+        {
+         "field": "total_revenues",
+         "value": 143326.0,
+         "line": "*",
+         "page": 5
+        }
+       ]
+      }
+     ],
+     "notes": null
+    },
+    "statements": [
+     {
+      "year": 2025,
+      "period_end": "2025-12-31",
+      "unit_original": "tis. Kč",
+      "abbreviated": false,
+      "total_assets": 222876.0,
+      "fixed_assets": 148800.0,
+      "current_assets": 72669.0,
+      "inventories": 52710.0,
+      "receivables": 17925.0,
+      "short_term_receivables": 17925.0,
+      "trade_receivables": 4332.0,
+      "short_term_fin_assets": null,
+      "cash": 2034.0,
+      "total_liabilities_equity": 222876.0,
+      "equity": 131620.0,
+      "retained_earnings": null,
+      "profit_current": 2702.0,
+      "provisions": null,
+      "liabilities": 89503.0,
+      "long_term_liabilities": 69546.0,
+      "short_term_liabilities": 19957.0,
+      "bank_loans_long": 60311.0,
+      "bank_loans_short": 10522.0,
+      "bonds": null,
+      "trade_payables": 7055.0,
+      "revenue_products_services": 127037.0,
+      "revenue_goods": 1777.0,
+      "cogs_material": 97991.0,
+      "personnel_costs": 26585.0,
+      "depreciation": 18185.0,
+      "operating_profit": 5589.0,
+      "interest_expense": 2834.0,
+      "profit_before_tax": 3518.0,
+      "income_tax": 816.0,
+      "net_profit": 2702.0,
+      "total_revenues": 143004.0,
+      "sources": {
+       "total_assets": {
+        "kind": "rozvaha",
+        "year": 2025,
+        "line": "AKTIVA CELKEM",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 1
+       },
+       "fixed_assets": {
+        "kind": "rozvaha",
+        "year": 2025,
+        "line": "B.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 1
+       },
+       "current_assets": {
+        "kind": "rozvaha",
+        "year": 2025,
+        "line": "C.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 1
+       },
+       "inventories": {
+        "kind": "rozvaha",
+        "year": 2025,
+        "line": "C.I.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 1
+       },
+       "receivables": {
+        "kind": "rozvaha",
+        "year": 2025,
+        "line": "C.II.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 1
+       },
+       "short_term_receivables": {
+        "kind": "rozvaha",
+        "year": 2025,
+        "line": "C.II.2.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 1
+       },
+       "trade_receivables": {
+        "kind": "rozvaha",
+        "year": 2025,
+        "line": "C.II.2.1.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 1
+       },
+       "cash": {
+        "kind": "rozvaha",
+        "year": 2025,
+        "line": "C.IV.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 1
+       },
+       "total_liabilities_equity": {
+        "kind": "rozvaha",
+        "year": 2025,
+        "line": "PASIVA CELKEM",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 3
+       },
+       "equity": {
+        "kind": "rozvaha",
+        "year": 2025,
+        "line": "A.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 3
+       },
+       "profit_current": {
+        "kind": "rozvaha",
+        "year": 2025,
+        "line": "A.V",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 3
+       },
+       "liabilities": {
+        "kind": "rozvaha",
+        "year": 2025,
+        "line": "C.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 3
+       },
+       "long_term_liabilities": {
+        "kind": "rozvaha",
+        "year": 2025,
+        "line": "C.I.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 3
+       },
+       "short_term_liabilities": {
+        "kind": "rozvaha",
+        "year": 2025,
+        "line": "C.II.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 3
+       },
+       "bank_loans_long": {
+        "kind": "rozvaha",
+        "year": 2025,
+        "line": "C.I.2.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 3
+       },
+       "bank_loans_short": {
+        "kind": "rozvaha",
+        "year": 2025,
+        "line": "C.II.2.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 3
+       },
+       "trade_payables": {
+        "kind": "rozvaha",
+        "year": 2025,
+        "line": "C.II.4.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 3
+       },
+       "revenue_products_services": {
+        "kind": "vzz",
+        "year": 2025,
+        "line": "I.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 4
+       },
+       "revenue_goods": {
+        "kind": "vzz",
+        "year": 2025,
+        "line": "II.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 4
+       },
+       "cogs_material": {
+        "kind": "vzz",
+        "year": 2025,
+        "line": "A.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 4
+       },
+       "personnel_costs": {
+        "kind": "vzz",
+        "year": 2025,
+        "line": "D.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 4
+       },
+       "depreciation": {
+        "kind": "vzz",
+        "year": 2025,
+        "line": "E.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 4
+       },
+       "operating_profit": {
+        "kind": "vzz",
+        "year": 2025,
+        "line": "*",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 4
+       },
+       "interest_expense": {
+        "kind": "vzz",
+        "year": 2025,
+        "line": "J.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 5
+       },
+       "profit_before_tax": {
+        "kind": "vzz",
+        "year": 2025,
+        "line": "**",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 5
+       },
+       "income_tax": {
+        "kind": "vzz",
+        "year": 2025,
+        "line": "L.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 5
+       },
+       "net_profit": {
+        "kind": "vzz",
+        "year": 2025,
+        "line": "***",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 5
+       },
+       "total_revenues": {
+        "kind": "vzz",
+        "year": 2025,
+        "line": "*",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 5
+       }
+      },
+      "extraction_confidence": {}
+     },
+     {
+      "year": 2024,
+      "period_end": "2024-12-31",
+      "unit_original": "tis. Kč",
+      "abbreviated": false,
+      "total_assets": 204279.0,
+      "fixed_assets": 134196.0,
+      "current_assets": 62568.0,
+      "inventories": 43947.0,
+      "receivables": 17599.0,
+      "short_term_receivables": 17599.0,
+      "trade_receivables": 5279.0,
+      "short_term_fin_assets": null,
+      "cash": 1022.0,
+      "total_liabilities_equity": 204279.0,
+      "equity": 131671.0,
+      "retained_earnings": null,
+      "profit_current": 2362.0,
+      "provisions": null,
+      "liabilities": 70403.0,
+      "long_term_liabilities": 51128.0,
+      "short_term_liabilities": 19275.0,
+      "bank_loans_long": 42797.0,
+      "bank_loans_short": 11999.0,
+      "bonds": null,
+      "trade_payables": 4870.0,
+      "revenue_products_services": 115806.0,
+      "revenue_goods": 4599.0,
+      "cogs_material": 99827.0,
+      "personnel_costs": 26087.0,
+      "depreciation": 16224.0,
+      "operating_profit": 5370.0,
+      "interest_expense": 2833.0,
+      "profit_before_tax": 3090.0,
+      "income_tax": 728.0,
+      "net_profit": 2362.0,
+      "total_revenues": 143326.0,
+      "sources": {
+       "total_assets": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "AKTIVA CELKEM",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 1
+       },
+       "fixed_assets": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "B.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 1
+       },
+       "current_assets": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "C.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 1
+       },
+       "inventories": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "C.I.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 1
+       },
+       "receivables": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "C.II.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 1
+       },
+       "short_term_receivables": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "C.II.2.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 1
+       },
+       "trade_receivables": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "C.II.2.1.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 1
+       },
+       "cash": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "C.IV.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 1
+       },
+       "total_liabilities_equity": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "PASIVA CELKEM",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 3
+       },
+       "equity": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "A.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 3
+       },
+       "profit_current": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "A.V",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 3
+       },
+       "liabilities": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "C.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 3
+       },
+       "long_term_liabilities": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "C.I.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 3
+       },
+       "short_term_liabilities": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "C.II.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 3
+       },
+       "bank_loans_long": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "C.I.2.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 3
+       },
+       "bank_loans_short": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "C.II.2.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 3
+       },
+       "trade_payables": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "C.II.4.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 3
+       },
+       "revenue_products_services": {
+        "kind": "vzz",
+        "year": 2024,
+        "line": "I.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 4
+       },
+       "revenue_goods": {
+        "kind": "vzz",
+        "year": 2024,
+        "line": "II.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 4
+       },
+       "cogs_material": {
+        "kind": "vzz",
+        "year": 2024,
+        "line": "A.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 4
+       },
+       "personnel_costs": {
+        "kind": "vzz",
+        "year": 2024,
+        "line": "D.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 4
+       },
+       "depreciation": {
+        "kind": "vzz",
+        "year": 2024,
+        "line": "E.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 4
+       },
+       "operating_profit": {
+        "kind": "vzz",
+        "year": 2024,
+        "line": "*",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 4
+       },
+       "interest_expense": {
+        "kind": "vzz",
+        "year": 2024,
+        "line": "J.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 5
+       },
+       "profit_before_tax": {
+        "kind": "vzz",
+        "year": 2024,
+        "line": "**",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 5
+       },
+       "income_tax": {
+        "kind": "vzz",
+        "year": 2024,
+        "line": "L.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 5
+       },
+       "net_profit": {
+        "kind": "vzz",
+        "year": 2024,
+        "line": "***",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 5
+       },
+       "total_revenues": {
+        "kind": "vzz",
+        "year": 2024,
+        "line": "*",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+        "page": 5
+       }
+      },
+      "extraction_confidence": {}
+     }
+    ],
+    "warnings": []
+   },
+   "ground_truth": {
+    "2025": {
+     "year": 2025,
+     "period_end": "2025-12-31",
+     "unit_original": "tis. Kč (XML)",
+     "abbreviated": false,
+     "total_assets": 222876.0,
+     "fixed_assets": 148800.0,
+     "current_assets": 72669.0,
+     "inventories": 52710.0,
+     "receivables": 17925.0,
+     "short_term_receivables": 17925.0,
+     "trade_receivables": 4332.0,
+     "short_term_fin_assets": 0.0,
+     "cash": 2034.0,
+     "total_liabilities_equity": 222876.0,
+     "equity": 131620.0,
+     "retained_earnings": 0.0,
+     "profit_current": 2702.0,
+     "provisions": 0.0,
+     "liabilities": 89503.0,
+     "long_term_liabilities": 69546.0,
+     "short_term_liabilities": 19957.0,
+     "bank_loans_long": 60311.0,
+     "bank_loans_short": 10522.0,
+     "bonds": 0.0,
+     "trade_payables": 7055.0,
+     "revenue_products_services": 127037.0,
+     "revenue_goods": 1777.0,
+     "cogs_material": 97991.0,
+     "personnel_costs": 26585.0,
+     "depreciation": 18185.0,
+     "operating_profit": 5589.0,
+     "interest_expense": 2834.0,
+     "profit_before_tax": 3518.0,
+     "income_tax": 816.0,
+     "net_profit": 2702.0,
+     "total_revenues": 143004.0,
+     "sources": {
+      "total_assets": {
+       "kind": "rozvaha",
+       "year": 2025,
+       "line": "AKTIVA CELKEM",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "fixed_assets": {
+       "kind": "rozvaha",
+       "year": 2025,
+       "line": "B.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "current_assets": {
+       "kind": "rozvaha",
+       "year": 2025,
+       "line": "C.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "inventories": {
+       "kind": "rozvaha",
+       "year": 2025,
+       "line": "C.I.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "receivables": {
+       "kind": "rozvaha",
+       "year": 2025,
+       "line": "C.II.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "short_term_receivables": {
+       "kind": "rozvaha",
+       "year": 2025,
+       "line": "C.II.2.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "trade_receivables": {
+       "kind": "rozvaha",
+       "year": 2025,
+       "line": "C.II.2.1.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "short_term_fin_assets": {
+       "kind": "rozvaha",
+       "year": 2025,
+       "line": "C.III.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "cash": {
+       "kind": "rozvaha",
+       "year": 2025,
+       "line": "C.IV.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "total_liabilities_equity": {
+       "kind": "rozvaha",
+       "year": 2025,
+       "line": "PASIVA CELKEM",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "equity": {
+       "kind": "rozvaha",
+       "year": 2025,
+       "line": "A.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "retained_earnings": {
+       "kind": "rozvaha",
+       "year": 2025,
+       "line": "A.IV.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "profit_current": {
+       "kind": "rozvaha",
+       "year": 2025,
+       "line": "A.V.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "provisions": {
+       "kind": "rozvaha",
+       "year": 2025,
+       "line": "B.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "liabilities": {
+       "kind": "rozvaha",
+       "year": 2025,
+       "line": "C.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "long_term_liabilities": {
+       "kind": "rozvaha",
+       "year": 2025,
+       "line": "C.I.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "short_term_liabilities": {
+       "kind": "rozvaha",
+       "year": 2025,
+       "line": "C.II.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "bank_loans_long": {
+       "kind": "rozvaha",
+       "year": 2025,
+       "line": "C.I.2.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "bank_loans_short": {
+       "kind": "rozvaha",
+       "year": 2025,
+       "line": "C.II.2.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "bonds": {
+       "kind": "rozvaha",
+       "year": 2025,
+       "line": "C.I.1.+C.II.1.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "trade_payables": {
+       "kind": "rozvaha",
+       "year": 2025,
+       "line": "C.II.4.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "revenue_products_services": {
+       "kind": "vzz",
+       "year": 2025,
+       "line": "I.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "revenue_goods": {
+       "kind": "vzz",
+       "year": 2025,
+       "line": "II.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "cogs_material": {
+       "kind": "vzz",
+       "year": 2025,
+       "line": "A.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "personnel_costs": {
+       "kind": "vzz",
+       "year": 2025,
+       "line": "D.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "depreciation": {
+       "kind": "vzz",
+       "year": 2025,
+       "line": "E.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "operating_profit": {
+       "kind": "vzz",
+       "year": 2025,
+       "line": "*",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "interest_expense": {
+       "kind": "vzz",
+       "year": 2025,
+       "line": "J.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "profit_before_tax": {
+       "kind": "vzz",
+       "year": 2025,
+       "line": "**",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "income_tax": {
+       "kind": "vzz",
+       "year": 2025,
+       "line": "L.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "net_profit": {
+       "kind": "vzz",
+       "year": 2025,
+       "line": "***",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "total_revenues": {
+       "kind": "vzz",
+       "year": 2025,
+       "line": "Čistý obrat",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      }
+     },
+     "extraction_confidence": {}
+    },
+    "2024": {
+     "year": 2024,
+     "period_end": "2024-12-31",
+     "unit_original": "tis. Kč (XML)",
+     "abbreviated": false,
+     "total_assets": 204279.0,
+     "fixed_assets": 134196.0,
+     "current_assets": 62568.0,
+     "inventories": 43947.0,
+     "receivables": 17599.0,
+     "short_term_receivables": 17599.0,
+     "trade_receivables": 5279.0,
+     "short_term_fin_assets": 0.0,
+     "cash": 1022.0,
+     "total_liabilities_equity": 204279.0,
+     "equity": 131671.0,
+     "retained_earnings": 0.0,
+     "profit_current": 2362.0,
+     "provisions": 0.0,
+     "liabilities": 70403.0,
+     "long_term_liabilities": 51128.0,
+     "short_term_liabilities": 19275.0,
+     "bank_loans_long": 42797.0,
+     "bank_loans_short": 11999.0,
+     "bonds": 0.0,
+     "trade_payables": 4870.0,
+     "revenue_products_services": 115806.0,
+     "revenue_goods": 4599.0,
+     "cogs_material": 99827.0,
+     "personnel_costs": 26087.0,
+     "depreciation": 16224.0,
+     "operating_profit": 5370.0,
+     "interest_expense": 2833.0,
+     "profit_before_tax": 3090.0,
+     "income_tax": 728.0,
+     "net_profit": 2362.0,
+     "total_revenues": 143326.0,
+     "sources": {
+      "total_assets": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "AKTIVA CELKEM",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "fixed_assets": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "B.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "current_assets": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "C.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "inventories": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "C.I.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "receivables": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "C.II.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "short_term_receivables": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "C.II.2.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "trade_receivables": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "C.II.2.1.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "short_term_fin_assets": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "C.III.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "cash": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "C.IV.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "total_liabilities_equity": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "PASIVA CELKEM",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "equity": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "A.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "retained_earnings": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "A.IV.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "profit_current": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "A.V.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "provisions": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "B.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "liabilities": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "C.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "long_term_liabilities": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "C.I.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "short_term_liabilities": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "C.II.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "bank_loans_long": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "C.I.2.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "bank_loans_short": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "C.II.2.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "bonds": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "C.I.1.+C.II.1.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "trade_payables": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "C.II.4.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "revenue_products_services": {
+       "kind": "vzz",
+       "year": 2024,
+       "line": "I.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "revenue_goods": {
+       "kind": "vzz",
+       "year": 2024,
+       "line": "II.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "cogs_material": {
+       "kind": "vzz",
+       "year": 2024,
+       "line": "A.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "personnel_costs": {
+       "kind": "vzz",
+       "year": 2024,
+       "line": "D.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "depreciation": {
+       "kind": "vzz",
+       "year": 2024,
+       "line": "E.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "operating_profit": {
+       "kind": "vzz",
+       "year": 2024,
+       "line": "*",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "interest_expense": {
+       "kind": "vzz",
+       "year": 2024,
+       "line": "J.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "profit_before_tax": {
+       "kind": "vzz",
+       "year": 2024,
+       "line": "**",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "income_tax": {
+       "kind": "vzz",
+       "year": 2024,
+       "line": "L.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "net_profit": {
+       "kind": "vzz",
+       "year": 2024,
+       "line": "***",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      },
+      "total_revenues": {
+       "kind": "vzz",
+       "year": 2024,
+       "line": "Čistý obrat",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL97-MSPH\\UZ-452100104855-20260703-115648.xml",
+       "page": null
+      }
+     },
+     "extraction_confidence": {}
+    }
+   },
+   "error": null
+  },
+  {
+   "doc": {
+    "number": "B 2548/SL96/MSPH",
+    "doc_type": "účetní závěrka [2024] - předána prostřednictvím správce daně z příjmů k 06.07.2025",
+    "years": [
+     2024
+    ],
+    "created_on": "2025-07-06",
+    "received_on": "2025-07-15",
+    "filed_on": "2025-07-16",
+    "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=87353188&subjektId=447683&spis=75202",
+    "is_financial": true,
+    "files": []
+   },
+   "files": [
+    "UZ-452100073485-20250521-120631.xml",
+    "UZ-452100073485-20250521-120631.pdf"
+   ],
+   "extraction": null,
+   "ground_truth": {
+    "2024": {
+     "year": 2024,
+     "period_end": "2024-12-31",
+     "unit_original": "tis. Kč (XML)",
+     "abbreviated": false,
+     "total_assets": 204279.0,
+     "fixed_assets": 134196.0,
+     "current_assets": 62568.0,
+     "inventories": 43947.0,
+     "receivables": 17599.0,
+     "short_term_receivables": 17599.0,
+     "trade_receivables": 5279.0,
+     "short_term_fin_assets": 0.0,
+     "cash": 1022.0,
+     "total_liabilities_equity": 204279.0,
+     "equity": 131671.0,
+     "retained_earnings": 0.0,
+     "profit_current": 2362.0,
+     "provisions": 0.0,
+     "liabilities": 70403.0,
+     "long_term_liabilities": 51128.0,
+     "short_term_liabilities": 19275.0,
+     "bank_loans_long": 42797.0,
+     "bank_loans_short": 11999.0,
+     "bonds": 0.0,
+     "trade_payables": 4870.0,
+     "revenue_products_services": 115806.0,
+     "revenue_goods": 4599.0,
+     "cogs_material": 99827.0,
+     "personnel_costs": 26087.0,
+     "depreciation": 16224.0,
+     "operating_profit": 5370.0,
+     "interest_expense": 2833.0,
+     "profit_before_tax": 3090.0,
+     "income_tax": 728.0,
+     "net_profit": 2362.0,
+     "total_revenues": 143326.0,
+     "sources": {
+      "total_assets": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "AKTIVA CELKEM",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "fixed_assets": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "B.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "current_assets": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "C.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "inventories": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "C.I.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "receivables": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "C.II.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "short_term_receivables": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "C.II.2.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "trade_receivables": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "C.II.2.1.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "short_term_fin_assets": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "C.III.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "cash": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "C.IV.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "total_liabilities_equity": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "PASIVA CELKEM",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "equity": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "A.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "retained_earnings": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "A.IV.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "profit_current": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "A.V.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "provisions": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "B.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "liabilities": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "C.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "long_term_liabilities": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "C.I.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "short_term_liabilities": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "C.II.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "bank_loans_long": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "C.I.2.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "bank_loans_short": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "C.II.2.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "bonds": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "C.I.1.+C.II.1.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "trade_payables": {
+       "kind": "rozvaha",
+       "year": 2024,
+       "line": "C.II.4.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "revenue_products_services": {
+       "kind": "vzz",
+       "year": 2024,
+       "line": "I.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "revenue_goods": {
+       "kind": "vzz",
+       "year": 2024,
+       "line": "II.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "cogs_material": {
+       "kind": "vzz",
+       "year": 2024,
+       "line": "A.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "personnel_costs": {
+       "kind": "vzz",
+       "year": 2024,
+       "line": "D.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "depreciation": {
+       "kind": "vzz",
+       "year": 2024,
+       "line": "E.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "operating_profit": {
+       "kind": "vzz",
+       "year": 2024,
+       "line": "*",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "interest_expense": {
+       "kind": "vzz",
+       "year": 2024,
+       "line": "J.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "profit_before_tax": {
+       "kind": "vzz",
+       "year": 2024,
+       "line": "**",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "income_tax": {
+       "kind": "vzz",
+       "year": 2024,
+       "line": "L.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "net_profit": {
+       "kind": "vzz",
+       "year": 2024,
+       "line": "***",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "total_revenues": {
+       "kind": "vzz",
+       "year": 2024,
+       "line": "Čistý obrat",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      }
+     },
+     "extraction_confidence": {}
+    },
+    "2023": {
+     "year": 2023,
+     "period_end": "2023-12-31",
+     "unit_original": "tis. Kč (XML)",
+     "abbreviated": false,
+     "total_assets": 215461.0,
+     "fixed_assets": 138480.0,
+     "current_assets": 73989.0,
+     "inventories": 46951.0,
+     "receivables": 23718.0,
+     "short_term_receivables": 23718.0,
+     "trade_receivables": 3278.0,
+     "short_term_fin_assets": 0.0,
+     "cash": 3320.0,
+     "total_liabilities_equity": 215461.0,
+     "equity": 131949.0,
+     "retained_earnings": 0.0,
+     "profit_current": 4883.0,
+     "provisions": 0.0,
+     "liabilities": 81034.0,
+     "long_term_liabilities": 70840.0,
+     "short_term_liabilities": 10194.0,
+     "bank_loans_long": 62338.0,
+     "bank_loans_short": 0.0,
+     "bonds": 0.0,
+     "trade_payables": 7518.0,
+     "revenue_products_services": 140330.0,
+     "revenue_goods": 5098.0,
+     "cogs_material": 105082.0,
+     "personnel_costs": 26263.0,
+     "depreciation": 14458.0,
+     "operating_profit": 8847.0,
+     "interest_expense": 2744.0,
+     "profit_before_tax": 6230.0,
+     "income_tax": 1347.0,
+     "net_profit": 4883.0,
+     "total_revenues": 165264.0,
+     "sources": {
+      "total_assets": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "AKTIVA CELKEM",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "fixed_assets": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "B.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "current_assets": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "C.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "inventories": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "C.I.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "receivables": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "C.II.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "short_term_receivables": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "C.II.2.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "trade_receivables": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "C.II.2.1.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "short_term_fin_assets": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "C.III.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "cash": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "C.IV.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "total_liabilities_equity": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "PASIVA CELKEM",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "equity": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "A.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "retained_earnings": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "A.IV.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "profit_current": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "A.V.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "provisions": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "B.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "liabilities": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "C.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "long_term_liabilities": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "C.I.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "short_term_liabilities": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "C.II.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "bank_loans_long": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "C.I.2.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "bank_loans_short": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "C.II.2.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "bonds": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "C.I.1.+C.II.1.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "trade_payables": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "C.II.4.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "revenue_products_services": {
+       "kind": "vzz",
+       "year": 2023,
+       "line": "I.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "revenue_goods": {
+       "kind": "vzz",
+       "year": 2023,
+       "line": "II.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "cogs_material": {
+       "kind": "vzz",
+       "year": 2023,
+       "line": "A.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "personnel_costs": {
+       "kind": "vzz",
+       "year": 2023,
+       "line": "D.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "depreciation": {
+       "kind": "vzz",
+       "year": 2023,
+       "line": "E.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "operating_profit": {
+       "kind": "vzz",
+       "year": 2023,
+       "line": "*",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "interest_expense": {
+       "kind": "vzz",
+       "year": 2023,
+       "line": "J.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "profit_before_tax": {
+       "kind": "vzz",
+       "year": 2023,
+       "line": "**",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "income_tax": {
+       "kind": "vzz",
+       "year": 2023,
+       "line": "L.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "net_profit": {
+       "kind": "vzz",
+       "year": 2023,
+       "line": "***",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      },
+      "total_revenues": {
+       "kind": "vzz",
+       "year": 2023,
+       "line": "Čistý obrat",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL96-MSPH\\UZ-452100073485-20250521-120631.xml",
+       "page": null
+      }
+     },
+     "extraction_confidence": {}
+    }
+   },
+   "error": "extrakce selhala: LLMError: Demo režim (CMC_DEMO): volání AI je vypnuté"
+  },
+  {
+   "doc": {
+    "number": "B 2548/SL90/MSPH",
+    "doc_type": "účetní závěrka [2023] - předána prostřednictvím správce daně z příjmů k 21.07.2024",
+    "years": [
+     2023
+    ],
+    "created_on": "2024-07-21",
+    "received_on": "2024-07-21",
+    "filed_on": "2024-07-21",
+    "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=82467289&subjektId=447683&spis=75202",
+    "is_financial": true,
+    "files": []
+   },
+   "files": [
+    "UZ-452100052425-20240716-090950.xml",
+    "UZ-452100052425-20240716-090950.pdf"
+   ],
+   "extraction": null,
+   "ground_truth": {
+    "2023": {
+     "year": 2023,
+     "period_end": "2023-12-31",
+     "unit_original": "tis. Kč (XML)",
+     "abbreviated": false,
+     "total_assets": 202713.0,
+     "fixed_assets": 138480.0,
+     "current_assets": 61241.0,
+     "inventories": 46951.0,
+     "receivables": 22217.0,
+     "short_term_receivables": 22217.0,
+     "trade_receivables": 3278.0,
+     "short_term_fin_assets": 0.0,
+     "cash": -7927.0,
+     "total_liabilities_equity": 202713.0,
+     "equity": 131949.0,
+     "retained_earnings": 0.0,
+     "profit_current": 4883.0,
+     "provisions": 0.0,
+     "liabilities": 68286.0,
+     "long_term_liabilities": 59593.0,
+     "short_term_liabilities": 8693.0,
+     "bank_loans_long": 51091.0,
+     "bank_loans_short": -1501.0,
+     "bonds": 0.0,
+     "trade_payables": 7518.0,
+     "revenue_products_services": 140330.0,
+     "revenue_goods": 5098.0,
+     "cogs_material": 105082.0,
+     "personnel_costs": 26263.0,
+     "depreciation": 14458.0,
+     "operating_profit": 8847.0,
+     "interest_expense": 2744.0,
+     "profit_before_tax": 6230.0,
+     "income_tax": 1347.0,
+     "net_profit": 4883.0,
+     "total_revenues": 165264.0,
+     "sources": {
+      "total_assets": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "AKTIVA CELKEM",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "fixed_assets": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "B.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "current_assets": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "C.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "inventories": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "C.I.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "receivables": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "C.II.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "short_term_receivables": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "C.II.2.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "trade_receivables": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "C.II.2.1.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "short_term_fin_assets": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "C.III.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "cash": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "C.IV.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "total_liabilities_equity": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "PASIVA CELKEM",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "equity": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "A.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "retained_earnings": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "A.IV.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "profit_current": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "A.V.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "provisions": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "B.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "liabilities": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "C.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "long_term_liabilities": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "C.I.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "short_term_liabilities": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "C.II.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "bank_loans_long": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "C.I.2.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "bank_loans_short": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "C.II.2.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "bonds": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "C.I.1.+C.II.1.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "trade_payables": {
+       "kind": "rozvaha",
+       "year": 2023,
+       "line": "C.II.4.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "revenue_products_services": {
+       "kind": "vzz",
+       "year": 2023,
+       "line": "I.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "revenue_goods": {
+       "kind": "vzz",
+       "year": 2023,
+       "line": "II.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "cogs_material": {
+       "kind": "vzz",
+       "year": 2023,
+       "line": "A.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "personnel_costs": {
+       "kind": "vzz",
+       "year": 2023,
+       "line": "D.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "depreciation": {
+       "kind": "vzz",
+       "year": 2023,
+       "line": "E.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "operating_profit": {
+       "kind": "vzz",
+       "year": 2023,
+       "line": "*",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "interest_expense": {
+       "kind": "vzz",
+       "year": 2023,
+       "line": "J.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "profit_before_tax": {
+       "kind": "vzz",
+       "year": 2023,
+       "line": "**",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "income_tax": {
+       "kind": "vzz",
+       "year": 2023,
+       "line": "L.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "net_profit": {
+       "kind": "vzz",
+       "year": 2023,
+       "line": "***",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "total_revenues": {
+       "kind": "vzz",
+       "year": 2023,
+       "line": "Čistý obrat",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      }
+     },
+     "extraction_confidence": {}
+    },
+    "2022": {
+     "year": 2022,
+     "period_end": "2022-12-31",
+     "unit_original": "tis. Kč (XML)",
+     "abbreviated": false,
+     "total_assets": 185009.0,
+     "fixed_assets": 123223.0,
+     "current_assets": 60036.0,
+     "inventories": 52387.0,
+     "receivables": 16408.0,
+     "short_term_receivables": 16408.0,
+     "trade_receivables": 5969.0,
+     "short_term_fin_assets": 0.0,
+     "cash": -8759.0,
+     "total_liabilities_equity": 185009.0,
+     "equity": 129066.0,
+     "retained_earnings": 0.0,
+     "profit_current": 11665.0,
+     "provisions": 0.0,
+     "liabilities": 55409.0,
+     "long_term_liabilities": 44118.0,
+     "short_term_liabilities": 11291.0,
+     "bank_loans_long": 36762.0,
+     "bank_loans_short": -1592.0,
+     "bonds": 0.0,
+     "trade_payables": 8415.0,
+     "revenue_products_services": 130745.0,
+     "revenue_goods": 3992.0,
+     "cogs_material": 108150.0,
+     "personnel_costs": 23463.0,
+     "depreciation": 11074.0,
+     "operating_profit": 17241.0,
+     "interest_expense": 2089.0,
+     "profit_before_tax": 15059.0,
+     "income_tax": 3394.0,
+     "net_profit": 11665.0,
+     "total_revenues": 158526.0,
+     "sources": {
+      "total_assets": {
+       "kind": "rozvaha",
+       "year": 2022,
+       "line": "AKTIVA CELKEM",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "fixed_assets": {
+       "kind": "rozvaha",
+       "year": 2022,
+       "line": "B.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "current_assets": {
+       "kind": "rozvaha",
+       "year": 2022,
+       "line": "C.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "inventories": {
+       "kind": "rozvaha",
+       "year": 2022,
+       "line": "C.I.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "receivables": {
+       "kind": "rozvaha",
+       "year": 2022,
+       "line": "C.II.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "short_term_receivables": {
+       "kind": "rozvaha",
+       "year": 2022,
+       "line": "C.II.2.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "trade_receivables": {
+       "kind": "rozvaha",
+       "year": 2022,
+       "line": "C.II.2.1.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "short_term_fin_assets": {
+       "kind": "rozvaha",
+       "year": 2022,
+       "line": "C.III.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "cash": {
+       "kind": "rozvaha",
+       "year": 2022,
+       "line": "C.IV.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "total_liabilities_equity": {
+       "kind": "rozvaha",
+       "year": 2022,
+       "line": "PASIVA CELKEM",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "equity": {
+       "kind": "rozvaha",
+       "year": 2022,
+       "line": "A.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "retained_earnings": {
+       "kind": "rozvaha",
+       "year": 2022,
+       "line": "A.IV.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "profit_current": {
+       "kind": "rozvaha",
+       "year": 2022,
+       "line": "A.V.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "provisions": {
+       "kind": "rozvaha",
+       "year": 2022,
+       "line": "B.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "liabilities": {
+       "kind": "rozvaha",
+       "year": 2022,
+       "line": "C.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "long_term_liabilities": {
+       "kind": "rozvaha",
+       "year": 2022,
+       "line": "C.I.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "short_term_liabilities": {
+       "kind": "rozvaha",
+       "year": 2022,
+       "line": "C.II.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "bank_loans_long": {
+       "kind": "rozvaha",
+       "year": 2022,
+       "line": "C.I.2.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "bank_loans_short": {
+       "kind": "rozvaha",
+       "year": 2022,
+       "line": "C.II.2.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "bonds": {
+       "kind": "rozvaha",
+       "year": 2022,
+       "line": "C.I.1.+C.II.1.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "trade_payables": {
+       "kind": "rozvaha",
+       "year": 2022,
+       "line": "C.II.4.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "revenue_products_services": {
+       "kind": "vzz",
+       "year": 2022,
+       "line": "I.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "revenue_goods": {
+       "kind": "vzz",
+       "year": 2022,
+       "line": "II.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "cogs_material": {
+       "kind": "vzz",
+       "year": 2022,
+       "line": "A.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "personnel_costs": {
+       "kind": "vzz",
+       "year": 2022,
+       "line": "D.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "depreciation": {
+       "kind": "vzz",
+       "year": 2022,
+       "line": "E.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "operating_profit": {
+       "kind": "vzz",
+       "year": 2022,
+       "line": "*",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "interest_expense": {
+       "kind": "vzz",
+       "year": 2022,
+       "line": "J.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "profit_before_tax": {
+       "kind": "vzz",
+       "year": 2022,
+       "line": "**",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "income_tax": {
+       "kind": "vzz",
+       "year": 2022,
+       "line": "L.",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "net_profit": {
+       "kind": "vzz",
+       "year": 2022,
+       "line": "***",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      },
+      "total_revenues": {
+       "kind": "vzz",
+       "year": 2022,
+       "line": "Čistý obrat",
+       "doc_url": "C:\\Users\\Gaming\\credit memo\\data\\cache\\46357238\\sl\\B_2548-SL90-MSPH\\UZ-452100052425-20240716-090950.xml",
+       "page": null
+      }
+     },
+     "extraction_confidence": {}
+    }
+   },
+   "error": "extrakce selhala: LLMError: Demo režim (CMC_DEMO): volání AI je vypnuté"
+  }
+ ],
+ "statements": [
+  {
+   "year": 2025,
+   "period_end": "2025-12-31",
+   "unit_original": "tis. Kč",
+   "abbreviated": false,
+   "total_assets": 222876.0,
+   "fixed_assets": 148800.0,
+   "current_assets": 72669.0,
+   "inventories": 52710.0,
+   "receivables": 17925.0,
+   "short_term_receivables": 17925.0,
+   "trade_receivables": 4332.0,
+   "short_term_fin_assets": null,
+   "cash": 2034.0,
+   "total_liabilities_equity": 222876.0,
+   "equity": 131620.0,
+   "retained_earnings": null,
+   "profit_current": 2702.0,
+   "provisions": null,
+   "liabilities": 89503.0,
+   "long_term_liabilities": 69546.0,
+   "short_term_liabilities": 19957.0,
+   "bank_loans_long": 60311.0,
+   "bank_loans_short": 10522.0,
+   "bonds": null,
+   "trade_payables": 7055.0,
+   "revenue_products_services": 127037.0,
+   "revenue_goods": 1777.0,
+   "cogs_material": 97991.0,
+   "personnel_costs": 26585.0,
+   "depreciation": 18185.0,
+   "operating_profit": 5589.0,
+   "interest_expense": 2834.0,
+   "profit_before_tax": 3518.0,
+   "income_tax": 816.0,
+   "net_profit": 2702.0,
+   "total_revenues": 143004.0,
+   "sources": {
+    "total_assets": {
+     "kind": "rozvaha",
+     "year": 2025,
+     "line": "AKTIVA CELKEM",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 1
+    },
+    "fixed_assets": {
+     "kind": "rozvaha",
+     "year": 2025,
+     "line": "B.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 1
+    },
+    "current_assets": {
+     "kind": "rozvaha",
+     "year": 2025,
+     "line": "C.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 1
+    },
+    "inventories": {
+     "kind": "rozvaha",
+     "year": 2025,
+     "line": "C.I.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 1
+    },
+    "receivables": {
+     "kind": "rozvaha",
+     "year": 2025,
+     "line": "C.II.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 1
+    },
+    "short_term_receivables": {
+     "kind": "rozvaha",
+     "year": 2025,
+     "line": "C.II.2.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 1
+    },
+    "trade_receivables": {
+     "kind": "rozvaha",
+     "year": 2025,
+     "line": "C.II.2.1.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 1
+    },
+    "cash": {
+     "kind": "rozvaha",
+     "year": 2025,
+     "line": "C.IV.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 1
+    },
+    "total_liabilities_equity": {
+     "kind": "rozvaha",
+     "year": 2025,
+     "line": "PASIVA CELKEM",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 3
+    },
+    "equity": {
+     "kind": "rozvaha",
+     "year": 2025,
+     "line": "A.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 3
+    },
+    "profit_current": {
+     "kind": "rozvaha",
+     "year": 2025,
+     "line": "A.V",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 3
+    },
+    "liabilities": {
+     "kind": "rozvaha",
+     "year": 2025,
+     "line": "C.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 3
+    },
+    "long_term_liabilities": {
+     "kind": "rozvaha",
+     "year": 2025,
+     "line": "C.I.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 3
+    },
+    "short_term_liabilities": {
+     "kind": "rozvaha",
+     "year": 2025,
+     "line": "C.II.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 3
+    },
+    "bank_loans_long": {
+     "kind": "rozvaha",
+     "year": 2025,
+     "line": "C.I.2.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 3
+    },
+    "bank_loans_short": {
+     "kind": "rozvaha",
+     "year": 2025,
+     "line": "C.II.2.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 3
+    },
+    "trade_payables": {
+     "kind": "rozvaha",
+     "year": 2025,
+     "line": "C.II.4.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 3
+    },
+    "revenue_products_services": {
+     "kind": "vzz",
+     "year": 2025,
+     "line": "I.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 4
+    },
+    "revenue_goods": {
+     "kind": "vzz",
+     "year": 2025,
+     "line": "II.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 4
+    },
+    "cogs_material": {
+     "kind": "vzz",
+     "year": 2025,
+     "line": "A.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 4
+    },
+    "personnel_costs": {
+     "kind": "vzz",
+     "year": 2025,
+     "line": "D.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 4
+    },
+    "depreciation": {
+     "kind": "vzz",
+     "year": 2025,
+     "line": "E.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 4
+    },
+    "operating_profit": {
+     "kind": "vzz",
+     "year": 2025,
+     "line": "*",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 4
+    },
+    "interest_expense": {
+     "kind": "vzz",
+     "year": 2025,
+     "line": "J.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 5
+    },
+    "profit_before_tax": {
+     "kind": "vzz",
+     "year": 2025,
+     "line": "**",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 5
+    },
+    "income_tax": {
+     "kind": "vzz",
+     "year": 2025,
+     "line": "L.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 5
+    },
+    "net_profit": {
+     "kind": "vzz",
+     "year": 2025,
+     "line": "***",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 5
+    },
+    "total_revenues": {
+     "kind": "vzz",
+     "year": 2025,
+     "line": "*",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 5
+    }
+   },
+   "extraction_confidence": {}
+  },
+  {
+   "year": 2024,
+   "period_end": "2024-12-31",
+   "unit_original": "tis. Kč",
+   "abbreviated": false,
+   "total_assets": 204279.0,
+   "fixed_assets": 134196.0,
+   "current_assets": 62568.0,
+   "inventories": 43947.0,
+   "receivables": 17599.0,
+   "short_term_receivables": 17599.0,
+   "trade_receivables": 5279.0,
+   "short_term_fin_assets": null,
+   "cash": 1022.0,
+   "total_liabilities_equity": 204279.0,
+   "equity": 131671.0,
+   "retained_earnings": null,
+   "profit_current": 2362.0,
+   "provisions": null,
+   "liabilities": 70403.0,
+   "long_term_liabilities": 51128.0,
+   "short_term_liabilities": 19275.0,
+   "bank_loans_long": 42797.0,
+   "bank_loans_short": 11999.0,
+   "bonds": null,
+   "trade_payables": 4870.0,
+   "revenue_products_services": 115806.0,
+   "revenue_goods": 4599.0,
+   "cogs_material": 99827.0,
+   "personnel_costs": 26087.0,
+   "depreciation": 16224.0,
+   "operating_profit": 5370.0,
+   "interest_expense": 2833.0,
+   "profit_before_tax": 3090.0,
+   "income_tax": 728.0,
+   "net_profit": 2362.0,
+   "total_revenues": 143326.0,
+   "sources": {
+    "total_assets": {
+     "kind": "rozvaha",
+     "year": 2024,
+     "line": "AKTIVA CELKEM",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 1
+    },
+    "fixed_assets": {
+     "kind": "rozvaha",
+     "year": 2024,
+     "line": "B.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 1
+    },
+    "current_assets": {
+     "kind": "rozvaha",
+     "year": 2024,
+     "line": "C.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 1
+    },
+    "inventories": {
+     "kind": "rozvaha",
+     "year": 2024,
+     "line": "C.I.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 1
+    },
+    "receivables": {
+     "kind": "rozvaha",
+     "year": 2024,
+     "line": "C.II.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 1
+    },
+    "short_term_receivables": {
+     "kind": "rozvaha",
+     "year": 2024,
+     "line": "C.II.2.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 1
+    },
+    "trade_receivables": {
+     "kind": "rozvaha",
+     "year": 2024,
+     "line": "C.II.2.1.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 1
+    },
+    "cash": {
+     "kind": "rozvaha",
+     "year": 2024,
+     "line": "C.IV.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 1
+    },
+    "total_liabilities_equity": {
+     "kind": "rozvaha",
+     "year": 2024,
+     "line": "PASIVA CELKEM",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 3
+    },
+    "equity": {
+     "kind": "rozvaha",
+     "year": 2024,
+     "line": "A.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 3
+    },
+    "profit_current": {
+     "kind": "rozvaha",
+     "year": 2024,
+     "line": "A.V",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 3
+    },
+    "liabilities": {
+     "kind": "rozvaha",
+     "year": 2024,
+     "line": "C.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 3
+    },
+    "long_term_liabilities": {
+     "kind": "rozvaha",
+     "year": 2024,
+     "line": "C.I.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 3
+    },
+    "short_term_liabilities": {
+     "kind": "rozvaha",
+     "year": 2024,
+     "line": "C.II.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 3
+    },
+    "bank_loans_long": {
+     "kind": "rozvaha",
+     "year": 2024,
+     "line": "C.I.2.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 3
+    },
+    "bank_loans_short": {
+     "kind": "rozvaha",
+     "year": 2024,
+     "line": "C.II.2.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 3
+    },
+    "trade_payables": {
+     "kind": "rozvaha",
+     "year": 2024,
+     "line": "C.II.4.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 3
+    },
+    "revenue_products_services": {
+     "kind": "vzz",
+     "year": 2024,
+     "line": "I.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 4
+    },
+    "revenue_goods": {
+     "kind": "vzz",
+     "year": 2024,
+     "line": "II.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 4
+    },
+    "cogs_material": {
+     "kind": "vzz",
+     "year": 2024,
+     "line": "A.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 4
+    },
+    "personnel_costs": {
+     "kind": "vzz",
+     "year": 2024,
+     "line": "D.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 4
+    },
+    "depreciation": {
+     "kind": "vzz",
+     "year": 2024,
+     "line": "E.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 4
+    },
+    "operating_profit": {
+     "kind": "vzz",
+     "year": 2024,
+     "line": "*",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 4
+    },
+    "interest_expense": {
+     "kind": "vzz",
+     "year": 2024,
+     "line": "J.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 5
+    },
+    "profit_before_tax": {
+     "kind": "vzz",
+     "year": 2024,
+     "line": "**",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 5
+    },
+    "income_tax": {
+     "kind": "vzz",
+     "year": 2024,
+     "line": "L.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 5
+    },
+    "net_profit": {
+     "kind": "vzz",
+     "year": 2024,
+     "line": "***",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 5
+    },
+    "total_revenues": {
+     "kind": "vzz",
+     "year": 2024,
+     "line": "*",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92065877&subjektId=447683&spis=75202",
+     "page": 5
+    }
+   },
+   "extraction_confidence": {}
+  }
+ ],
+ "checks": [
+  {
+   "year": 2025,
+   "passed": true,
+   "failures": [],
+   "skipped": []
+  },
+  {
+   "year": 2024,
+   "passed": true,
+   "failures": [],
+   "skipped": []
+  }
+ ],
+ "warnings": [],
+ "errors": [],
+ "audit": null
+}

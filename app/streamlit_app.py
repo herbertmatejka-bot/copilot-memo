@@ -11,7 +11,7 @@ from datetime import date
 import pandas as pd
 import streamlit as st
 
-from cmc import config, llm, pipeline
+from cmc import config, demo, llm, pipeline
 from cmc.analytics import in05 as in05_mod, metrics as metrics_mod, scorecard, signals as signals_mod
 from cmc.extraction.fields import FIELDS
 from cmc.models import LoanRequest
@@ -50,31 +50,47 @@ def sample_companies() -> list[dict]:
 st.sidebar.title("Credit Memo Copilot")
 st.sidebar.caption("Návrh úvěrového memo z veřejných rejstříků. Výstup je NÁVRH pro analytika.")
 
-samples = sample_companies()
-labels = ["— vlastní IČO —"] + [f"{r['name']} ({r['ico']})" for r in samples]
-choice = st.sidebar.selectbox("Firma ze vzorku", labels)
-default_ico = "" if choice == labels[0] else samples[labels.index(choice) - 1]["ico"]
+DEMO = config.demo_mode()
+
+if DEMO:
+    snapshots = demo.available()
+    st.sidebar.info("**Demo režim** – zobrazují se uložené výsledky firem ze vzorku. "
+                    "AI ani rejstříky se nevolají, nic se neplatí.")
+    if not snapshots:
+        st.error("V `data/demo/` nejsou žádné uložené snímky – spusťte `scripts/build_demo.py`.")
+        st.stop()
+    demo_labels = [f"{s['name']} ({s['ico']})" + (" · memo" if s["has_memo"] else "") for s in snapshots]
+else:
+    samples = sample_companies()
+    labels = ["— vlastní IČO —"] + [f"{r['name']} ({r['ico']})" for r in samples]
+    choice = st.sidebar.selectbox("Firma ze vzorku", labels)
+    default_ico = "" if choice == labels[0] else samples[labels.index(choice) - 1]["ico"]
 
 with st.sidebar.form("inputs"):
-    ico = st.text_input("IČO", value=default_ico, max_chars=10, placeholder="např. 05516269")
+    if DEMO:
+        ico = snapshots[st.selectbox("Firma", range(len(snapshots)), format_func=lambda i: demo_labels[i])]["ico"]
+    else:
+        ico = st.text_input("IČO", value=default_ico, max_chars=10, placeholder="např. 05516269")
     st.markdown("**Požadovaný úvěr**")
     amount = st.number_input("Částka (tis. Kč)", min_value=0.0, value=5000.0, step=500.0)
     purpose = st.text_input("Účel", value="provozní úvěr")
     c1, c2 = st.columns(2)
     years_loan = c1.number_input("Splatnost (roky)", min_value=1, max_value=30, value=5)
     rate = c2.number_input("Sazba (% p. a.)", min_value=0.0, max_value=30.0, value=6.5, step=0.25)
-    st.markdown("**Zdroje**")
-    use_registry = st.checkbox("Stáhnout závěrky ze Sbírky listin", value=True)
-    n_years = st.slider("Počet let závěrek", 1, 5, 3)
-    uploads = st.file_uploader("Nebo nahrát závěrky (PDF)", type=["pdf"], accept_multiple_files=True)
-    extract = st.checkbox("Vytěžit výkazy pomocí AI (placené volání)", value=True,
-                          help="Již vytěžená PDF se berou z cache a nic nestojí.")
-    use_cache = st.checkbox("Použít cache rejstříků", value=True,
-                            help="Vypnuto = znovu stáhnout ARES, ISIR a seznam listin.")
-    make_memo = st.checkbox("Rovnou vygenerovat memo (AI)", value=False)
+    if not DEMO:
+        st.markdown("**Zdroje**")
+        use_registry = st.checkbox("Stáhnout závěrky ze Sbírky listin", value=True)
+        n_years = st.slider("Počet let závěrek", 1, 5, 3)
+        uploads = st.file_uploader("Nebo nahrát závěrky (PDF)", type=["pdf"], accept_multiple_files=True)
+        extract = st.checkbox("Vytěžit výkazy pomocí AI (placené volání)", value=True,
+                              help="Již vytěžená PDF se berou z cache a nic nestojí.")
+        use_cache = st.checkbox("Použít cache rejstříků", value=True,
+                                help="Vypnuto = znovu stáhnout ARES, ISIR a seznam listin.")
+        make_memo = st.checkbox("Rovnou vygenerovat memo (AI)", value=False)
     submitted = st.form_submit_button("Vytvořit analýzu", type="primary", width="stretch")
 
-st.sidebar.caption(f"Model: `{config.model_name()}` · poskytovatel: `{config.provider()}`")
+if not DEMO:
+    st.sidebar.caption(f"Model: `{config.model_name()}` · poskytovatel: `{config.provider()}`")
 
 
 class StepTimer:
@@ -96,7 +112,17 @@ class StepTimer:
         return [s for s in self.steps if s["Krok"] != "Hotovo"]
 
 
-if submitted:
+if submitted and DEMO:
+    llm.reset_usage()
+    loan_req = LoanRequest(amount=amount, purpose=purpose, years=int(years_loan), rate_pct=rate)
+    result = demo.load_snapshot(ico)
+    st.session_state["result"] = result
+    st.session_state["analysis"] = pipeline.analyze(result, loan_req) if result else None
+    st.session_state["memo"] = demo.load_memo(ico)
+    st.session_state["usage"] = llm.usage.summary()
+    st.session_state["loan"] = loan_req
+    st.session_state["timings"] = None
+elif submitted:
     llm.reset_usage()
     loan_req = LoanRequest(amount=amount, purpose=purpose, years=int(years_loan), rate_pct=rate)
     st.session_state.pop("memo", None)
@@ -124,10 +150,15 @@ if submitted:
 
 result: pipeline.DataResult | None = st.session_state.get("result")
 
-st.markdown(":orange[**NÁVRH – vygenerováno AI, vyžaduje kontrolu analytika**]")
+st.markdown(":orange[**NÁVRH – vygenerováno AI, vyžaduje kontrolu analytika**]"
+            + (" · :blue[demo: uložené výsledky, bez volání AI]" if DEMO else ""))
 if result is None:
     st.title("Credit Memo Copilot")
-    st.info("Zadejte IČO vlevo (nebo vyberte firmu ze vzorku) a klikněte na **Vytvořit analýzu**.")
+    if DEMO:
+        st.info("Vyberte vlevo firmu ze vzorku a klikněte na **Vytvořit analýzu**. Data, vytěžené výkazy "
+                "a memo jsou předem připravené; ukazatele a DSCR se počítají živě podle zadaného úvěru.")
+    else:
+        st.info("Zadejte IČO vlevo (nebo vyberte firmu ze vzorku) a klikněte na **Vytvořit analýzu**.")
     st.stop()
 
 for e in result.errors:
@@ -386,7 +417,35 @@ with tab_memo:
     else:
         st.write("Memo napíše AI z hotových, spočítaných hodnot. Každé číslo se ověřuje proti podkladům; "
                  "neověřená čísla jsou :orange-background[zvýrazněna].")
-        if st.button("Vygenerovat credit memo (placené volání AI)", type="primary"):
+        if DEMO:
+            stored: demo.StoredMemo | None = st.session_state.get("memo")
+            if stored is None:
+                st.info("Pro tuto firmu není v demu uložené memo. V plné verzi se generuje tlačítkem (placené volání AI).")
+            else:
+                ml = stored.meta.get("loan") or {}
+                st.caption(f"Uložené memo z běhu {stored.meta.get('generated_at', '?')}, model "
+                           f"`{stored.meta.get('model', '?')}`, úvěr {fmt_num(ml.get('amount'))} tis. Kč, "
+                           f"{ml.get('years', '?')} let, {fmt_num(ml.get('rate_pct'), 2)} % p. a.")
+                if loan and ml and (ml.get("amount"), ml.get("years"), ml.get("rate_pct")) != \
+                        (loan.amount, loan.years, loan.rate_pct):
+                    st.warning("Memo bylo vygenerováno pro jiné parametry úvěru, než jsou zadány vlevo. "
+                               "Záložka Analýza odpovídá zadaným parametrům, memo ne.")
+                v = stored.validation
+                if v:
+                    c = st.columns(3)
+                    c[0].metric("Čísel v textu", v.get("numbers", 0))
+                    c[1].metric("Ověřeno", v.get("verified", 0))
+                    c[2].metric("Neověřeno / věty bez zdroje",
+                                f"{v.get('unverified', 0)} / {v.get('sentences_without_citation', 0)}")
+                d1, d2 = st.columns(2)
+                if stored.docx:
+                    d1.download_button("Stáhnout DOCX", stored.docx.read_bytes(),
+                                       file_name=f"credit_memo_{a.profile.ico}.docx",
+                                       mime="application/vnd.openxmlformats-officedocument.wordprocessingml.document")
+                d2.download_button("Stáhnout Markdown", stored.markdown.encode("utf-8"),
+                                   file_name=f"credit_memo_{a.profile.ico}.md", mime="text/markdown")
+                st.markdown(re.sub(r"==([^=]+)==", r":orange-background[\1]", stored.markdown))
+        elif st.button("Vygenerovat credit memo (placené volání AI)", type="primary"):
             from cmc.memo import generate as memo_gen
             llm.reset_usage()
             with st.status("Generuji memo…", expanded=True) as status:
@@ -398,7 +457,7 @@ with tab_memo:
                     status.update(label="Generování selhalo", state="error")
                     st.error(f"{type(exc).__name__}: {exc}")
             st.session_state["usage"] = llm.usage.summary()
-        memo = st.session_state.get("memo")
+        memo = None if DEMO else st.session_state.get("memo")
         if memo is not None and memo.out_dir and a.profile.ico in str(memo.out_dir):
             v = memo.validation
             c = st.columns(3)
@@ -422,6 +481,9 @@ with tab_run:
     c[1].metric("Tokeny vstup / výstup", f"{u.get('total_input_tokens', 0):,} / {u.get('total_output_tokens', 0):,}"
                 .replace(",", " "))
     c[2].metric("Cena", f"${u.get('total_cost_usd', 0):.3f}")
+    if DEMO:
+        st.info("Demo režim: žádná nová volání AI ani rejstříků. Extrakce a memo pocházejí z dřívějšího "
+                "lokálního běhu (viz datum u mema).")
     st.caption(f"Model `{u.get('model', config.model_name())}`, poskytovatel `{u.get('provider', config.provider())}`. "
                "Výsledky extrakce se ukládají do cache – stejné PDF se nikdy nevytěžuje dvakrát.")
     timings = st.session_state.get("timings")

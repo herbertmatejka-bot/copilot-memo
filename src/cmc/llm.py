@@ -39,6 +39,8 @@ class LLMError(RuntimeError):
 def client() -> anthropic.Anthropic:
     """Anthropic SDK client, pointed either at Anthropic or at OpenRouter's Messages endpoint."""
     global _client
+    if config.demo_mode():
+        raise LLMError("Demo režim (CMC_DEMO): volání AI je vypnuté")
     if _client is None:
         # SDK retries 408/409/429/5xx and connection errors; 3 attempts total like the rest.
         if config.provider() == "openrouter":

@@ -51,6 +51,8 @@ def request(method: str, url: str, **kwargs) -> httpx.Response:
 
     4xx responses (other than 408/429) are returned to the caller, not retried.
     """
+    if config.demo_mode():
+        raise FetchError("Demo režim (CMC_DEMO): síťové požadavky jsou vypnuté")
     host = urlparse(url).hostname or ""
     attempts = config.rules()["http"]["max_retries"]
     last_exc: Exception | None = None

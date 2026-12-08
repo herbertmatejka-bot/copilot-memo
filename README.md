@@ -44,6 +44,24 @@ uv run python scripts/prefetch.py --csv data/sample/companies.csv      # celý v
   stávajících úvěrů z výkazů neznáme; konzervativní varianta přičítá krátkodobé bankovní úvěry.
 - **Benchmarky** MPO („Finanční analýza podnikové sféry“) se doplňují do `data/benchmarks/mpo_nace2.csv`.
 
+## Veřejné demo (Render)
+
+Read-only verze pro sdílení odkazem: `CMC_DEMO=1`. Aplikace nabízí jen firmy ze vzorku a načítá jejich
+uložené snímky z `data/demo/{ico}/` (profil, ISIR, listiny, vytěžené výkazy, kontroly, výrok auditora
+a poslední vygenerované memo). Ukazatele, IN05, DSCR a scorecard se počítají živě v Pythonu, takže
+parametry úvěru i ruční opravy fungují. Volání AI i síťové požadavky jsou v demo režimu zablokované
+přímo v `llm.client()` a `http.request()`. Na serveru proto není potřeba žádný klíč a nic se neplatí.
+
+Postup:
+1. Lokálně (s klíčem) vytěžit a vygenerovat memo: `uv run python scripts/run_sample.py`.
+2. Uložit snímky: `uv run python scripts/build_demo.py` (sám běží v demo režimu a nic neplatí). Výsledek je
+   v `data/demo/` (~1–2 MB) a commituje se do gitu; `data/cache/` (stovky MB PDF) ne.
+3. Push na GitHub a na Renderu *New → Blueprint* s tímto repozitářem. `render.yaml` nastaví build
+   (`uv sync`), start (`streamlit run`) a `CMC_DEMO=1`. Stačí free plán; po 15 min nečinnosti usne
+   a první načtení pak trvá zhruba minutu.
+
+Lokální vyzkoušení dema: `CMC_DEMO=1 uv run streamlit run app/streamlit_app.py`.
+
 ## Datové zdroje – poznámky
 
 - ARES: `ekonomicke-subjekty/{ico}` (základ), `ekonomicke-subjekty-vr/{ico}` (statutární orgány),

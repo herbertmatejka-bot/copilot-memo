@@ -1,0 +1,3609 @@
+{
+ "version": 1,
+ "created_at": "2026-12-08T20:24:11",
+ "ico": "45274649",
+ "profile": {
+  "ico": "45274649",
+  "name": "ČEZ, a. s.",
+  "legal_form": "a.s.",
+  "founded": "1992-05-06",
+  "address": "Duhová 1444/2, Michle, 14000 Praha 4",
+  "nace": [
+   "821",
+   "35301",
+   "20130",
+   "25620",
+   "28220",
+   "35110",
+   "35140",
+   "4120",
+   "43210",
+   "43220",
+   "46750",
+   "56100",
+   "69200",
+   "74901",
+   "74902",
+   "80200",
+   "33140",
+   "35302",
+   "25730",
+   "6820",
+   "35230",
+   "27900",
+   "8690",
+   "80100",
+   "33120",
+   "25720",
+   "1920",
+   "43120"
+  ],
+  "nace_primary": "35110",
+  "statutory": [
+   "Pavel Cyrani – místopředseda představenstva",
+   "Michaela Chaloupková – člen představenstva",
+   "Martin Novák – člen představenstva",
+   "Bohdan Zronek – člen představenstva",
+   "Daniel Beneš – předseda představenstva",
+   "Tomáš Pleskač – člen představenstva",
+   "Ondřej Landa – člen představenstva"
+  ],
+  "status": "AKTIVNI"
+ },
+ "isir": {
+  "status": "none",
+  "proceedings": [],
+  "checked_at": "2026-12-08T15:32:07+00:00",
+  "note": null
+ },
+ "all_documents": [
+  {
+   "number": "B 1581/SL318/MSPH",
+   "doc_type": "ostatní zápis z VH",
+   "years": [],
+   "created_on": "2026-06-28",
+   "received_on": "2026-07-01",
+   "filed_on": "2026-07-14",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92173971&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL317/MSPH",
+   "doc_type": "ostatní výpis z usnesení dozorčí rady",
+   "years": [],
+   "created_on": "2026-06-30",
+   "received_on": "2026-07-01",
+   "filed_on": "2026-07-14",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92173806&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL316/MSPH",
+   "doc_type": "ostatní výpis z usnesení dozorčí rady",
+   "years": [],
+   "created_on": "2026-06-30",
+   "received_on": "2026-07-01",
+   "filed_on": "2026-07-14",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92173770&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL315/MSPH",
+   "doc_type": "účetní závěrka [2025] , výroční zpráva [2025] , zpráva o vztazích [2025] , zpráva auditora [2025] ve formátu XHTML",
+   "years": [
+    2025
+   ],
+   "created_on": "2025-12-31",
+   "received_on": "2026-07-08",
+   "filed_on": "2026-07-13",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92142348&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL314/MSPH",
+   "doc_type": "ostatní audit zahajovací rozvahy k 1.1.2026",
+   "years": [
+    2026
+   ],
+   "created_on": null,
+   "received_on": null,
+   "filed_on": "2026-07-01",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=91959434&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL313/MSPH",
+   "doc_type": "notářský zápis [NZ 377/2026] projekt rozdělení odštěpením sloučením",
+   "years": [],
+   "created_on": "2026-05-25",
+   "received_on": null,
+   "filed_on": "2026-07-01",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=91959520&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL312/MSPH",
+   "doc_type": "notářský zápis [NZ 405/2026] , rozhodnutí o orgánu",
+   "years": [],
+   "created_on": "2026-06-03",
+   "received_on": null,
+   "filed_on": "2026-06-03",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=91610599&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL311/MSPH",
+   "doc_type": "notářský zápis [NZ 404/2026] , stanovy společnosti",
+   "years": [],
+   "created_on": "2026-06-03",
+   "received_on": null,
+   "filed_on": "2026-06-03",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=91610590&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL310/MSPH",
+   "doc_type": "upozornění pro věřitele - upozornění pro věřitele, zástupce zaměstnanců, popřípadě zaměstnance a akcionáře společnosti na jejich práva dle zákona o přeměnách",
+   "years": [],
+   "created_on": "2026-05-25",
+   "received_on": null,
+   "filed_on": "2026-05-25",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=91438688&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL309/MSPH",
+   "doc_type": "projekt přeměny - projekt rozdělení odštěpením sloučením",
+   "years": [],
+   "created_on": "2026-05-25",
+   "received_on": null,
+   "filed_on": "2026-05-25",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=91438687&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL308/MSPH",
+   "doc_type": "ostatní konsolidovaná zpráva o platbách r. 2025",
+   "years": [
+    2025
+   ],
+   "created_on": "2026-04-07",
+   "received_on": "2026-04-09",
+   "filed_on": "2026-04-13",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90739098&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL307/MSPH",
+   "doc_type": "ostatní usnesení dozorčí rady - volba místopředsedy",
+   "years": [],
+   "created_on": "2026-02-19",
+   "received_on": "2026-03-27",
+   "filed_on": "2026-04-09",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90714264&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL306/MSPH",
+   "doc_type": "ostatní usnesení dozorčí rady - odstoupení z funkce člena představenstva",
+   "years": [],
+   "created_on": "2026-03-26",
+   "received_on": "2026-03-27",
+   "filed_on": "2026-04-09",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90714263&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL305/MSPH",
+   "doc_type": "ostatní usnesení dozorčí rady - volba místopředsedy",
+   "years": [],
+   "created_on": "2026-02-19",
+   "received_on": "2026-03-27",
+   "filed_on": "2026-04-09",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90714261&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL304/MSPH",
+   "doc_type": "ostatní usnesení dozorčí rady - volba člena představenstva",
+   "years": [],
+   "created_on": "2026-03-26",
+   "received_on": "2026-03-27",
+   "filed_on": "2026-04-09",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90714259&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL303/MSPH",
+   "doc_type": "notářský zápis [NZ 356/2025] , rozhodnutí o orgánu",
+   "years": [],
+   "created_on": "2025-06-24",
+   "received_on": null,
+   "filed_on": "2026-02-05",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=89896742&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL302/MSPH",
+   "doc_type": "notářský zápis [NZ 924/2025] NZ",
+   "years": [],
+   "created_on": "2025-11-21",
+   "received_on": "2026-01-05",
+   "filed_on": "2026-01-15",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=89627234&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL301/MSPH",
+   "doc_type": "notářský zápis [NZ 825/2025]",
+   "years": [],
+   "created_on": "2025-12-08",
+   "received_on": null,
+   "filed_on": "2026-01-01",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=89193376&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL300/MSPH",
+   "doc_type": "účetní závěrka [2024] , výroční zpráva [2024] , zpráva o vztazích [2024] , zpráva auditora [2024] ve formátu XHTML",
+   "years": [
+    2024
+   ],
+   "created_on": "2024-12-31",
+   "received_on": "2025-10-23",
+   "filed_on": "2025-10-23",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=88639942&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL299/MSPH",
+   "doc_type": "ostatní Potvrzení o usnesení dozorčí rady",
+   "years": [],
+   "created_on": "2025-06-23",
+   "received_on": "2025-10-03",
+   "filed_on": "2025-10-20",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=88583301&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL298/MSPH",
+   "doc_type": "ostatní Potvrzení o usnesení představenstva",
+   "years": [],
+   "created_on": "2024-11-18",
+   "received_on": "2025-10-03",
+   "filed_on": "2025-10-20",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=88583300&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL297/MSPH",
+   "doc_type": "ostatní Rozhodnutí dozorčí rady",
+   "years": [],
+   "created_on": "2024-11-11",
+   "received_on": "2025-10-03",
+   "filed_on": "2025-10-20",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=88583298&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL296/MSPH",
+   "doc_type": "účetní závěrka [2024] , výroční zpráva [2024] , zpráva o vztazích [2024] , zpráva auditora [2024] ve formátu XHTML",
+   "years": [
+    2024
+   ],
+   "created_on": "2024-12-31",
+   "received_on": "2025-07-23",
+   "filed_on": "2025-07-25",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=87533125&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL295/MSPH",
+   "doc_type": "notářský zápis [NZ 356/2025] , rozhodnutí o orgánu",
+   "years": [],
+   "created_on": "2025-06-24",
+   "received_on": null,
+   "filed_on": "2025-06-30",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=87051524&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL294/MSPH",
+   "doc_type": "ostatní volba člena představenstva Jana Kaliny",
+   "years": [],
+   "created_on": "2025-03-27",
+   "received_on": "2025-04-11",
+   "filed_on": "2025-04-28",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=86020590&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL293/MSPH",
+   "doc_type": "ostatní volba místopředsedy dozorčí rady Ing. Marta Ctiborová",
+   "years": [],
+   "created_on": "2025-02-27",
+   "received_on": "2025-04-11",
+   "filed_on": "2025-04-28",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=86020589&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL292/MSPH",
+   "doc_type": "ostatní odstoupení místopředsedy dozorčí rady Františka Novotného",
+   "years": [],
+   "created_on": "2025-02-27",
+   "received_on": "2025-04-11",
+   "filed_on": "2025-04-28",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=86020588&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL291/MSPH",
+   "doc_type": "ostatní Volba člena představenstva Ing. Bohdan Zrone",
+   "years": [],
+   "created_on": "2025-03-27",
+   "received_on": "2025-04-11",
+   "filed_on": "2025-04-28",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=86020587&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL290/MSPH",
+   "doc_type": "ostatní konsolidovaná zpráva 2024",
+   "years": [
+    2024
+   ],
+   "created_on": "2025-04-07",
+   "received_on": "2025-04-14",
+   "filed_on": "2025-04-16",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85871605&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL289/MSPH",
+   "doc_type": "účetní závěrka [2023] , výroční zpráva [2023] , zpráva o vztazích [2023] , zpráva auditora [2023] ve formátu XHTML",
+   "years": [
+    2023
+   ],
+   "created_on": "2023-12-31",
+   "received_on": "2024-10-08",
+   "filed_on": "2024-10-16",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=83486347&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL288/MSPH",
+   "doc_type": "účetní závěrka [2023] , výroční zpráva [2023] , zpráva o vztazích [2023] , zpráva auditora [2023] ve formátu XHTML",
+   "years": [
+    2023
+   ],
+   "created_on": "2023-12-31",
+   "received_on": "2024-08-15",
+   "filed_on": "2024-08-19",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=82824163&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL287/MSPH",
+   "doc_type": "účetní závěrka [2022] , výroční zpráva [2022] , zpráva o vztazích [2022] , zpráva auditora [2022] ve formátu XHTML",
+   "years": [
+    2022
+   ],
+   "created_on": "2022-12-31",
+   "received_on": "2024-08-15",
+   "filed_on": "2024-08-19",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=82824089&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL286/MSPH",
+   "doc_type": "ostatní konsolidovaná zpráva",
+   "years": [],
+   "created_on": "2019-12-31",
+   "received_on": "2024-08-14",
+   "filed_on": "2024-08-16",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=82790985&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL285/MSPH",
+   "doc_type": "ostatní konsolidovaná zpráva",
+   "years": [],
+   "created_on": "2017-12-31",
+   "received_on": "2024-08-14",
+   "filed_on": "2024-08-16",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=82790984&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL284/MSPH",
+   "doc_type": "ostatní konsolidovaná zpráva",
+   "years": [],
+   "created_on": "2023-12-31",
+   "received_on": "2024-08-14",
+   "filed_on": "2024-08-16",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=82790983&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL283/MSPH",
+   "doc_type": "ostatní konsolidovaná zpráva",
+   "years": [],
+   "created_on": "2018-12-31",
+   "received_on": "2024-08-14",
+   "filed_on": "2024-08-16",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=82790982&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL282/MSPH",
+   "doc_type": "ostatní konsolidovaná zpráva",
+   "years": [],
+   "created_on": "2021-12-31",
+   "received_on": "2024-08-14",
+   "filed_on": "2024-08-16",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=82790980&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL281/MSPH",
+   "doc_type": "ostatní konsolidovaná zpráva",
+   "years": [],
+   "created_on": "2016-12-31",
+   "received_on": "2024-08-14",
+   "filed_on": "2024-08-16",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=82790978&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL280/MSPH",
+   "doc_type": "ostatní konsolidovaná zpráva",
+   "years": [],
+   "created_on": "2020-12-31",
+   "received_on": "2024-08-14",
+   "filed_on": "2024-08-16",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=82790977&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL279/MSPH",
+   "doc_type": "ostatní konsolidovaná zpráva",
+   "years": [],
+   "created_on": "2022-12-31",
+   "received_on": "2024-08-14",
+   "filed_on": "2024-08-16",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=82790976&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL278/MSPH",
+   "doc_type": "notářský zápis [NZ 496/2024] , projekt přeměny - rozdělení odštěpením, sloučením",
+   "years": [],
+   "created_on": "2024-05-27",
+   "received_on": null,
+   "filed_on": "2024-08-01",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=82273290&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL277/MSPH",
+   "doc_type": "notářský zápis [NZ 527/2024]",
+   "years": [],
+   "created_on": "2024-06-27",
+   "received_on": null,
+   "filed_on": "2024-06-28",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=82154353&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL276/MSPH",
+   "doc_type": "notářský zápis [NZ 496/2024] , projekt přeměny - rozdělení odštěpením, sloučením",
+   "years": [],
+   "created_on": "2024-05-27",
+   "received_on": "2024-05-27",
+   "filed_on": "2024-05-28",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81686343&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL275/MSPH",
+   "doc_type": "ostatní usnesení dozorčí rady odstoupení + volba",
+   "years": [],
+   "created_on": "2024-03-27",
+   "received_on": "2024-04-11",
+   "filed_on": "2024-04-18",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81072294&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL274/MSPH",
+   "doc_type": "rozhod. o statut. orgánu volba do funkce",
+   "years": [],
+   "created_on": "2023-09-26",
+   "received_on": "2023-11-15",
+   "filed_on": "2023-11-23",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=79212725&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL273/MSPH",
+   "doc_type": "notářský zápis [NZ 390/2023] , projekt přeměny - rozdělení odštěpením, sloučením",
+   "years": [],
+   "created_on": "2023-06-29",
+   "received_on": null,
+   "filed_on": "2023-10-01",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=78336527&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL272/MSPH",
+   "doc_type": "notářský zápis [NZ 390/2023] , projekt přeměny - rozdělení odštěpením, sloučením",
+   "years": [],
+   "created_on": "2023-06-29",
+   "received_on": "2023-08-07",
+   "filed_on": "2023-08-08",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=77931810&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL270/MSPH",
+   "doc_type": "ostatní Potvrzení o usnesení dozorčí rady",
+   "years": [],
+   "created_on": "2023-04-27",
+   "received_on": "2023-05-17",
+   "filed_on": "2023-05-23",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=76809128&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL269/MSPH",
+   "doc_type": "ostatní Potvrzení o usnesení dozorčí rady",
+   "years": [],
+   "created_on": "2023-04-27",
+   "received_on": "2023-05-17",
+   "filed_on": "2023-05-23",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=76809012&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL268/MSPH",
+   "doc_type": "ostatní usnesení dozorčí rady",
+   "years": [],
+   "created_on": "2022-12-22",
+   "received_on": "2023-05-02",
+   "filed_on": "2023-05-09",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=76540998&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL267/MSPH",
+   "doc_type": "ostatní usnesení představenstva",
+   "years": [],
+   "created_on": "2023-01-09",
+   "received_on": "2023-05-02",
+   "filed_on": "2023-05-09",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=76540975&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL266/MSPH",
+   "doc_type": "účetní závěrka [2021] , výroční zpráva [2021] , zpráva o vztazích [2021] , zpráva auditora [2021] ve formátu XHTML",
+   "years": [
+    2021
+   ],
+   "created_on": "2021-12-31",
+   "received_on": "2023-04-04",
+   "filed_on": "2023-04-05",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=76125047&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL265/MSPH",
+   "doc_type": "ostatní potvrzení o usnesení dozorčí rady",
+   "years": [],
+   "created_on": "2022-11-24",
+   "received_on": "2022-12-05",
+   "filed_on": "2022-12-13",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=74392436&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL264/MSPH",
+   "doc_type": "ostatní potvrzení o usnesení dozorčí rady",
+   "years": [],
+   "created_on": "2022-11-24",
+   "received_on": "2022-12-05",
+   "filed_on": "2022-12-13",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=74392422&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL263/MSPH",
+   "doc_type": "notářský zápis [NZ 1625/2022] , projekt přeměny - rozdělení odštěpením, sloučením",
+   "years": [],
+   "created_on": "2022-09-22",
+   "received_on": null,
+   "filed_on": "2023-01-01",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=74062314&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL262/MSPH",
+   "doc_type": "notářský zápis [NZ 1625/2022] , projekt přeměny - rozdělení odštěpením, sloučením",
+   "years": [],
+   "created_on": "2022-09-22",
+   "received_on": "2022-09-23",
+   "filed_on": "2022-09-26",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=73427633&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL261/MSPH",
+   "doc_type": "notářský zápis [NZ 907/2022]",
+   "years": [],
+   "created_on": "2022-06-10",
+   "received_on": null,
+   "filed_on": "2023-01-01",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=73232869&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL260/MSPH",
+   "doc_type": "ostatní potvrzení o usnesení dozorčí rady",
+   "years": [],
+   "created_on": "2022-06-29",
+   "received_on": "2022-07-14",
+   "filed_on": "2022-07-20",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=72576708&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL259/MSPH",
+   "doc_type": "stanovy společnosti úplné znění stanov účinných od 30.6.2022",
+   "years": [
+    2022
+   ],
+   "created_on": null,
+   "received_on": null,
+   "filed_on": "2022-07-11",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=72467434&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL258/MSPH",
+   "doc_type": "notářský zápis [NZ 339/2022]",
+   "years": [],
+   "created_on": "2022-07-01",
+   "received_on": null,
+   "filed_on": "2022-07-11",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=72467407&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL257/MSPH",
+   "doc_type": "notářský zápis [NZ 338/2022]",
+   "years": [],
+   "created_on": "2022-07-01",
+   "received_on": null,
+   "filed_on": "2022-07-11",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=72467372&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL256/MSPH",
+   "doc_type": "notářský zápis [NZ 907/2022] , projekt fúze",
+   "years": [],
+   "created_on": "2022-06-10",
+   "received_on": "2022-06-15",
+   "filed_on": "2022-06-15",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=72151991&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL255/MSPH",
+   "doc_type": "ostatní usnesení DR",
+   "years": [],
+   "created_on": "2022-05-19",
+   "received_on": "2022-05-23",
+   "filed_on": "2022-05-30",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=71913844&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL254/MSPH",
+   "doc_type": "účetní závěrka [2020] , výroční zpráva [2020] , zpráva o vztazích [2020] , zpráva auditora [2020] ve formátu XHTML - konsolidovaná ÚZ",
+   "years": [
+    2020
+   ],
+   "created_on": "2020-12-31",
+   "received_on": "2022-01-31",
+   "filed_on": "2022-03-07",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=70761043&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL253/MSPH",
+   "doc_type": "ostatní usnesení DR",
+   "years": [],
+   "created_on": "2021-11-24",
+   "received_on": "2021-12-17",
+   "filed_on": "2022-01-07",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=70044463&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL252/MSPH",
+   "doc_type": "ostatní usnesení DR",
+   "years": [],
+   "created_on": "2020-11-26",
+   "received_on": "2021-11-16",
+   "filed_on": "2021-11-29",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=69287687&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL251/MSPH",
+   "doc_type": "ostatní potvrzení o usnesení DR",
+   "years": [],
+   "created_on": "2021-03-25",
+   "received_on": "2021-05-12",
+   "filed_on": "2021-05-19",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=66431398&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL250/MSPH",
+   "doc_type": "ostatní potvrzení o usnesení DR",
+   "years": [],
+   "created_on": "2021-04-22",
+   "received_on": "2021-05-12",
+   "filed_on": "2021-05-19",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=66431385&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL249/MSPH",
+   "doc_type": "notářský zápis [NZ 526/2020]",
+   "years": [],
+   "created_on": "2020-06-29",
+   "received_on": null,
+   "filed_on": "2020-12-07",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=64284153&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL248/MSPH",
+   "doc_type": "notářský zápis [NZ 803/2020] , projekt fúze",
+   "years": [],
+   "created_on": "2020-09-24",
+   "received_on": null,
+   "filed_on": "2020-11-11",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=63976936&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL247/MSPH",
+   "doc_type": "notářský zápis [NZ 803/2020] , projekt fúze",
+   "years": [],
+   "created_on": "2020-09-24",
+   "received_on": "2020-09-24",
+   "filed_on": "2020-09-25",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=63426297&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL246/MSPH",
+   "doc_type": "účetní závěrka [2019] , výroční zpráva [2019] , zpráva o vztazích [2019] , zpráva auditora [2019] konsolidovaná",
+   "years": [
+    2019
+   ],
+   "created_on": "2019-12-31",
+   "received_on": "2020-07-16",
+   "filed_on": "2020-07-21",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=62573234&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL245/MSPH",
+   "doc_type": "notářský zápis [NZ 526/2020]",
+   "years": [],
+   "created_on": "2020-06-29",
+   "received_on": null,
+   "filed_on": "2020-07-07",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=62401785&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL244/MSPH",
+   "doc_type": "stanovy společnosti úplné znění stanov účinné od 30.6.2020",
+   "years": [
+    2020
+   ],
+   "created_on": null,
+   "received_on": null,
+   "filed_on": "2020-07-03",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=62371851&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL243/MSPH",
+   "doc_type": "notářský zápis [NZ 529/2020]",
+   "years": [],
+   "created_on": "2020-06-29",
+   "received_on": null,
+   "filed_on": "2020-07-03",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=62371762&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL242/MSPH",
+   "doc_type": "notářský zápis [NZ 526/2020]",
+   "years": [],
+   "created_on": "2020-06-29",
+   "received_on": null,
+   "filed_on": "2020-07-03",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=62371732&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL241/MSPH",
+   "doc_type": "ostatní potvrzení o usnesení DR",
+   "years": [],
+   "created_on": "2019-12-19",
+   "received_on": "2020-05-13",
+   "filed_on": "2020-05-20",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=61777344&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL240/MSPH",
+   "doc_type": "ostatní usnesení ze zasedání DR",
+   "years": [],
+   "created_on": "2019-12-19",
+   "received_on": "2020-01-10",
+   "filed_on": "2020-01-16",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=60461879&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL239/MSPH",
+   "doc_type": "ostatní zápis z 38. zasedání představenstva",
+   "years": [],
+   "created_on": "2019-12-19",
+   "received_on": "2020-01-10",
+   "filed_on": "2020-01-16",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=60461851&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL238/MSPH",
+   "doc_type": "notářský zápis [NZ 334/2019]",
+   "years": [],
+   "created_on": "2019-10-23",
+   "received_on": null,
+   "filed_on": "2019-12-19",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=60176737&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL237/MSPH",
+   "doc_type": "ostatní zápis z DR",
+   "years": [],
+   "created_on": "2019-05-20",
+   "received_on": "2019-10-25",
+   "filed_on": "2019-11-11",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=59680605&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL236/MSPH",
+   "doc_type": "notářský zápis [NZ 334/2019] , projekt přeměny - rozdělení odštěpením, sloučením",
+   "years": [],
+   "created_on": "2019-10-23",
+   "received_on": "2019-10-25",
+   "filed_on": "2019-10-31",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=59552719&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL235/MSPH",
+   "doc_type": "notářský zápis [NZ 501/2019]",
+   "years": [],
+   "created_on": "2019-06-27",
+   "received_on": null,
+   "filed_on": "2019-07-22",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=58333876&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL234/MSPH",
+   "doc_type": "stanovy společnosti",
+   "years": [],
+   "created_on": "2018-11-30",
+   "received_on": "2019-06-05",
+   "filed_on": "2019-06-07",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=57750369&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL233/MSPH",
+   "doc_type": "notářský zápis [NZ 1095/2018]",
+   "years": [],
+   "created_on": "2018-11-30",
+   "received_on": "2019-06-05",
+   "filed_on": "2019-06-07",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=57750368&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL232/MSPH",
+   "doc_type": "účetní závěrka [2018] , výroční zpráva [2018] , zpráva o vztazích [2018] , zpráva auditora [2018]",
+   "years": [
+    2018
+   ],
+   "created_on": "2018-12-31",
+   "received_on": "2019-05-28",
+   "filed_on": "2019-05-29",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=57627600&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL231/MSPH",
+   "doc_type": "notářský zápis [NZ 747/2018]",
+   "years": [],
+   "created_on": "2018-06-22",
+   "received_on": null,
+   "filed_on": "2018-10-15",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=54806127&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL230/MSPH",
+   "doc_type": "notářský zápis [NZ 747/2018]",
+   "years": [],
+   "created_on": "2018-06-22",
+   "received_on": null,
+   "filed_on": "2018-08-07",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=53985564&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL229/MSPH",
+   "doc_type": "účetní závěrka [2017] , výroční zpráva [2017] , zpráva o vztazích [2017] , zpráva auditora [2017] ÚZ konsolidovaná",
+   "years": [
+    2017
+   ],
+   "created_on": "2017-12-31",
+   "received_on": "2018-05-21",
+   "filed_on": "2018-05-23",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=52987067&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL228/MSPH",
+   "doc_type": "účetní závěrka [2016] , výroční zpráva [2016] , zpráva o vztazích [2016] , zpráva auditora [2016] konsolidovaná",
+   "years": [
+    2016
+   ],
+   "created_on": "2016-12-31",
+   "received_on": "2018-03-15",
+   "filed_on": "2018-03-16",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=52157344&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL227/MSPH",
+   "doc_type": "ostatní zápis z 2.řádného zasedání předst.",
+   "years": [],
+   "created_on": "2018-01-15",
+   "received_on": "2018-02-20",
+   "filed_on": "2018-02-27",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=51944391&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL226/MSPH",
+   "doc_type": "notářský zápis [NZ 1877/2017]",
+   "years": [],
+   "created_on": "2017-11-10",
+   "received_on": "2018-01-26",
+   "filed_on": "2018-01-26",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=51631391&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL225/MSPH",
+   "doc_type": "notářský zápis [NZ 498/2017] , projekt fúze",
+   "years": [],
+   "created_on": "2017-09-07",
+   "received_on": null,
+   "filed_on": "2017-12-14",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=51185015&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL224/MSPH",
+   "doc_type": "notářský zápis [NZ 498/2017] , projekt přeměny - rozdělení odštěpením, sloučením projekt přeměny - fúze sloučením",
+   "years": [],
+   "created_on": "2017-09-07",
+   "received_on": "2017-09-08",
+   "filed_on": "2017-09-11",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=49994292&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL223/MSPH",
+   "doc_type": "ostatní zápis ze zasedání představenstva",
+   "years": [],
+   "created_on": "2017-06-26",
+   "received_on": "2017-07-28",
+   "filed_on": "2017-08-16",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=49715849&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL222/MSPH",
+   "doc_type": "ostatní zápis ze zasedání DR",
+   "years": [],
+   "created_on": "2017-06-20",
+   "received_on": "2017-07-28",
+   "filed_on": "2017-08-16",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=49715812&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL221/MSPH",
+   "doc_type": "notářský zápis [NZ 1237/2017] , stanovy společnosti",
+   "years": [],
+   "created_on": "2017-06-21",
+   "received_on": null,
+   "filed_on": "2017-07-20",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=49376393&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL220/MSPH",
+   "doc_type": "stanovy společnosti",
+   "years": [],
+   "created_on": "2017-06-22",
+   "received_on": "2017-07-12",
+   "filed_on": "2017-07-17",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=49291112&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL219/MSPH",
+   "doc_type": "zpráva o vztazích za rok 2016",
+   "years": [
+    2016
+   ],
+   "created_on": "2016-12-31",
+   "received_on": "2017-05-03",
+   "filed_on": "2017-05-05",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=48406700&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL218/MSPH",
+   "doc_type": "zpráva o vztazích za rok 2015",
+   "years": [
+    2015
+   ],
+   "created_on": "2015-12-31",
+   "received_on": "2017-05-03",
+   "filed_on": "2017-05-05",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=48406699&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL217/MSPH",
+   "doc_type": "zpráva o vztazích za rok 2014",
+   "years": [
+    2014
+   ],
+   "created_on": "2014-12-31",
+   "received_on": "2017-05-03",
+   "filed_on": "2017-05-05",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=48406698&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL216/MSPH",
+   "doc_type": "účetní závěrka [2015] , výroční zpráva [2015] , zpráva o vztazích [2015] , zpráva auditora [2015]",
+   "years": [
+    2015
+   ],
+   "created_on": "2015-12-31",
+   "received_on": "2017-03-02",
+   "filed_on": "2017-03-10",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=47715338&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL215/MSPH",
+   "doc_type": "stanovy společnosti",
+   "years": [],
+   "created_on": "2016-04-11",
+   "received_on": "2016-11-28",
+   "filed_on": "2016-11-30",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=46388711&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL214/MSPH",
+   "doc_type": "notářský zápis [NZ 2551/2016]",
+   "years": [],
+   "created_on": "2016-06-20",
+   "received_on": "2016-08-01",
+   "filed_on": "2016-08-08",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=44823336&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL213/MSPH",
+   "doc_type": "ostatní zápis ze zasedání předst.",
+   "years": [],
+   "created_on": "2016-05-23",
+   "received_on": "2016-08-01",
+   "filed_on": "2016-08-08",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=44823310&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL212/MSPH",
+   "doc_type": "ostatní rozhodnutí o stat. orgánu",
+   "years": [],
+   "created_on": "2016-02-25",
+   "received_on": "2016-04-07",
+   "filed_on": "2016-05-06",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=43640355&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL211/MSPH",
+   "doc_type": "ostatní zápis ze zasedání DR /předst./",
+   "years": [],
+   "created_on": "2015-12-17",
+   "received_on": "2016-04-07",
+   "filed_on": "2016-05-06",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=43640108&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL210/MSPH",
+   "doc_type": "účetní závěrka [2014] , výroční zpráva [2014] , zpráva o vztazích [2014] , zpráva auditora [2014] za rok 2014/konsolidovaná",
+   "years": [
+    2014
+   ],
+   "created_on": "2014-12-31",
+   "received_on": "2016-01-22",
+   "filed_on": "2016-01-27",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=42179141&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL209/MSPH",
+   "doc_type": "ostatní zápis ze schůze",
+   "years": [],
+   "created_on": "2015-05-22",
+   "received_on": "2015-09-01",
+   "filed_on": "2015-09-25",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=40493644&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL208/MSPH",
+   "doc_type": "notářský zápis [NZ 287/2015]",
+   "years": [],
+   "created_on": "2015-06-12",
+   "received_on": "2015-09-01",
+   "filed_on": "2015-09-25",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=40493608&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL207/MSPH",
+   "doc_type": "výroční zpráva [2013] příloha",
+   "years": [
+    2013
+   ],
+   "created_on": "2013-12-31",
+   "received_on": "2015-01-08",
+   "filed_on": "2015-01-15",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=20960913&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL206/MSPH",
+   "doc_type": "účetní závěrka [2013] , výroční zpráva [2013] , zpráva o vztazích [2013] , zpráva auditora [2013] konsolidovaná",
+   "years": [
+    2013
+   ],
+   "created_on": "2013-12-31",
+   "received_on": "2015-01-08",
+   "filed_on": "2015-01-15",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=20960909&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL205/MSPH",
+   "doc_type": "notářský zápis [NZ 527/2014] , stanovy společnosti NZ 527/2014",
+   "years": [],
+   "created_on": "2014-06-27",
+   "received_on": "2014-11-07",
+   "filed_on": "2014-12-03",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=20544897&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL204/MSPH",
+   "doc_type": "stanovy společnosti",
+   "years": [],
+   "created_on": "2014-06-27",
+   "received_on": "2014-10-22",
+   "filed_on": "2014-11-13",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=20038236&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL203/MSPH",
+   "doc_type": "notářský zápis NZ 526/2014",
+   "years": [],
+   "created_on": "2014-06-27",
+   "received_on": "2014-08-19",
+   "filed_on": "2014-09-30",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=19788026&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL202/MSPH",
+   "doc_type": "účetní závěrka [2013] , zpráva auditora [2013]",
+   "years": [
+    2013
+   ],
+   "created_on": "2013-12-31",
+   "received_on": "2014-06-17",
+   "filed_on": "2014-07-14",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=17757025&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL201/MSPH",
+   "doc_type": "notářský zápis NZ 2583/2014-projekt fúze",
+   "years": [],
+   "created_on": "2014-04-28",
+   "received_on": "2014-04-29",
+   "filed_on": "2014-04-30",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=17611194&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL200/MSPH",
+   "doc_type": "výroční zpráva [2012] -příloha",
+   "years": [
+    2012
+   ],
+   "created_on": "2012-12-31",
+   "received_on": "2014-03-03",
+   "filed_on": "2014-03-04",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=17498403&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL199/MSPH",
+   "doc_type": "účetní závěrka [2012] , výroční zpráva [2012] , zpráva o vztazích [2012] , zpráva auditora [2012]",
+   "years": [
+    2012
+   ],
+   "created_on": "2012-12-31",
+   "received_on": "2014-03-03",
+   "filed_on": "2014-03-04",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=17498402&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL198/MSPH",
+   "doc_type": "ostatní zápis z DR - volba člena představenstva",
+   "years": [],
+   "created_on": "2013-12-19",
+   "received_on": "2014-01-31",
+   "filed_on": "2014-01-31",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=17463921&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL197/MSPH",
+   "doc_type": "ostatní zápis z DR - volba člena představenstva",
+   "years": [],
+   "created_on": "2011-09-21",
+   "received_on": "2014-01-22",
+   "filed_on": "2014-01-31",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=17463911&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL196/MSPH",
+   "doc_type": "ostatní zápis z jednání představenstva",
+   "years": [],
+   "created_on": "2013-12-17",
+   "received_on": "2014-01-22",
+   "filed_on": "2014-01-31",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=17463910&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL195/MSPH",
+   "doc_type": "zpráva auditora +zahaj.rozvaha k 1.1.2013",
+   "years": [
+    2013
+   ],
+   "created_on": "2013-01-01",
+   "received_on": "2013-09-13",
+   "filed_on": "2013-10-02",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=17275236&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL194/MSPH",
+   "doc_type": "účetní závěrka [2012] , zpráva auditora [2012]",
+   "years": [
+    2012
+   ],
+   "created_on": "2012-12-31",
+   "received_on": "2013-09-13",
+   "filed_on": "2013-10-02",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=17275235&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL193/MSPH",
+   "doc_type": "ostatní zápis z DR - volba čl. představenstva",
+   "years": [],
+   "created_on": "2013-06-27",
+   "received_on": "2013-08-23",
+   "filed_on": "2013-09-13",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=17241614&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL192/MSPH",
+   "doc_type": "notářský zápis NZ 287/2013",
+   "years": [],
+   "created_on": "2013-06-19",
+   "received_on": "2013-07-26",
+   "filed_on": "2013-08-20",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=17192008&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL191/MSPH",
+   "doc_type": "notářský zápis NZ 161/2013-projekt fúze",
+   "years": [],
+   "created_on": "2013-05-20",
+   "received_on": "2013-07-03",
+   "filed_on": "2012-07-03",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=17132879&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL190/MSPH",
+   "doc_type": "notářský zápis NZ 212/2013-projekt fúze",
+   "years": [],
+   "created_on": "2013-06-17",
+   "received_on": "2013-06-25",
+   "filed_on": "2013-06-26",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=17104837&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL189/MSPH",
+   "doc_type": "notářský zápis NZ 143/2013",
+   "years": [],
+   "created_on": "2013-04-11",
+   "received_on": "2013-05-06",
+   "filed_on": "2013-06-06",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=17072526&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL188/MSPH",
+   "doc_type": "ostatní smoluva o vkladu části podniku",
+   "years": [],
+   "created_on": "2013-01-14",
+   "received_on": "2013-04-12",
+   "filed_on": "2013-04-17",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=16987320&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL187/MSPH",
+   "doc_type": "notářský zápis NZ 2597/2012",
+   "years": [],
+   "created_on": "2012-12-18",
+   "received_on": "2013-01-22",
+   "filed_on": "2013-03-04",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=16909521&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL186/MSPH",
+   "doc_type": "ostatní odstoupení z funkce",
+   "years": [],
+   "created_on": "2013-01-24",
+   "received_on": "2013-02-14",
+   "filed_on": "2013-03-04",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=16909493&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL185/MSPH",
+   "doc_type": "výroční zpráva r. 2011 - příloha",
+   "years": [
+    2011
+   ],
+   "created_on": "2011-12-31",
+   "received_on": "2013-01-07",
+   "filed_on": "2013-01-14",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=16839577&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL184/MSPH",
+   "doc_type": "výroční zpráva r. 2011",
+   "years": [
+    2011
+   ],
+   "created_on": "2011-12-31",
+   "received_on": "2013-01-07",
+   "filed_on": "2013-01-14",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=16839576&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL183/MSPH",
+   "doc_type": "ostatní - smlouva o vkladu podniku",
+   "years": [],
+   "created_on": "2012-07-18",
+   "received_on": "2012-10-18",
+   "filed_on": "2012-10-23",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12291237&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL182/MSPH",
+   "doc_type": "ostatní zápis z mim. zas. předst.",
+   "years": [],
+   "created_on": "2012-05-22",
+   "received_on": null,
+   "filed_on": "2012-06-13",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12291235&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL181/MSPH",
+   "doc_type": "notářský zápis NZ 314/2012",
+   "years": [],
+   "created_on": "2012-06-26",
+   "received_on": null,
+   "filed_on": "2012-08-08",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12291232&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL180/MSPH",
+   "doc_type": "stanovy společnosti",
+   "years": [],
+   "created_on": "2012-06-26",
+   "received_on": "2012-08-08",
+   "filed_on": "2012-09-03",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12291227&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL179/MSPH",
+   "doc_type": "notářský zápis NZ 314/2012",
+   "years": [],
+   "created_on": "2012-06-26",
+   "received_on": "2012-08-08",
+   "filed_on": "2012-09-03",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12291223&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL178/MSPH",
+   "doc_type": "účetní závěrka , výroční zpráva , zpráva o vztazích , zpráva auditora 2011/PL/",
+   "years": [],
+   "created_on": "2011-12-31",
+   "received_on": "2012-05-24",
+   "filed_on": "2012-06-07",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12291220&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL177/MSPH",
+   "doc_type": "účetní závěrka , výroční zpráva , zpráva o vztazích , zpráva auditora 2011/AJ/",
+   "years": [],
+   "created_on": "2011-12-31",
+   "received_on": "2012-05-24",
+   "filed_on": "2012-06-07",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12291215&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL176/MSPH",
+   "doc_type": "účetní závěrka , výroční zpráva , zpráva o vztazích , zpráva auditora 2011/CZ/",
+   "years": [],
+   "created_on": "2011-12-31",
+   "received_on": "2012-05-24",
+   "filed_on": "2012-06-07",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12291214&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL175/MSPH",
+   "doc_type": "zpráva o vztazích -za rok 2011",
+   "years": [
+    2011
+   ],
+   "created_on": "2011-12-31",
+   "received_on": "2012-03-26",
+   "filed_on": "2012-03-29",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12291211&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL174/MSPH",
+   "doc_type": "ostatní -zápis DR č.125 /představ./",
+   "years": [],
+   "created_on": "2011-10-20",
+   "received_on": null,
+   "filed_on": "2012-03-16",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12291207&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL173/MSPH",
+   "doc_type": "ostatní zápis z představenstva",
+   "years": [],
+   "created_on": "2011-10-20",
+   "received_on": "2011-12-01",
+   "filed_on": "2011-12-04",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12291204&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL172/MSPH",
+   "doc_type": "stanovy společnosti",
+   "years": [],
+   "created_on": "2011-06-01",
+   "received_on": "2011-08-29",
+   "filed_on": "2011-10-17",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12291202&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL171/MSPH",
+   "doc_type": "ostatní zápis DRč. 100/předst./",
+   "years": [],
+   "created_on": "2009-08-20",
+   "received_on": "2011-10-12",
+   "filed_on": "2011-10-14",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12291200&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL170/MSPH",
+   "doc_type": "ostatní zápis DRč.45/předst./",
+   "years": [],
+   "created_on": "2008-05-21",
+   "received_on": "2011-10-12",
+   "filed_on": "2011-10-14",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12291198&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL169/MSPH",
+   "doc_type": "ostatní zápis z 30.zas.předst.",
+   "years": [],
+   "created_on": "2011-09-15",
+   "received_on": "2011-10-12",
+   "filed_on": "2011-10-14",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12291196&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL168/MSPH",
+   "doc_type": "ostatní zápis DR - volba/předst/",
+   "years": [],
+   "created_on": "2011-09-15",
+   "received_on": "2011-10-12",
+   "filed_on": "2011-10-14",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12291194&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL167/MSPH",
+   "doc_type": "notářský zápis NZ 218/2011",
+   "years": [],
+   "created_on": "2011-06-01",
+   "received_on": null,
+   "filed_on": "2011-08-24",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12291192&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL166/MSPH",
+   "doc_type": "ostatní org. schéma podniku v PL",
+   "years": [],
+   "created_on": null,
+   "received_on": null,
+   "filed_on": "2011-05-31",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12289952&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL165/MSPH",
+   "doc_type": "účetní závěrka , výroční zpráva , zpráva o vztazích , zpráva auditora r.2010 v PL",
+   "years": [
+    2010
+   ],
+   "created_on": "2010-12-31",
+   "received_on": null,
+   "filed_on": "2011-05-31",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12289949&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL164/MSPH",
+   "doc_type": "ostatní org. schéma podniku v AJ",
+   "years": [],
+   "created_on": null,
+   "received_on": null,
+   "filed_on": "2011-05-31",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12289947&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL163/MSPH",
+   "doc_type": "účetní závěrka , výroční zpráva , zpráva o vztazích , zpráva auditora r.2010 v AJ",
+   "years": [
+    2010
+   ],
+   "created_on": "2010-12-31",
+   "received_on": null,
+   "filed_on": "2011-05-31",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12289945&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL162/MSPH",
+   "doc_type": "ostatní organizační schéma podniku",
+   "years": [],
+   "created_on": null,
+   "received_on": null,
+   "filed_on": "2011-05-31",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12289942&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL161/MSPH",
+   "doc_type": "účetní závěrka , výroční zpráva , zpráva o vztazích , zpráva auditora r.2010",
+   "years": [
+    2010
+   ],
+   "created_on": "2010-12-31",
+   "received_on": null,
+   "filed_on": "2011-05-31",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12289939&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL160/MSPH",
+   "doc_type": "zpráva o vztazích za rok 2010",
+   "years": [
+    2010
+   ],
+   "created_on": "2010-12-31",
+   "received_on": "2011-04-18",
+   "filed_on": "2011-04-19",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12289936&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL159/MSPH",
+   "doc_type": "výroční zpráva r.2009 - příloha",
+   "years": [
+    2009
+   ],
+   "created_on": "2009-12-31",
+   "received_on": "2010-11-10",
+   "filed_on": "2010-11-10",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12289932&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL158/MSPH",
+   "doc_type": "výroční zpráva r.2009-konsolidovaná - oprava",
+   "years": [
+    2009
+   ],
+   "created_on": "2009-12-31",
+   "received_on": "2010-11-10",
+   "filed_on": "2010-11-10",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12289928&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL157/MSPH",
+   "doc_type": "účetní závěrka , výroční zpráva , zpráva o vztazích , zpráva auditora r.2009-konsolidovaná",
+   "years": [
+    2009
+   ],
+   "created_on": "2009-12-31",
+   "received_on": "2010-11-10",
+   "filed_on": "2010-11-10",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12289922&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL156/MSPH",
+   "doc_type": "notářský zápis , stanovy společnosti NZ 333/2010",
+   "years": [],
+   "created_on": "2010-06-29",
+   "received_on": null,
+   "filed_on": "2010-11-03",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12289919&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL155/MSPH",
+   "doc_type": "ostatní - zápis mimoř. představen.",
+   "years": [],
+   "created_on": "2010-06-29",
+   "received_on": null,
+   "filed_on": "2010-08-26",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12289918&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL154/MSPH",
+   "doc_type": "stanovy společnosti",
+   "years": [],
+   "created_on": "2010-06-29",
+   "received_on": "2010-07-23",
+   "filed_on": "2010-07-27",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12289914&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL153/MSPH",
+   "doc_type": "účetní závěrka , výroční zpráva , zpráva o vztazích , zpráva auditora r.2009",
+   "years": [
+    2009
+   ],
+   "created_on": "2009-12-31",
+   "received_on": "2010-05-25",
+   "filed_on": "2010-05-28",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12289912&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL152/MSPH",
+   "doc_type": "notářský zápis NZ 233/2009",
+   "years": [],
+   "created_on": "2009-05-13",
+   "received_on": null,
+   "filed_on": "2010-05-12",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12289909&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL151/MSPH",
+   "doc_type": "zpráva o vztazích za rok 2009",
+   "years": [
+    2009
+   ],
+   "created_on": "2009-12-31",
+   "received_on": "2010-04-28",
+   "filed_on": "2010-04-28",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12289906&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL150/MSPH",
+   "doc_type": "stanovy společnosti",
+   "years": [],
+   "created_on": "2010-04-06",
+   "received_on": "2010-04-14",
+   "filed_on": "2010-04-16",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12289902&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL149/MSPH",
+   "doc_type": "podpisové vzory /bez data/",
+   "years": [],
+   "created_on": null,
+   "received_on": null,
+   "filed_on": "2010-02-25",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12289899&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL148/MSPH",
+   "doc_type": "ostatní -zápis ze zasedání předst.",
+   "years": [],
+   "created_on": "2010-01-27",
+   "received_on": null,
+   "filed_on": "2010-02-25",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12289895&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL147/MSPH",
+   "doc_type": "ostatní -zápis DR/volba předst./",
+   "years": [],
+   "created_on": "2009-11-26",
+   "received_on": null,
+   "filed_on": "2010-02-25",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12289892&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL146/MSPH",
+   "doc_type": "podpisové vzory",
+   "years": [],
+   "created_on": "2009-12-21",
+   "received_on": null,
+   "filed_on": "2010-01-14",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12289889&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL145/MSPH",
+   "doc_type": "ostatní -zápis ze zased.představenstva",
+   "years": [],
+   "created_on": "2009-12-16",
+   "received_on": null,
+   "filed_on": "2010-01-14",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12289887&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL144/MSPH",
+   "doc_type": "ostatní -zápis z DR-volba představ.",
+   "years": [],
+   "created_on": "2009-06-25",
+   "received_on": null,
+   "filed_on": "2010-01-14",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12289884&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL143/MSPH",
+   "doc_type": "ostatní organizační schéma společ.",
+   "years": [],
+   "created_on": null,
+   "received_on": "2010-01-08",
+   "filed_on": "2010-01-11",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12289882&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL142/MSPH",
+   "doc_type": "účetní závěrka , výroční zpráva , zpráva o vztazích , zpráva auditora r.2008-konsolidovaná",
+   "years": [
+    2008
+   ],
+   "created_on": "2008-12-31",
+   "received_on": "2010-01-08",
+   "filed_on": "2010-01-11",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12289880&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL141/MSPH",
+   "doc_type": "notářský zápis , stanovy společnosti NZ 234/2009",
+   "years": [],
+   "created_on": "2009-05-13",
+   "received_on": "2009-08-03",
+   "filed_on": "2009-09-22",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12289878&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL140/MSPH",
+   "doc_type": "notářský zápis NZ 232/2009 + ÚZ",
+   "years": [],
+   "created_on": "2009-05-13",
+   "received_on": null,
+   "filed_on": "2009-07-13",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12284896&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL139/MSPH",
+   "doc_type": "stanovy společnosti",
+   "years": [],
+   "created_on": "2009-03-09",
+   "received_on": "2009-05-12",
+   "filed_on": "2009-05-13",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12284895&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL138/MSPH",
+   "doc_type": "notářský zápis -NZ34/09",
+   "years": [],
+   "created_on": "2009-01-22",
+   "received_on": "2008-02-12",
+   "filed_on": "2009-04-21",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12284893&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL137/MSPH",
+   "doc_type": "posudek znalce č.04/03-2.díl",
+   "years": [],
+   "created_on": "2003-05-30",
+   "received_on": "2004-06-23",
+   "filed_on": "2009-02-24",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12284890&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL136/MSPH",
+   "doc_type": "posudek znalce č.04/03-1.díl",
+   "years": [],
+   "created_on": "2003-05-30",
+   "received_on": "2004-06-23",
+   "filed_on": "2009-02-24",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12284888&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL135/MSPH",
+   "doc_type": "posudek znalce č.667-02-Duben 2002",
+   "years": [
+    2002
+   ],
+   "created_on": null,
+   "received_on": "2004-06-23",
+   "filed_on": "2009-02-24",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12284885&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL134/MSPH",
+   "doc_type": "posudek znalce č.666-02-Duben 2002",
+   "years": [
+    2002
+   ],
+   "created_on": null,
+   "received_on": "2004-06-23",
+   "filed_on": "2009-02-24",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12284882&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL133/MSPH",
+   "doc_type": "posudek znalce č.665-02-Duben 2002",
+   "years": [
+    2002
+   ],
+   "created_on": null,
+   "received_on": "2004-06-23",
+   "filed_on": "2009-02-24",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12284879&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL132/MSPH",
+   "doc_type": "podpisové vzory",
+   "years": [],
+   "created_on": "2008-06-02",
+   "received_on": null,
+   "filed_on": "2008-06-26",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12284874&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL131/MSPH",
+   "doc_type": "účetní závěrka , výroční zpráva , zpráva o vztazích , zpráva auditora r.2007",
+   "years": [
+    2007
+   ],
+   "created_on": "2007-12-31",
+   "received_on": "2008-08-21",
+   "filed_on": "2008-08-25",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12284870&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL130/MSPH",
+   "doc_type": "ostatní zpráva o vlastním kapit. r.07",
+   "years": [],
+   "created_on": null,
+   "received_on": "2008-08-21",
+   "filed_on": "2008-08-25",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12284867&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL129/MSPH",
+   "doc_type": "notářský zápis , stanovy společnosti NZ 249/2008",
+   "years": [],
+   "created_on": "2008-05-21",
+   "received_on": null,
+   "filed_on": "2008-06-11",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12284864&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL128/MSPH",
+   "doc_type": "stanovy společnosti",
+   "years": [],
+   "created_on": "2008-05-21",
+   "received_on": "2008-06-04",
+   "filed_on": "2008-06-04",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12284861&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL127/MSPH",
+   "doc_type": "ostatní -zápis z 80.zasedání DR/předst",
+   "years": [],
+   "created_on": "2007-10-18",
+   "received_on": "2008-02-29",
+   "filed_on": "2008-05-21",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12284858&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL126/MSPH",
+   "doc_type": "ostatní -zápis z5.zased.představenstva",
+   "years": [],
+   "created_on": "2008-02-11",
+   "received_on": "2008-02-29",
+   "filed_on": "2008-05-21",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12284855&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL125/MSPH",
+   "doc_type": "podpisové vzory",
+   "years": [],
+   "created_on": "2008-02-25",
+   "received_on": "2008-02-29",
+   "filed_on": "2008-05-21",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12284852&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL124/MSPH",
+   "doc_type": "ostatní - schéma bez data",
+   "years": [],
+   "created_on": null,
+   "received_on": "2008-05-06",
+   "filed_on": "2008-05-12",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12284848&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL123/MSPH",
+   "doc_type": "účetní závěrka , výroční zpráva , zpráva o vztazích , zpráva auditora - r.2007",
+   "years": [
+    2007
+   ],
+   "created_on": "2007-12-31",
+   "received_on": "2008-05-06",
+   "filed_on": "2008-05-12",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12284844&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL122/MSPH",
+   "doc_type": "ostatní návrh smlouvy o fúzi",
+   "years": [],
+   "created_on": null,
+   "received_on": "2008-04-17",
+   "filed_on": "2008-04-18",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12284839&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL121/MSPH",
+   "doc_type": "ostatní návrh smlouvy o fúzi",
+   "years": [],
+   "created_on": null,
+   "received_on": "2008-04-17",
+   "filed_on": "2008-04-18",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12284836&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL120/MSPH",
+   "doc_type": "ostatní - návrh sml.o fúzi",
+   "years": [],
+   "created_on": null,
+   "received_on": "2008-04-15",
+   "filed_on": "2008-04-16",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12284833&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL119/MSPH",
+   "doc_type": "podpisové vzory + čestné prohlášení",
+   "years": [],
+   "created_on": "2007-12-10",
+   "received_on": null,
+   "filed_on": "2007-12-17",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12284830&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL118/MSPH",
+   "doc_type": "ostatní - zápis DR/předst./",
+   "years": [],
+   "created_on": "2007-10-18",
+   "received_on": null,
+   "filed_on": "2007-12-17",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12284827&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL117/MSPH",
+   "doc_type": "ostatní -zápis z 76.zasedání DR/předst",
+   "years": [],
+   "created_on": "2007-05-17",
+   "received_on": "2007-06-27",
+   "filed_on": "2007-06-27",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12284823&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL116/MSPH",
+   "doc_type": "zpráva auditora -zahaj.rozvaha k 1.1.07",
+   "years": [],
+   "created_on": "2007-01-01",
+   "received_on": null,
+   "filed_on": "2007-06-29",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12284819&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL115/MSPH",
+   "doc_type": "účetní závěrka , zpráva auditora r.2006/B512-Ústí nad Labem/",
+   "years": [
+    2006
+   ],
+   "created_on": "2006-12-31",
+   "received_on": null,
+   "filed_on": "2007-06-29",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12284816&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL114/MSPH",
+   "doc_type": "účetní závěrka , zpráva auditora r.2006/B390-Plzeň/",
+   "years": [
+    2006
+   ],
+   "created_on": "2006-12-31",
+   "received_on": null,
+   "filed_on": "2007-06-29",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12284812&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL113/MSPH",
+   "doc_type": "účetní závěrka , zpráva auditora r.2006/B1008-Hr.Králové/",
+   "years": [
+    2006
+   ],
+   "created_on": "2006-12-31",
+   "received_on": null,
+   "filed_on": "2007-06-29",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12284809&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL112/MSPH",
+   "doc_type": "účetní závěrka , zpráva auditora r.2006/B2356-Praha/",
+   "years": [
+    2006
+   ],
+   "created_on": "2006-12-31",
+   "received_on": null,
+   "filed_on": "2007-06-29",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12284806&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL111/MSPH",
+   "doc_type": "účetní závěrka , zpráva auditora r.2006/B745-Ostrava/",
+   "years": [
+    2006
+   ],
+   "created_on": "2006-12-31",
+   "received_on": null,
+   "filed_on": "2007-06-29",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12284802&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL110/MSPH",
+   "doc_type": "účetní závěrka , zpráva auditora r.2006",
+   "years": [
+    2006
+   ],
+   "created_on": "2006-12-31",
+   "received_on": null,
+   "filed_on": "2007-06-29",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12284800&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL109/MSPH",
+   "doc_type": "notářský zápis -NZ141/07-sml.o fúzi",
+   "years": [],
+   "created_on": "2007-06-28",
+   "received_on": null,
+   "filed_on": "2007-06-29",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12284799&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL108/MSPH",
+   "doc_type": "notářský zápis -NZ140/07+příl.k fúzi",
+   "years": [],
+   "created_on": "2007-06-28",
+   "received_on": null,
+   "filed_on": "2007-06-29",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12284793&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL107/MSPH",
+   "doc_type": "notářský zápis -NZ139/07+příl.k fúzi",
+   "years": [],
+   "created_on": "2007-06-28",
+   "received_on": null,
+   "filed_on": "2007-06-29",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12284789&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL106/MSPH",
+   "doc_type": "notářský zápis -NZ138/07+příl.k fúzi",
+   "years": [],
+   "created_on": "2007-06-28",
+   "received_on": null,
+   "filed_on": "2007-06-29",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12284784&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL105/MSPH",
+   "doc_type": "notářský zápis -NZ137/07+příl.k fúzi",
+   "years": [],
+   "created_on": "2007-06-28",
+   "received_on": null,
+   "filed_on": "2007-06-29",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12284780&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL104/MSPH",
+   "doc_type": "notářský zápis -NZ136/07+příl.k fúzi",
+   "years": [],
+   "created_on": "2007-06-28",
+   "received_on": null,
+   "filed_on": "2007-06-29",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12284778&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL103/MSPH",
+   "doc_type": "notářský zápis -NZ135/07+příl.k fúzi",
+   "years": [],
+   "created_on": "2007-06-28",
+   "received_on": null,
+   "filed_on": "2007-06-29",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12284775&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL102/MSPH",
+   "doc_type": "účetní závěrka , výroční zpráva , zpráva o vztazích , zpráva auditora - r.2006",
+   "years": [
+    2006
+   ],
+   "created_on": "2006-12-31",
+   "received_on": "2007-08-16",
+   "filed_on": "2007-08-29",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12284772&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL100/MSPH",
+   "doc_type": "notářský zápis NZ 210/2007",
+   "years": [],
+   "created_on": "2007-04-23",
+   "received_on": "2007-06-15",
+   "filed_on": "2007-08-21",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12284769&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL99/MSPH",
+   "doc_type": "ostatní -zápis z 74.zasedání DR/předst",
+   "years": [],
+   "created_on": "2007-02-22",
+   "received_on": null,
+   "filed_on": "2007-04-19",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12259174&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL98/MSPH",
+   "doc_type": "podpisové vzory +ČP",
+   "years": [],
+   "created_on": "2007-03-08",
+   "received_on": null,
+   "filed_on": "2007-04-19",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12259171&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL97/MSPH",
+   "doc_type": "ostatní -návrh sml. o fúzi",
+   "years": [],
+   "created_on": null,
+   "received_on": "2007-05-22",
+   "filed_on": "2007-05-22",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12259170&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL96/MSPH",
+   "doc_type": "účetní závěrka - volná příloha r.2006",
+   "years": [
+    2006
+   ],
+   "created_on": "2006-12-31",
+   "received_on": "2007-05-17",
+   "filed_on": "2007-05-18",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12259169&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL95/MSPH",
+   "doc_type": "účetní závěrka , výroční zpráva , zpráva o vztazích , zpráva auditora - r.2006",
+   "years": [
+    2006
+   ],
+   "created_on": "2006-12-31",
+   "received_on": "2007-05-17",
+   "filed_on": "2007-05-18",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12259168&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL94/MSPH",
+   "doc_type": "ostatní -pověření p.Mgr.Ekla",
+   "years": [],
+   "created_on": "2005-02-21",
+   "received_on": "2007-02-08",
+   "filed_on": "2007-02-12",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12259167&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL93/MSPH",
+   "doc_type": "notářský zápis -NZ538/05+sml.o vkl.č.podniku",
+   "years": [],
+   "created_on": "2005-11-07",
+   "received_on": "2007-02-08",
+   "filed_on": "2007-02-12",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12259165&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL92/MSPH",
+   "doc_type": "notářský zápis NZ313/05+náv.sml.o vkl.č.podni",
+   "years": [],
+   "created_on": "2005-06-30",
+   "received_on": "2007-02-08",
+   "filed_on": "2007-02-12",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12259163&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL91/MSPH",
+   "doc_type": "podpisové vzory",
+   "years": [],
+   "created_on": "2006-11-16",
+   "received_on": null,
+   "filed_on": "2007-01-16",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12259159&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL90/MSPH",
+   "doc_type": "ostatní -zápis z 68.zas.DR/předst.",
+   "years": [],
+   "created_on": "2006-08-29",
+   "received_on": null,
+   "filed_on": "2006-10-07",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12259150&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL89/MSPH",
+   "doc_type": "ostatní -zápis z 69.zas.DR/předst.",
+   "years": [],
+   "created_on": "2006-09-21",
+   "received_on": null,
+   "filed_on": "2006-10-07",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12259147&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL86/MSPH",
+   "doc_type": "účetní závěrka , výroční zpráva , zpráva o vztazích , zpráva auditora r.2005",
+   "years": [
+    2005
+   ],
+   "created_on": "2005-12-31",
+   "received_on": "2006-10-11",
+   "filed_on": "2006-10-11",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12259144&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL85/MSPH",
+   "doc_type": "ostatní -zápis z 19.zased.představenst",
+   "years": [],
+   "created_on": "2006-05-10",
+   "received_on": null,
+   "filed_on": "2006-09-18",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12259141&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL84/MSPH",
+   "doc_type": "ostatní -zápis z 67.zas.DR/předst.",
+   "years": [],
+   "created_on": "2006-06-23",
+   "received_on": null,
+   "filed_on": "2006-09-18",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12251013&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL83/MSPH",
+   "doc_type": "notářský zápis -NZ336/06",
+   "years": [],
+   "created_on": "2006-06-29",
+   "received_on": null,
+   "filed_on": "2006-09-18",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12251010&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL80/MSPH",
+   "doc_type": "podpisové vzory",
+   "years": [],
+   "created_on": "2006-04-27",
+   "received_on": null,
+   "filed_on": "2006-07-18",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12251008&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL79/MSPH",
+   "doc_type": "ostatní -zápis z 36.mimoř.zas,DR/předs",
+   "years": [],
+   "created_on": "2006-04-20",
+   "received_on": null,
+   "filed_on": "2006-07-18",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12251006&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL78/MSPH",
+   "doc_type": "účetní závěrka , výroční zpráva , zpráva o vztazích , zpráva auditora r.2005",
+   "years": [
+    2005
+   ],
+   "created_on": "2005-12-31",
+   "received_on": "2006-05-10",
+   "filed_on": "2006-05-11",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12251001&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL77/MSPH",
+   "doc_type": "ostatní -sml.o prodeji části podniku",
+   "years": [],
+   "created_on": null,
+   "received_on": "2006-04-21",
+   "filed_on": "2006-04-26",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12250996&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL75/MSPH",
+   "doc_type": "podpisové vzory",
+   "years": [],
+   "created_on": "2006-01-09",
+   "received_on": null,
+   "filed_on": "2006-03-02",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12250991&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL74/MSPH",
+   "doc_type": "ostatní -zápis z 62.zas.DR/předst.",
+   "years": [],
+   "created_on": "2006-01-26",
+   "received_on": null,
+   "filed_on": "2006-03-02",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12250987&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL73/MSPH",
+   "doc_type": "ostatní -výp.ze záp.61.zas.DR/předst.",
+   "years": [],
+   "created_on": "2005-12-15",
+   "received_on": null,
+   "filed_on": "2006-01-25",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12250983&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL72/MSPH",
+   "doc_type": "podpisové vzory",
+   "years": [],
+   "created_on": "2005-12-20",
+   "received_on": null,
+   "filed_on": "2006-01-25",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12250978&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL71/MSPH",
+   "doc_type": "podpisové vzory",
+   "years": [],
+   "created_on": "2006-01-09",
+   "received_on": null,
+   "filed_on": "2006-01-25",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12250976&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL70/MSPH",
+   "doc_type": "posudek znalce č.02-8/05",
+   "years": [],
+   "created_on": "2005-08-22",
+   "received_on": "2005-12-22",
+   "filed_on": "2005-12-22",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12250972&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL69/MSPH",
+   "doc_type": "posudek znalce č.02-8/2005+ÚZ r.2004",
+   "years": [
+    2004
+   ],
+   "created_on": "2005-08-22",
+   "received_on": "2005-12-22",
+   "filed_on": "2005-12-22",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12250968&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL68/MSPH",
+   "doc_type": "účetní závěrka , výroční zpráva , zpráva o vztazích , zpráva auditora r.2004",
+   "years": [
+    2004
+   ],
+   "created_on": "2004-12-31",
+   "received_on": "2005-09-26",
+   "filed_on": "2005-09-27",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12250965&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL67/MSPH",
+   "doc_type": "ostatní -zápis z 34.mimoř.zas.DR/předs",
+   "years": [],
+   "created_on": "2005-06-20",
+   "received_on": "2005-07-21",
+   "filed_on": "2005-09-21",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12250957&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL65/MSPH",
+   "doc_type": "notářský zápis -NZ290/05",
+   "years": [],
+   "created_on": "2005-06-20",
+   "received_on": "2005-07-21",
+   "filed_on": "2005-09-21",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12250954&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL64/MSPH",
+   "doc_type": "stanovy společnosti",
+   "years": [],
+   "created_on": "2005-01-21",
+   "received_on": "2005-05-17",
+   "filed_on": "2005-05-23",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12250952&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL63/MSPH",
+   "doc_type": "účetní závěrka , výroční zpráva , zpráva o vztazích , zpráva auditora r.2004",
+   "years": [
+    2004
+   ],
+   "created_on": "2004-12-31",
+   "received_on": "2005-05-17",
+   "filed_on": "2005-05-23",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12250949&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL62/MSPH",
+   "doc_type": "ostatní návrh sml. o vkladu části podn",
+   "years": [],
+   "created_on": null,
+   "received_on": "2005-05-17",
+   "filed_on": "2005-05-23",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12250946&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL61/MSPH",
+   "doc_type": "ostatní návrh sml. o vkl. části podn.",
+   "years": [],
+   "created_on": null,
+   "received_on": "2005-05-17",
+   "filed_on": "2005-05-23",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12250944&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL60/MSPH",
+   "doc_type": "notářský zápis , stanovy společnosti -NZ56/05",
+   "years": [],
+   "created_on": "2005-01-21",
+   "received_on": null,
+   "filed_on": "2005-04-27",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12250941&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL59/MSPH",
+   "doc_type": "stanovy společnosti",
+   "years": [],
+   "created_on": "2005-01-21",
+   "received_on": null,
+   "filed_on": "2005-03-10",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12250938&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL58/MSPH",
+   "doc_type": "podpisové vzory",
+   "years": [],
+   "created_on": "2004-10-25",
+   "received_on": null,
+   "filed_on": "2004-12-28",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12250935&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL57/MSPH",
+   "doc_type": "ostatní -zápis z 48.zas.DR/předst.",
+   "years": [],
+   "created_on": "2004-10-21",
+   "received_on": null,
+   "filed_on": "2004-12-28",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12250932&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL56/MSPH",
+   "doc_type": "notářský zápis -NZ714/04",
+   "years": [],
+   "created_on": "2004-10-27",
+   "received_on": null,
+   "filed_on": "2004-12-28",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12250927&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL54/MSPH",
+   "doc_type": "notářský zápis Nz 374/2004",
+   "years": [],
+   "created_on": "2004-06-17",
+   "received_on": null,
+   "filed_on": "2004-09-06",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12250922&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL53/MSPH",
+   "doc_type": "ostatní zápis z 26.mimoř.zas.DR/předst",
+   "years": [],
+   "created_on": "2004-07-09",
+   "received_on": null,
+   "filed_on": "2004-09-06",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12190863&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL52/MSPH",
+   "doc_type": "účetní závěrka , výroční zpráva , zpráva o vztazích , zpráva auditora r.2003",
+   "years": [
+    2003
+   ],
+   "created_on": "2003-12-31",
+   "received_on": "2004-08-10",
+   "filed_on": "2004-08-12",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12190861&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL51/MSPH",
+   "doc_type": "stanovy společnosti",
+   "years": [],
+   "created_on": "2004-06-17",
+   "received_on": "2004-07-14",
+   "filed_on": "2004-08-03",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12190859&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL50/MSPH",
+   "doc_type": "podpisové vzory",
+   "years": [],
+   "created_on": "2004-04-30",
+   "received_on": "2004-05-25",
+   "filed_on": "2004-06-03",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12190856&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL49/MSPH",
+   "doc_type": "zpráva o vztazích r.2003",
+   "years": [
+    2003
+   ],
+   "created_on": "2003-12-31",
+   "received_on": "2004-04-30",
+   "filed_on": "2004-05-05",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12190854&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL48/MSPH",
+   "doc_type": "účetní závěrka , výroční zpráva , zpráva o vztazích , zpráva auditora r.2003",
+   "years": [
+    2003
+   ],
+   "created_on": "2003-12-31",
+   "received_on": "2004-04-30",
+   "filed_on": "2004-05-05",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12190852&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL47/MSPH",
+   "doc_type": "podpisové vzory -1x",
+   "years": [],
+   "created_on": "2003-11-10",
+   "received_on": null,
+   "filed_on": "2004-02-04",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12190850&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL46/MSPH",
+   "doc_type": "ostatní zápis ze49.jed.představenstva",
+   "years": [],
+   "created_on": "2003-11-03",
+   "received_on": null,
+   "filed_on": "2004-02-04",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12190848&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL45/MSPH",
+   "doc_type": "ostatní zápis z 22.mimoř.jed.DR/předs.",
+   "years": [],
+   "created_on": "2003-10-31",
+   "received_on": null,
+   "filed_on": "2004-02-04",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12190846&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL44/MSPH",
+   "doc_type": "ostatní -zápis z 37zas.DR/předst.",
+   "years": [],
+   "created_on": "2003-10-23",
+   "received_on": null,
+   "filed_on": "2004-02-04",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12190844&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL43/MSPH",
+   "doc_type": "ostatní zápis z 41.zas.DR/předst.",
+   "years": [],
+   "created_on": "2004-02-19",
+   "received_on": null,
+   "filed_on": "2004-03-25",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12190842&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL42/MSPH",
+   "doc_type": "ostatní zápis z 7.zased.představenstva",
+   "years": [],
+   "created_on": "2004-02-23",
+   "received_on": null,
+   "filed_on": "2004-03-25",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12190839&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL41/MSPH",
+   "doc_type": "podpisové vzory -1x",
+   "years": [],
+   "created_on": "2004-02-23",
+   "received_on": null,
+   "filed_on": "2004-03-25",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12190836&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL40/MSPH",
+   "doc_type": "ostatní zápis z 9.zased.představenstva",
+   "years": [],
+   "created_on": "2003-02-24",
+   "received_on": "2003-04-09",
+   "filed_on": "2003-08-18",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12190835&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL38/MSPH",
+   "doc_type": "ostatní zápis z 14.mim.zas.DR/předst.",
+   "years": [],
+   "created_on": "2003-02-24",
+   "received_on": "2003-04-09",
+   "filed_on": "2003-08-18",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12190834&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL36/MSPH",
+   "doc_type": "stanovy společnosti",
+   "years": [],
+   "created_on": "2002-06-11",
+   "received_on": "2003-04-09",
+   "filed_on": "2003-08-18",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12190832&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL35/MSPH",
+   "doc_type": "notářský zápis NZ73/2003",
+   "years": [],
+   "created_on": "2003-02-24",
+   "received_on": "2003-04-09",
+   "filed_on": "2003-08-18",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12190829&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL33/MSPH",
+   "doc_type": "notářský zápis NZ 272/2003 N 380/2003",
+   "years": [],
+   "created_on": "2003-06-17",
+   "received_on": "2003-08-21",
+   "filed_on": "2003-08-27",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12190827&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL32/MSPH",
+   "doc_type": "notářský zápis NZ 73/2003 N 97/2003",
+   "years": [],
+   "created_on": "2003-02-24",
+   "received_on": "2003-08-21",
+   "filed_on": "2003-08-27",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12190825&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL30/MSPH",
+   "doc_type": "účetní závěrka , výroční zpráva , zpráva o vztazích , zpráva auditora r.02",
+   "years": [],
+   "created_on": "2002-12-31",
+   "received_on": "2003-07-16",
+   "filed_on": "2003-07-23",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12190823&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL29/MSPH",
+   "doc_type": "účetní závěrka , výroční zpráva , zpráva o vztazích , zpráva auditora r.02",
+   "years": [],
+   "created_on": "2002-12-31",
+   "received_on": "2003-07-16",
+   "filed_on": "2003-07-21",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12190821&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL28/MSPH",
+   "doc_type": "posudek znalce , podpisové vzory č.665-02",
+   "years": [],
+   "created_on": null,
+   "received_on": "2003-07-16",
+   "filed_on": "2003-07-21",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12190817&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL27/MSPH",
+   "doc_type": "stanovy společnosti",
+   "years": [],
+   "created_on": "2003-06-17",
+   "received_on": "2003-07-16",
+   "filed_on": "2003-07-21",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12190816&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL26/MSPH",
+   "doc_type": "smlouva o prodeji/převodu -části podniku+přílohy",
+   "years": [],
+   "created_on": "2003-03-18",
+   "received_on": "2003-04-02",
+   "filed_on": "2003-04-11",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12190815&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL25/MSPH",
+   "doc_type": "účetní závěrka , výroční zpráva , zpráva o vztazích , zpráva auditora r.2002",
+   "years": [
+    2002
+   ],
+   "created_on": "2002-12-31",
+   "received_on": "2003-04-30",
+   "filed_on": "2003-05-06",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12190814&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL24/MSPH",
+   "doc_type": "podpisové vzory",
+   "years": [],
+   "created_on": "2003-03-25",
+   "received_on": null,
+   "filed_on": "2003-01-17",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12190813&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL23/MSPH",
+   "doc_type": "notářský zápis , stanovy společnosti NZ274/2001",
+   "years": [],
+   "created_on": "2001-07-04",
+   "received_on": null,
+   "filed_on": "2003-01-17",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12190812&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL22/MSPH",
+   "doc_type": "účetní závěrka k 30.9.2002-VZaZ",
+   "years": [
+    2002
+   ],
+   "created_on": "2002-11-06",
+   "received_on": "2003-01-21",
+   "filed_on": "2003-01-22",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12190811&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL21/MSPH",
+   "doc_type": "účetní závěrka 2000,2001",
+   "years": [
+    2001,
+    2000
+   ],
+   "created_on": null,
+   "received_on": "2003-01-21",
+   "filed_on": "2003-01-22",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12190810&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL20/MSPH",
+   "doc_type": "posudek znalce č.B 52/2002",
+   "years": [],
+   "created_on": "2002-11-07",
+   "received_on": "2003-01-21",
+   "filed_on": "2003-01-22",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12190809&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL19/MSPH",
+   "doc_type": "ostatní -smlouva o prod.části podniku",
+   "years": [],
+   "created_on": null,
+   "received_on": "2003-01-21",
+   "filed_on": "2003-01-22",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12190808&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL18/MSPH",
+   "doc_type": "stanovy společnosti",
+   "years": [],
+   "created_on": "2002-06-11",
+   "received_on": "2002-11-19",
+   "filed_on": "2002-11-28",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12190807&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL16/MSPH",
+   "doc_type": "ostatní zápis-36.zased.představenstva",
+   "years": [],
+   "created_on": "2002-11-11",
+   "received_on": "2002-11-19",
+   "filed_on": "2002-11-28",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12190801&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL15/MSPH",
+   "doc_type": "ostatní zápis z 12.mim.jed.DR/předs.",
+   "years": [],
+   "created_on": "2002-11-06",
+   "received_on": "2002-11-19",
+   "filed_on": "2002-11-28",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12190798&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL14/MSPH",
+   "doc_type": "ostatní zápis-33.zased.představenstva",
+   "years": [],
+   "created_on": "2002-10-21",
+   "received_on": "2002-11-19",
+   "filed_on": "2002-11-28",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12190797&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL13/MSPH",
+   "doc_type": "ostatní odstoupení z funkce/JUDr.Cestr",
+   "years": [],
+   "created_on": "2002-10-20",
+   "received_on": "2002-11-19",
+   "filed_on": "2002-11-28",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12190796&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL12/MSPH",
+   "doc_type": "účetní závěrka , výroční zpráva , zpráva auditora r.2001",
+   "years": [
+    2001
+   ],
+   "created_on": "2001-12-31",
+   "received_on": "2002-08-08",
+   "filed_on": "2002-07-26",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12190795&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL11/MSPH",
+   "doc_type": "účetní závěrka , výroční zpráva , zpráva o vztazích , zpráva auditora r.2001",
+   "years": [
+    2001
+   ],
+   "created_on": "2001-12-31",
+   "received_on": "2002-05-17",
+   "filed_on": "2002-06-07",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12190794&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL10/MSPH",
+   "doc_type": "notářský zápis , stanovy společnosti , podpisové vzory -NZ232/02",
+   "years": [],
+   "created_on": "2002-06-11",
+   "received_on": "2002-07-10",
+   "filed_on": "2002-08-05",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12190793&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL9/MSPH",
+   "doc_type": "účetní závěrka , výroční zpráva , zpráva auditora - rok 2000",
+   "years": [
+    2000
+   ],
+   "created_on": "2000-12-31",
+   "received_on": "2001-11-27",
+   "filed_on": "2001-12-05",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12178191&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL8/MSPH",
+   "doc_type": "výroční zpráva - dodatek k výr.zprávě r.2000",
+   "years": [
+    2000
+   ],
+   "created_on": "2001-06-01",
+   "received_on": "2001-11-27",
+   "filed_on": "2001-11-28",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12178188&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL7/MSPH",
+   "doc_type": "účetní závěrka , výroční zpráva , zpráva auditora r.2000",
+   "years": [
+    2000
+   ],
+   "created_on": "2000-12-31",
+   "received_on": "2001-08-08",
+   "filed_on": "2001-09-10",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12178186&subjektId=59933&spis=74311",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL6/MSPH",
+   "doc_type": "stanovy společnosti",
+   "years": [],
+   "created_on": "2001-06-19",
+   "received_on": null,
+   "filed_on": "2001-09-10",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12178184&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL5/MSPH",
+   "doc_type": "notářský zápis -NZ143/97",
+   "years": [],
+   "created_on": "1997-06-19",
+   "received_on": "2001-03-28",
+   "filed_on": "2001-04-18",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12178182&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL4/MSPH",
+   "doc_type": "stanovy společnosti",
+   "years": [],
+   "created_on": "2001-01-01",
+   "received_on": "2001-03-28",
+   "filed_on": "2001-04-18",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12178180&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL2/MSPH",
+   "doc_type": "notářský zápis -NZ1/99",
+   "years": [],
+   "created_on": "1999-01-05",
+   "received_on": null,
+   "filed_on": "1999-04-22",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12178178&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 1581/SL1/MSPH",
+   "doc_type": "stanovy společnosti",
+   "years": [],
+   "created_on": "1992-04-30",
+   "received_on": null,
+   "filed_on": "1999-07-27",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=12178176&subjektId=59933&spis=74311",
+   "is_financial": false,
+   "files": []
+  }
+ ],
+ "docs": [
+  {
+   "doc": {
+    "number": "B 1581/SL315/MSPH",
+    "doc_type": "účetní závěrka [2025] , výroční zpráva [2025] , zpráva o vztazích [2025] , zpráva auditora [2025] ve formátu XHTML",
+    "years": [
+     2025
+    ],
+    "created_on": "2025-12-31",
+    "received_on": "2026-07-08",
+    "filed_on": "2026-07-13",
+    "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=92142348&subjektId=59933&spis=74311",
+    "is_financial": true,
+    "files": []
+   },
+   "files": [
+    "529900S5R9YHJHYKKG94-2025-12-31-1-cs.xhtml"
+   ],
+   "extraction": null,
+   "ground_truth": {},
+   "error": "pouze formát ESEF (XHTML) – výkazy kotovaných firem podle IFRS, mimo rozsah nástroje; čísla se nevytěžují"
+  },
+  {
+   "doc": {
+    "number": "B 1581/SL300/MSPH",
+    "doc_type": "účetní závěrka [2024] , výroční zpráva [2024] , zpráva o vztazích [2024] , zpráva auditora [2024] ve formátu XHTML",
+    "years": [
+     2024
+    ],
+    "created_on": "2024-12-31",
+    "received_on": "2025-10-23",
+    "filed_on": "2025-10-23",
+    "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=88639942&subjektId=59933&spis=74311",
+    "is_financial": true,
+    "files": []
+   },
+   "files": [
+    "cez-2024-12-31-cs.xhtml"
+   ],
+   "extraction": null,
+   "ground_truth": {},
+   "error": "pouze formát ESEF (XHTML) – výkazy kotovaných firem podle IFRS, mimo rozsah nástroje; čísla se nevytěžují"
+  },
+  {
+   "doc": {
+    "number": "B 1581/SL289/MSPH",
+    "doc_type": "účetní závěrka [2023] , výroční zpráva [2023] , zpráva o vztazích [2023] , zpráva auditora [2023] ve formátu XHTML",
+    "years": [
+     2023
+    ],
+    "created_on": "2023-12-31",
+    "received_on": "2024-10-08",
+    "filed_on": "2024-10-16",
+    "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=83486347&subjektId=59933&spis=74311",
+    "is_financial": true,
+    "files": []
+   },
+   "files": [
+    "cez-2023-12-31.xhtml"
+   ],
+   "extraction": null,
+   "ground_truth": {},
+   "error": "pouze formát ESEF (XHTML) – výkazy kotovaných firem podle IFRS, mimo rozsah nástroje; čísla se nevytěžují"
+  }
+ ],
+ "statements": [],
+ "checks": [],
+ "warnings": [],
+ "errors": [],
+ "audit": null
+}

@@ -1,0 +1,2932 @@
+{
+ "version": 1,
+ "created_at": "2026-12-08T20:23:23",
+ "ico": "45193258",
+ "profile": {
+  "ico": "45193258",
+  "name": "Liberty Ostrava a.s.",
+  "legal_form": "a.s.",
+  "founded": "1992-01-22",
+  "address": "Vratimovská 689/117, Kunčice, 71900 Ostrava",
+  "nace": [
+   "19100",
+   "20",
+   "2410",
+   "24200",
+   "25500",
+   "25610",
+   "25620",
+   "257",
+   "28990",
+   "33",
+   "33120",
+   "33200",
+   "35130",
+   "38",
+   "4120",
+   "43110",
+   "43120",
+   "432",
+   "43220",
+   "43290",
+   "433",
+   "43910",
+   "45200",
+   "49200",
+   "493",
+   "49410",
+   "69200",
+   "70100",
+   "702",
+   "71110",
+   "74901",
+   "74902",
+   "78200",
+   "80200",
+   "8690",
+   "952",
+   "96040"
+  ],
+  "nace_primary": "2410",
+  "statutory": [
+   "Ajay Kumar Aggarwal – předseda představenstva",
+   "Iain Mark Hunter – místopředseda představenstva",
+   "Sanjeev Gupta – člen představenstva"
+  ],
+  "status": "AKTIVNI"
+ },
+ "isir": {
+  "status": "found",
+  "proceedings": [
+   {
+    "file_number": "37 INS 10270/2024 (Krajský soud v Ostravě)",
+    "status": "konkurs",
+    "started": "2024-06-21",
+    "ended": null,
+    "url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=16A8C93F1AFDFDB7E06333F21FAC5297"
+   }
+  ],
+  "checked_at": "2026-12-08T15:32:12+00:00",
+  "note": null
+ },
+ "all_documents": [
+  {
+   "number": "B 297/SL257/KSOS",
+   "doc_type": "upozornění pro věřitele",
+   "years": [],
+   "created_on": "2025-04-30",
+   "received_on": "2025-04-30",
+   "filed_on": "2025-05-02",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=86097218&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL256/KSOS",
+   "doc_type": "projekt přeměny projekt rozdělení formou vyčlenění sloučením",
+   "years": [],
+   "created_on": null,
+   "received_on": "2025-04-30",
+   "filed_on": "2025-05-02",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=86097217&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL255/KSOS",
+   "doc_type": "ostatní usnesení KSOS 37 INS 10270/2024-B-445",
+   "years": [],
+   "created_on": "2025-03-12",
+   "received_on": "2025-04-14",
+   "filed_on": "2025-04-16",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85861038&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL254/KSOS",
+   "doc_type": "ostatní usnesení KSOS 37 INS 10270/2024, 1 VSOL 576/2024-B-429",
+   "years": [],
+   "created_on": "2025-02-21",
+   "received_on": "2025-03-12",
+   "filed_on": "2025-04-16",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85860963&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL253/KSOS",
+   "doc_type": "ostatní usnesení 37 INS 10270/2024-B-122",
+   "years": [],
+   "created_on": "2024-08-02",
+   "received_on": "2024-08-02",
+   "filed_on": "2025-01-20",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=84649860&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL252/KSOS",
+   "doc_type": "ostatní usnesení 37 INS 10270/2024-B-347",
+   "years": [],
+   "created_on": "2024-12-04",
+   "received_on": "2024-12-04",
+   "filed_on": "2025-01-10",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=84537280&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL251/KSOS",
+   "doc_type": "ostatní usnesení 37 INS 10270/2024-B-244",
+   "years": [],
+   "created_on": "2024-10-17",
+   "received_on": "2025-01-07",
+   "filed_on": "2025-01-10",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=84537183&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL249/KSOS",
+   "doc_type": "ostatní Usnesení 37 INS 10270/2024-A-25",
+   "years": [],
+   "created_on": "2024-06-21",
+   "received_on": "2024-06-21",
+   "filed_on": "2024-07-24",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=82517194&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL248/KSOS",
+   "doc_type": "rozhod. o statut. orgánu vyhláška KSOS 37 INS 10270/2024-A-2",
+   "years": [],
+   "created_on": "2024-06-13",
+   "received_on": "2024-06-13",
+   "filed_on": "2024-06-17",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81960902&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL247/KSOS",
+   "doc_type": "stanovy společnosti stanovy",
+   "years": [],
+   "created_on": "2024-05-23",
+   "received_on": "2024-05-27",
+   "filed_on": "2024-06-10",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81864957&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL246/KSOS",
+   "doc_type": "rozhod. o statut. orgánu odstoupení z funkce",
+   "years": [],
+   "created_on": "2024-05-10",
+   "received_on": "2024-05-17",
+   "filed_on": "2024-06-10",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81864697&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL245/KSOS",
+   "doc_type": "rozhod. o statut. orgánu rozhodnutí jediného akcionáře společnosti",
+   "years": [],
+   "created_on": "2024-05-10",
+   "received_on": "2024-05-17",
+   "filed_on": "2024-06-10",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81864682&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL244/KSOS",
+   "doc_type": "notářský zápis [NZ 372/2024]",
+   "years": [],
+   "created_on": "2024-05-23",
+   "received_on": "2024-05-17",
+   "filed_on": "2024-06-10",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81864660&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL243/KSOS",
+   "doc_type": "rozhod. o statut. orgánu rozhodnutí jediného akcionáře společnosti",
+   "years": [],
+   "created_on": "2024-02-17",
+   "received_on": "2024-04-16",
+   "filed_on": "2024-04-24",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81170345&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL242/KSOS",
+   "doc_type": "jiné rozhodnutí Usnesení o prodloužení všeobecného moratoria",
+   "years": [],
+   "created_on": "2024-03-21",
+   "received_on": "2024-03-22",
+   "filed_on": "2024-03-22",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=80678362&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL241/KSOS",
+   "doc_type": "ostatní Návrh na prodloužení všeobecného moratoria",
+   "years": [],
+   "created_on": "2024-03-19",
+   "received_on": "2024-03-22",
+   "filed_on": "2024-03-22",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=80678295&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL240/KSOS",
+   "doc_type": "jiné rozhodnutí Usnesení o návrhu na vyhlášení všeobecného moratoria",
+   "years": [],
+   "created_on": "2023-12-21",
+   "received_on": "2023-12-21",
+   "filed_on": "2023-12-22",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=79601667&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL239/KSOS",
+   "doc_type": "ostatní Návrh na vyhlášení všeobecného moratoria",
+   "years": [],
+   "created_on": "2023-12-19",
+   "received_on": "2023-12-21",
+   "filed_on": "2023-12-22",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=79601659&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL238/KSOS",
+   "doc_type": "účetní závěrka [2021] , výroční zpráva [2021] , zpráva o vztazích [2021] , zpráva auditora [2021]",
+   "years": [
+    2021
+   ],
+   "created_on": null,
+   "received_on": "2023-11-20",
+   "filed_on": "2023-11-21",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=79177497&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL237/KSOS",
+   "doc_type": "ostatní Rozhodnutí JA",
+   "years": [],
+   "created_on": "2023-11-02",
+   "received_on": "2023-11-14",
+   "filed_on": "2023-11-14",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=79112450&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL236/KSOS",
+   "doc_type": "notářský zápis [NZ 173/2023]",
+   "years": [],
+   "created_on": "2023-03-20",
+   "received_on": "2023-04-03",
+   "filed_on": "2023-04-20",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=76303186&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL235/KSOS",
+   "doc_type": "stanovy společnosti",
+   "years": [],
+   "created_on": "2023-03-20",
+   "received_on": "2023-04-03",
+   "filed_on": "2023-04-20",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=76303166&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL234/KSOS",
+   "doc_type": "ostatní Rozhodnutí JA",
+   "years": [],
+   "created_on": "2022-12-09",
+   "received_on": "2023-01-23",
+   "filed_on": "2023-01-24",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=75097303&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL233/KSOS",
+   "doc_type": "účetní závěrka [2020] , výroční zpráva [2020] , zpráva o vztazích [2020] , zpráva auditora [2020]",
+   "years": [
+    2020
+   ],
+   "created_on": null,
+   "received_on": "2023-01-06",
+   "filed_on": "2023-01-06",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=74860848&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL232/KSOS",
+   "doc_type": "rozhod. o statut. orgánu Rozhodnutí jediného akcionáře",
+   "years": [],
+   "created_on": "2022-01-06",
+   "received_on": "2022-04-20",
+   "filed_on": "2022-04-26",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=71427913&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL231/KSOS",
+   "doc_type": "rozhod. o statut. orgánu Závěrečný protokol DR",
+   "years": [],
+   "created_on": "2022-01-27",
+   "received_on": "2022-02-10",
+   "filed_on": "2022-03-01",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=70679353&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL230/KSOS",
+   "doc_type": "ostatní Odstoupení z funkce",
+   "years": [],
+   "created_on": "2021-11-11",
+   "received_on": "2021-11-30",
+   "filed_on": "2021-12-07",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=69490646&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL229/KSOS",
+   "doc_type": "rozhod. o statut. orgánu Zápis ze zased. představenstva",
+   "years": [],
+   "created_on": "2021-11-16",
+   "received_on": "2021-11-30",
+   "filed_on": "2021-12-07",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=69490640&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL228/KSOS",
+   "doc_type": "rozhod. o statut. orgánu Zápis ze zased. představenstva",
+   "years": [],
+   "created_on": "2021-11-11",
+   "received_on": "2021-11-30",
+   "filed_on": "2021-12-07",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=69490630&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL227/KSOS",
+   "doc_type": "ostatní RJA",
+   "years": [],
+   "created_on": "2021-06-16",
+   "received_on": "2021-06-21",
+   "filed_on": "2021-06-22",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=67021555&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL226/KSOS",
+   "doc_type": "rozhod. o statut. orgánu Rozh. jediného akc.",
+   "years": [],
+   "created_on": "2021-04-25",
+   "received_on": "2021-06-15",
+   "filed_on": "2021-06-22",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=67021981&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL225/KSOS",
+   "doc_type": "rozhod. o statut. orgánu Zápis ze zasedání předst.",
+   "years": [],
+   "created_on": "2021-04-25",
+   "received_on": "2021-05-26",
+   "filed_on": "2021-06-14",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=66909857&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL224/KSOS",
+   "doc_type": "rozhod. o statut. orgánu Rozh. jediného akc.",
+   "years": [],
+   "created_on": "2021-04-25",
+   "received_on": "2021-05-26",
+   "filed_on": "2021-06-14",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=66909836&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL223/KSOS",
+   "doc_type": "rozhod. o statut. orgánu Zápis ze zasedání předst.",
+   "years": [],
+   "created_on": "2021-02-16",
+   "received_on": "2021-02-23",
+   "filed_on": "2021-03-08",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=65442349&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL222/KSOS",
+   "doc_type": "rozhod. o statut. orgánu Rozhodnutí jediného akcionáře",
+   "years": [],
+   "created_on": "2021-02-16",
+   "received_on": "2021-02-23",
+   "filed_on": "2021-03-08",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=65442338&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL221/KSOS",
+   "doc_type": "účetní závěrka [2019] , výroční zpráva [2019] , zpráva o vztazích [2019] , zpráva auditora [2019] k 30.06.2020",
+   "years": [
+    2019
+   ],
+   "created_on": null,
+   "received_on": "2021-03-03",
+   "filed_on": "2021-03-04",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=65409194&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL220/KSOS",
+   "doc_type": "ostatní Rozhodnutí jediného akcionáře",
+   "years": [],
+   "created_on": "2021-01-28",
+   "received_on": "2021-02-09",
+   "filed_on": "2021-02-10",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=65065796&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL219/KSOS",
+   "doc_type": "rozhod. o statut. orgánu Rozhodnutí jedin. akcio.",
+   "years": [],
+   "created_on": "2020-12-15",
+   "received_on": "2021-01-18",
+   "filed_on": "2021-02-02",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=64971418&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL218/KSOS",
+   "doc_type": "ostatní Rozhodnutí jediného akcionáře",
+   "years": [],
+   "created_on": "2020-08-26",
+   "received_on": "2020-10-22",
+   "filed_on": "2020-11-11",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=63966278&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL217/KSOS",
+   "doc_type": "rozhod. o statut. orgánu Zápis ze zasedání DR",
+   "years": [],
+   "created_on": "2020-08-21",
+   "received_on": "2020-09-25",
+   "filed_on": "2020-10-19",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=63711079&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL216/KSOS",
+   "doc_type": "stanovy společnosti Stanovy",
+   "years": [],
+   "created_on": "2020-07-22",
+   "received_on": "2020-08-05",
+   "filed_on": "2020-09-01",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=63104224&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL215/KSOS",
+   "doc_type": "notářský zápis [NZ 607/2020] Rozhodnutí jediného akcionáře",
+   "years": [],
+   "created_on": "2020-07-22",
+   "received_on": "2020-08-05",
+   "filed_on": "2020-09-01",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=63104210&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL214/KSOS",
+   "doc_type": "rozhod. o statut. orgánu Rozhodnutí jediného akcionáře",
+   "years": [],
+   "created_on": "2020-03-18",
+   "received_on": "2020-06-19",
+   "filed_on": "2020-07-10",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=62459662&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL213/KSOS",
+   "doc_type": "stanovy společnosti s účinností od 17.4.2020",
+   "years": [
+    2020
+   ],
+   "created_on": null,
+   "received_on": "2020-05-06",
+   "filed_on": "2020-05-26",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=61711506&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL212/KSOS",
+   "doc_type": "stanovy společnosti s účinností od 20.3.2020",
+   "years": [
+    2020
+   ],
+   "created_on": null,
+   "received_on": "2020-05-06",
+   "filed_on": "2020-05-26",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=61711505&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL211/KSOS",
+   "doc_type": "notářský zápis [NZ 286/2020] vč. Rozhodnutí jediného akcionáře",
+   "years": [],
+   "created_on": "2020-04-17",
+   "received_on": "2020-05-06",
+   "filed_on": "2020-05-26",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=61711504&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL210/KSOS",
+   "doc_type": "rozhod. o statut. orgánu Rozhodnutí jediného akcionáře",
+   "years": [],
+   "created_on": "2020-03-18",
+   "received_on": "2020-03-27",
+   "filed_on": "2020-04-28",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=61555988&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL209/KSOS",
+   "doc_type": "notářský zápis [NZ 228/2020] Rozhodnutí jediného akcionáře",
+   "years": [],
+   "created_on": "2020-03-20",
+   "received_on": "2020-03-27",
+   "filed_on": "2020-04-28",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=61555974&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL208/KSOS",
+   "doc_type": "ostatní Závěrečný protokol o výsledku volby člena DR",
+   "years": [],
+   "created_on": "2020-02-14",
+   "received_on": "2020-03-12",
+   "filed_on": "2020-04-09",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=61408033&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL207/KSOS",
+   "doc_type": "rozhod. o statut. orgánu Rozhodnutí jediného akc.",
+   "years": [],
+   "created_on": "2019-07-17",
+   "received_on": "2020-03-12",
+   "filed_on": "2020-04-09",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=61408018&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL206/KSOS",
+   "doc_type": "rozhod. o statut. orgánu Rozhodnutí jediného akc.",
+   "years": [],
+   "created_on": "2019-12-17",
+   "received_on": "2020-01-10",
+   "filed_on": "2020-04-09",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=61407891&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL205/KSOS",
+   "doc_type": "účetní závěrka [2018] , výroční zpráva [2018] , zpráva o vztazích [2018] , zpráva auditora [2018] konsolidovaná, ÚZ vč. přílohy",
+   "years": [
+    2018
+   ],
+   "created_on": null,
+   "received_on": "2019-12-30",
+   "filed_on": "2020-01-08",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=60330699&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL204/KSOS",
+   "doc_type": "notářský zápis [Nz 814/2019]",
+   "years": [],
+   "created_on": "2019-11-25",
+   "received_on": null,
+   "filed_on": "2019-12-30",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=60251692&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL203/KSOS",
+   "doc_type": "zakladatelské dokumenty , notářský zápis [NZ 1057/2019] , rozhod. o statut. orgánu",
+   "years": [],
+   "created_on": "2019-11-26",
+   "received_on": null,
+   "filed_on": "2019-12-20",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=60191955&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL202/KSOS",
+   "doc_type": "zakladatelské dokumenty , notářský zápis [NZ 1041/2019]",
+   "years": [],
+   "created_on": "2019-11-20",
+   "received_on": null,
+   "filed_on": "2019-12-20",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=60191929&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL201/KSOS",
+   "doc_type": "stanovy společnosti",
+   "years": [],
+   "created_on": null,
+   "received_on": "2019-12-12",
+   "filed_on": "2019-12-16",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=60115162&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL200/KSOS",
+   "doc_type": "projekt fúze NZ 814/2019, N 817/2019 - Projekt fúze sloučením",
+   "years": [],
+   "created_on": "2019-11-25",
+   "received_on": "2019-11-28",
+   "filed_on": "2019-11-28",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=59914012&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL199/KSOS",
+   "doc_type": "ostatní rozhodnurí JA- schválení ÚZ 2018",
+   "years": [],
+   "created_on": null,
+   "received_on": "2019-09-18",
+   "filed_on": "2019-10-25",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=59460967&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL198/KSOS",
+   "doc_type": "stanovy společnosti",
+   "years": [],
+   "created_on": null,
+   "received_on": "2019-09-18",
+   "filed_on": "2019-10-25",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=59460965&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL197/KSOS",
+   "doc_type": "rozhod. o statut. orgánu",
+   "years": [],
+   "created_on": "2019-07-17",
+   "received_on": "2019-09-18",
+   "filed_on": "2019-10-25",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=59460964&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL196/KSOS",
+   "doc_type": "ostatní Rezignace na funkci",
+   "years": [],
+   "created_on": "2019-06-25",
+   "received_on": "2019-10-11",
+   "filed_on": "2019-10-23",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=59469653&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL195/KSOS",
+   "doc_type": "účetní závěrka [2018] , výroční zpráva [2018] , zpráva o vztazích [2018] , zpráva auditora [2018] ÚZ vč. přílohy",
+   "years": [
+    2018
+   ],
+   "created_on": null,
+   "received_on": "2019-07-23",
+   "filed_on": "2019-09-09",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=58727768&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL194/KSOS",
+   "doc_type": "notářský zápis [NZ 293/2019]",
+   "years": [],
+   "created_on": "2019-07-19",
+   "received_on": null,
+   "filed_on": "2019-07-22",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=58336295&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL193/KSOS",
+   "doc_type": "ostatní Závěrečný protokol o výsledku volby člena DR",
+   "years": [],
+   "created_on": "2019-01-25",
+   "received_on": "2019-02-15",
+   "filed_on": "2019-02-25",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=56439702&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL192/KSOS",
+   "doc_type": "rozhod. o statut. orgánu Rozhodnutí jediného akcionáře",
+   "years": [],
+   "created_on": "2019-01-25",
+   "received_on": "2019-02-15",
+   "filed_on": "2019-02-25",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=56439697&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL191/KSOS",
+   "doc_type": "notářský zápis [NZ 902/2018] Rozhodnutí jediného akcionáře",
+   "years": [],
+   "created_on": "2018-12-06",
+   "received_on": "2019-02-15",
+   "filed_on": "2019-02-25",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=56439692&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL190/KSOS",
+   "doc_type": "výroční zpráva [2017] konsolidovaná vč. účetní závěrky s příl.",
+   "years": [
+    2017
+   ],
+   "created_on": null,
+   "received_on": "2018-12-28",
+   "filed_on": "2019-01-15",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=55908513&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL189/KSOS",
+   "doc_type": "stanovy společnosti",
+   "years": [],
+   "created_on": "2018-12-06",
+   "received_on": "2018-12-07",
+   "filed_on": "2018-12-19",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=55664532&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL188/KSOS",
+   "doc_type": "notářský zápis [NZ 902/2018, N 882/2018] Rozhodnutí JA - změna stanov",
+   "years": [],
+   "created_on": "2018-12-06",
+   "received_on": "2018-12-07",
+   "filed_on": "2018-12-19",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=55664530&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL187/KSOS",
+   "doc_type": "stanovy společnosti",
+   "years": [],
+   "created_on": "2018-06-28",
+   "received_on": "2018-08-01",
+   "filed_on": "2018-09-06",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=54342624&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL186/KSOS",
+   "doc_type": "ostatní Rozhodnutí JA",
+   "years": [],
+   "created_on": "2018-06-28",
+   "received_on": "2018-08-01",
+   "filed_on": "2018-09-06",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=54342621&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL185/KSOS",
+   "doc_type": "výroční zpráva [2017] vč. účetní závěrky s příl., zpráva auditora, zpráva o vztazích",
+   "years": [
+    2017
+   ],
+   "created_on": null,
+   "received_on": "2018-07-24",
+   "filed_on": "2018-08-28",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=54226345&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL184/KSOS",
+   "doc_type": "notářský zápis [Nz 494/2018] Rozhodnutí JA o změně stanov",
+   "years": [],
+   "created_on": "2018-06-28",
+   "received_on": null,
+   "filed_on": "2018-06-29",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=53491494&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL183/KSOS",
+   "doc_type": "rozhod. o statut. orgánu Zápis ze zasedání představenstva",
+   "years": [],
+   "created_on": "2018-05-17",
+   "received_on": "2018-06-12",
+   "filed_on": "2018-06-25",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=53401859&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL182/KSOS",
+   "doc_type": "rozhod. o statut. orgánu Zápis ze zasedání představenstva",
+   "years": [],
+   "created_on": "2018-02-07",
+   "received_on": "2018-02-22",
+   "filed_on": "2018-03-16",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=52156797&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL181/KSOS",
+   "doc_type": "ostatní Rozhodnutí jediného akcionáře",
+   "years": [],
+   "created_on": "2018-01-04",
+   "received_on": "2018-01-15",
+   "filed_on": "2018-01-24",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=51601053&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL180/KSOS",
+   "doc_type": "účetní závěrka [2017] zahajovací rozvaha k 1.1.2017, vč. komentáře, zprávy auditora",
+   "years": [
+    2017
+   ],
+   "created_on": null,
+   "received_on": "2017-12-29",
+   "filed_on": "2018-01-09",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=51441145&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL179/KSOS",
+   "doc_type": "výroční zpráva [2016] konsolidovaná, vč. konsolidované úč. záv. s přílohou",
+   "years": [
+    2016
+   ],
+   "created_on": null,
+   "received_on": "2017-12-28",
+   "filed_on": "2018-01-08",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=51402793&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL178/KSOS",
+   "doc_type": "notářský zápis [Nz 838/2017]",
+   "years": [],
+   "created_on": "2017-11-27",
+   "received_on": null,
+   "filed_on": "2017-12-30",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=51334008&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL177/KSOS",
+   "doc_type": "notářský zápis [Nz 843/2017]",
+   "years": [],
+   "created_on": "2017-11-28",
+   "received_on": null,
+   "filed_on": "2017-11-30",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=50992326&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL176/KSOS",
+   "doc_type": "posudek znalce",
+   "years": [],
+   "created_on": "2017-09-14",
+   "received_on": null,
+   "filed_on": "2017-11-30",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=50993490&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL175/KSOS",
+   "doc_type": "rozhod. o statut. orgánu Zápis ze zasedání představenstva",
+   "years": [],
+   "created_on": "2017-11-20",
+   "received_on": "2017-11-28",
+   "filed_on": "2017-11-30",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=50985719&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL174/KSOS",
+   "doc_type": "ostatní Odstoupení z funkce",
+   "years": [],
+   "created_on": "2017-11-16",
+   "received_on": "2017-11-28",
+   "filed_on": "2017-11-30",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=50985702&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL173/KSOS",
+   "doc_type": "notářský zápis [Nz 838/2017] Projekt fúze sloučením",
+   "years": [],
+   "created_on": "2017-11-27",
+   "received_on": "2017-11-27",
+   "filed_on": "2017-11-27",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=50933011&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL172/KSOS",
+   "doc_type": "projekt přeměny - rozdělení odštěpením, sloučením Projekt rozdělení formou odštěpení sloučením",
+   "years": [],
+   "created_on": "2017-09-22",
+   "received_on": "2017-09-22",
+   "filed_on": "2017-09-25",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=50179141&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL171/KSOS",
+   "doc_type": "stanovy společnosti",
+   "years": [],
+   "created_on": "2017-06-30",
+   "received_on": "2017-08-16",
+   "filed_on": "2017-09-12",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=50002009&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL170/KSOS",
+   "doc_type": "rozhod. o statut. orgánu Zápis ze zasedání představenstva",
+   "years": [],
+   "created_on": "2017-07-21",
+   "received_on": "2017-08-18",
+   "filed_on": "2017-08-31",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=49893400&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL169/KSOS",
+   "doc_type": "ostatní Rozhodnutí jediného akcionáře",
+   "years": [],
+   "created_on": "2017-06-27",
+   "received_on": "2017-08-18",
+   "filed_on": "2017-08-31",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=49893376&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL168/KSOS",
+   "doc_type": "rozhod. o statut. orgánu Zápis ze zasedání představenstva",
+   "years": [],
+   "created_on": "2016-12-07",
+   "received_on": "2017-08-18",
+   "filed_on": "2017-08-31",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=49893334&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL167/KSOS",
+   "doc_type": "notářský zápis [NZ 506/2017, N 529/2017]",
+   "years": [],
+   "created_on": "2017-06-30",
+   "received_on": "2017-08-18",
+   "filed_on": "2017-08-31",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=49893295&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL166/KSOS",
+   "doc_type": "účetní závěrka [2016] , výroční zpráva [2016] , zpráva o vztazích [2016] , zpráva auditora [2016] úč. záv. vč. příl.",
+   "years": [
+    2016
+   ],
+   "created_on": null,
+   "received_on": "2017-08-02",
+   "filed_on": "2017-08-23",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=49797078&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL165/KSOS",
+   "doc_type": "ostatní Rozhodnutí jediného akcionáře vykonávajícího působnost valné hromady",
+   "years": [],
+   "created_on": "2017-04-28",
+   "received_on": "2017-05-29",
+   "filed_on": "2017-06-06",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=48827390&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL164/KSOS",
+   "doc_type": "rozhod. o statut. orgánu Zápis ze zasedání představenstva akciové společnosti",
+   "years": [],
+   "created_on": "2017-05-02",
+   "received_on": "2017-05-29",
+   "filed_on": "2017-06-06",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=48827346&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL163/KSOS",
+   "doc_type": "změna právní formy, fúze Projekt fúze sloučením",
+   "years": [],
+   "created_on": "2016-10-18",
+   "received_on": "2016-10-18",
+   "filed_on": "2016-10-19",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=45803350&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL162/KSOS",
+   "doc_type": "ostatní rozhodnutí jediného akcionáře",
+   "years": [],
+   "created_on": "2016-06-29",
+   "received_on": "2016-09-07",
+   "filed_on": "2016-09-12",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=45216857&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL161/KSOS",
+   "doc_type": "výroční zpráva [2015] konsolidovaná VZ",
+   "years": [
+    2015
+   ],
+   "created_on": null,
+   "received_on": "2016-07-27",
+   "filed_on": "2016-08-03",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=44760592&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL160/KSOS",
+   "doc_type": "účetní závěrka [2015] , výroční zpráva [2015] , zpráva o vztazích [2015] , zpráva auditora [2015] vč. přílohy",
+   "years": [
+    2015
+   ],
+   "created_on": null,
+   "received_on": "2016-07-27",
+   "filed_on": "2016-08-03",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=44760728&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL159/KSOS",
+   "doc_type": "ostatní odstoupení z funkce člena DR",
+   "years": [],
+   "created_on": "2016-03-31",
+   "received_on": "2016-06-02",
+   "filed_on": "2016-06-21",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=44226174&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL158/KSOS",
+   "doc_type": "ostatní zápis ze zasedání DR",
+   "years": [],
+   "created_on": "2016-03-31",
+   "received_on": "2016-06-02",
+   "filed_on": "2016-06-21",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=44226152&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL157/KSOS",
+   "doc_type": "ostatní zápis ze zasedání DR",
+   "years": [],
+   "created_on": "2016-05-04",
+   "received_on": "2016-06-02",
+   "filed_on": "2016-06-21",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=44226145&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL156/KSOS",
+   "doc_type": "rozhod. o statut. orgánu zápis ze zasedání představenstva",
+   "years": [],
+   "created_on": "2016-04-21",
+   "received_on": "2016-06-02",
+   "filed_on": "2016-06-21",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=44226126&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL155/KSOS",
+   "doc_type": "rozhod. o statut. orgánu zápis ze zasedání představenstva",
+   "years": [],
+   "created_on": "2016-04-08",
+   "received_on": "2016-06-02",
+   "filed_on": "2016-06-21",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=44226114&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL154/KSOS",
+   "doc_type": "ostatní rozhodnutí jed.akcionáře",
+   "years": [],
+   "created_on": "2016-05-10",
+   "received_on": "2016-06-02",
+   "filed_on": "2016-06-21",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=44226072&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL153/KSOS",
+   "doc_type": "rozhod. o statut. orgánu Rozhodnutí jed. akcionáře",
+   "years": [],
+   "created_on": "2015-05-13",
+   "received_on": "2015-08-21",
+   "filed_on": "2015-08-26",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=40167928&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL152/KSOS",
+   "doc_type": "ostatní Rozhodnutí jed. akcionáře",
+   "years": [],
+   "created_on": "2015-06-30",
+   "received_on": "2015-08-21",
+   "filed_on": "2015-08-26",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=40167927&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL151/KSOS",
+   "doc_type": "výroční zpráva [2014] vč. účetní závěrky s příl, audit, zpráva o vztazích",
+   "years": [
+    2014
+   ],
+   "created_on": null,
+   "received_on": "2015-07-23",
+   "filed_on": "2015-07-28",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=39802004&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL150/KSOS",
+   "doc_type": "výroční zpráva [2014] konsolidovaná, vč. účetní závěrky, audit",
+   "years": [
+    2014
+   ],
+   "created_on": null,
+   "received_on": "2015-07-23",
+   "filed_on": "2015-07-28",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=39798689&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL149/KSOS",
+   "doc_type": "ostatní Odstoupení z funkce čl.předst.",
+   "years": [],
+   "created_on": null,
+   "received_on": "2014-12-03",
+   "filed_on": "2014-12-10",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=20613423&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL148/KSOS",
+   "doc_type": "notářský zápis [NZ 1094/2014]",
+   "years": [],
+   "created_on": "2014-10-17",
+   "received_on": "2014-10-22",
+   "filed_on": "2014-11-03",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=20167112&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL147/KSOS",
+   "doc_type": "notářský zápis [NZ 1093/2014]",
+   "years": [],
+   "created_on": "2014-10-17",
+   "received_on": "2014-10-22",
+   "filed_on": "2014-11-03",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=20167063&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL146/KSOS",
+   "doc_type": "zpráva auditora k 1.1.2014",
+   "years": [
+    2014
+   ],
+   "created_on": null,
+   "received_on": "2014-10-22",
+   "filed_on": "2014-11-03",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=20167035&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL145/KSOS",
+   "doc_type": "účetní závěrka [2013] , výroční zpráva [2013] , zpráva o vztazích [2013] , zpráva auditora [2013] B 155",
+   "years": [
+    2013
+   ],
+   "created_on": null,
+   "received_on": "2014-10-22",
+   "filed_on": "2014-11-03",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=20167007&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL144/KSOS",
+   "doc_type": "účetní závěrka [2013] , výroční zpráva [2013] , zpráva o vztazích [2013] , zpráva auditora [2013]",
+   "years": [
+    2013
+   ],
+   "created_on": null,
+   "received_on": "2014-10-22",
+   "filed_on": "2014-11-03",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=20166989&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL143/KSOS",
+   "doc_type": "změna právní formy, fúze Projekt fúze",
+   "years": [],
+   "created_on": "2014-08-12",
+   "received_on": "2014-09-02",
+   "filed_on": "2014-09-03",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=17862375&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL142/KSOS",
+   "doc_type": "zakladatelské dokumenty",
+   "years": [],
+   "created_on": null,
+   "received_on": "2014-07-18",
+   "filed_on": "2014-08-29",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=17850682&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL141/KSOS",
+   "doc_type": "zakladatelské dokumenty",
+   "years": [],
+   "created_on": null,
+   "received_on": "2014-07-18",
+   "filed_on": "2014-08-29",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=17850681&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL140/KSOS",
+   "doc_type": "účetní závěrka [2013] , výroční zpráva [2013] , zpráva auditora [2013] konsolidovaná",
+   "years": [
+    2013
+   ],
+   "created_on": null,
+   "received_on": "2014-07-28",
+   "filed_on": "2014-08-28",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=17847675&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL139/KSOS",
+   "doc_type": "výroční zpráva [2013] , zpráva o vztazích [2013] , zpráva auditora [2013]",
+   "years": [
+    2013
+   ],
+   "created_on": null,
+   "received_on": "2014-07-28",
+   "filed_on": "2014-08-26",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=17841451&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL138/KSOS",
+   "doc_type": "stanovy společnosti k 1.1.2014",
+   "years": [
+    2014
+   ],
+   "created_on": null,
+   "received_on": "2014-01-23",
+   "filed_on": "2014-01-24",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=17452988&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL137/KSOS",
+   "doc_type": "notářský zápis [NZ 711/2013] RJA",
+   "years": [],
+   "created_on": "2013-12-18",
+   "received_on": "2014-01-23",
+   "filed_on": "2014-01-24",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=17452987&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL136/KSOS",
+   "doc_type": "ostatní Rozhod. jed. akcionáře",
+   "years": [],
+   "created_on": "2013-06-28",
+   "received_on": "2013-07-25",
+   "filed_on": "2013-07-31",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=17162170&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL135/KSOS",
+   "doc_type": "rozhod. o statut. orgánu Rozhod. jed. akcionáře",
+   "years": [],
+   "created_on": "2013-06-03",
+   "received_on": "2013-07-25",
+   "filed_on": "2013-07-31",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=17162169&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL134/KSOS",
+   "doc_type": "účetní závěrka [2012] , výroční zpráva [2012] , zpráva o vztazích [2012] , zpráva auditora [2012] s příl.",
+   "years": [
+    2012
+   ],
+   "created_on": null,
+   "received_on": "2013-07-23",
+   "filed_on": "2013-07-31",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=17161671&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL133/KSOS",
+   "doc_type": "účetní závěrka [2012] , výroční zpráva [2012] , zpráva auditora [2012] s příl., konsolidovaná",
+   "years": [
+    2012
+   ],
+   "created_on": null,
+   "received_on": "2013-07-23",
+   "filed_on": "2013-07-31",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=17161660&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL132/KSOS",
+   "doc_type": "rozhod. o statut. orgánu Zápis z předst.",
+   "years": [],
+   "created_on": "2013-04-23",
+   "received_on": "2013-05-10",
+   "filed_on": "2013-05-15",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=17033796&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL131/KSOS",
+   "doc_type": "ostatní protokol o výsledku voleb",
+   "years": [],
+   "created_on": null,
+   "received_on": "2012-12-19",
+   "filed_on": "2013-01-11",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=16836062&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL130/KSOS",
+   "doc_type": "notářský zápis [NZ 445/2011]",
+   "years": [],
+   "created_on": "2011-10-03",
+   "received_on": "2012-11-07",
+   "filed_on": "2012-12-06",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=16790823&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL129/KSOS",
+   "doc_type": "ostatní - Rozh. jediného akcionáře",
+   "years": [],
+   "created_on": "2012-10-01",
+   "received_on": "2012-11-07",
+   "filed_on": "2012-12-06",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=16790822&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL128/KSOS",
+   "doc_type": "stanovy společnosti - ÚZ k 10.12.2012",
+   "years": [
+    2012
+   ],
+   "created_on": null,
+   "received_on": "2012-11-07",
+   "filed_on": "2012-12-06",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=16790821&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL127/KSOS",
+   "doc_type": "ostatní - Rozh. jediného akcionáře",
+   "years": [],
+   "created_on": null,
+   "received_on": "2012-07-10",
+   "filed_on": "2012-09-13",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=16647441&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL126/KSOS",
+   "doc_type": "notářský zápis [NZ 378/2012] - projekt fúze",
+   "years": [],
+   "created_on": "2012-08-15",
+   "received_on": "2012-08-15",
+   "filed_on": "2012-08-15",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=16595850&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL125/KSOS",
+   "doc_type": "výroční zpráva r. 2011 - konsolidovaná",
+   "years": [
+    2011
+   ],
+   "created_on": null,
+   "received_on": "2012-06-13",
+   "filed_on": "2012-07-25",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=16572227&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL124/KSOS",
+   "doc_type": "výroční zpráva r. 2011 s úč.záv.,§66a/9,aud.",
+   "years": [
+    2011
+   ],
+   "created_on": null,
+   "received_on": "2012-06-13",
+   "filed_on": "2012-07-25",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=16572226&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL122/KSOS",
+   "doc_type": "stanovy společnosti - platné od 18.11.2011",
+   "years": [
+    2011
+   ],
+   "created_on": null,
+   "received_on": "2011-11-24",
+   "filed_on": "2011-12-08",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030923&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL121/KSOS",
+   "doc_type": "rozhod. o statut. orgánu -rozh. jediného akcionáře",
+   "years": [],
+   "created_on": null,
+   "received_on": "2011-11-24",
+   "filed_on": "2011-12-08",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030919&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL120/KSOS",
+   "doc_type": "notářský zápis [NZ 636/2011] vč. roz.jed.akc.",
+   "years": [],
+   "created_on": "2011-11-18",
+   "received_on": "2011-11-24",
+   "filed_on": "2011-12-08",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030913&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL118/KSOS",
+   "doc_type": "rozhod. o statut. orgánu - Zápis ze zasedání předst.",
+   "years": [],
+   "created_on": "2011-10-26",
+   "received_on": "2011-11-18",
+   "filed_on": "2011-12-01",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030904&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL117/KSOS",
+   "doc_type": "ostatní -Dodat.č.1 ke sml.o prod.č.pod",
+   "years": [],
+   "created_on": null,
+   "received_on": "2011-09-05",
+   "filed_on": "2011-10-05",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030897&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL116/KSOS",
+   "doc_type": "rozhod. o statut. orgánu - Zápis ze zasedání předst.",
+   "years": [],
+   "created_on": "2011-06-06",
+   "received_on": "2011-08-03",
+   "filed_on": "2011-09-05",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030892&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL114/KSOS",
+   "doc_type": "stanovy společnosti - úplné znění k 27.6.2011",
+   "years": [
+    2011
+   ],
+   "created_on": null,
+   "received_on": "2011-07-18",
+   "filed_on": "2011-08-15",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030885&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL113/KSOS",
+   "doc_type": "rozhod. o statut. orgánu - rozh. jediného akcionáře",
+   "years": [],
+   "created_on": "2011-06-27",
+   "received_on": "2011-07-18",
+   "filed_on": "2011-08-15",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030882&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL112/KSOS",
+   "doc_type": "výroční zpráva r. 2010 s úč.záv.,§66a/9,aud.",
+   "years": [
+    2010
+   ],
+   "created_on": null,
+   "received_on": "2011-07-07",
+   "filed_on": "2011-07-27",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030877&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL111/KSOS",
+   "doc_type": "výroční zpráva r. 2010 - konsolidovaná",
+   "years": [
+    2010
+   ],
+   "created_on": null,
+   "received_on": "2011-07-07",
+   "filed_on": "2011-07-27",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030875&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL110/KSOS",
+   "doc_type": "rozhod. o statut. orgánu - rozh. jediného akcionáře",
+   "years": [],
+   "created_on": "2010-12-15",
+   "received_on": "2011-03-03",
+   "filed_on": "2011-03-07",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030872&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL109/KSOS",
+   "doc_type": "ostatní -závěr.protokol o volbě čl. DR",
+   "years": [],
+   "created_on": null,
+   "received_on": "2011-02-15",
+   "filed_on": "2011-02-16",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030868&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL108/KSOS",
+   "doc_type": "smlouva o prodeji/převodu části podniku vč.příl.",
+   "years": [],
+   "created_on": "2010-12-20",
+   "received_on": "2011-01-05",
+   "filed_on": "2011-01-06",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030865&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL107/KSOS",
+   "doc_type": "posudek znalce č. 46-11/2010",
+   "years": [],
+   "created_on": null,
+   "received_on": "2011-01-05",
+   "filed_on": "2011-01-06",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030863&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL106/KSOS",
+   "doc_type": "notářský zápis [NZ 630/2010]",
+   "years": [],
+   "created_on": "2010-12-17",
+   "received_on": "2011-01-05",
+   "filed_on": "2011-01-06",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030860&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL105/KSOS",
+   "doc_type": "notářský zápis [NZ 628/2010]",
+   "years": [],
+   "created_on": "2010-12-20",
+   "received_on": "2011-01-05",
+   "filed_on": "2011-01-06",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030857&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL104/KSOS",
+   "doc_type": "rozhod. o statut. orgánu zápis z doz.rady",
+   "years": [],
+   "created_on": "2010-10-07",
+   "received_on": "2010-12-03",
+   "filed_on": "2010-12-20",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030854&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL103/KSOS",
+   "doc_type": "rozhod. o statut. orgánu rozh.jed.akcionáře",
+   "years": [],
+   "created_on": "2010-11-10",
+   "received_on": "2010-12-03",
+   "filed_on": "2010-12-20",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030851&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL101/KSOS",
+   "doc_type": "ostatní -rozh.JA-podnikat.zpr.2009",
+   "years": [
+    2009
+   ],
+   "created_on": "2010-10-10",
+   "received_on": "2010-11-19",
+   "filed_on": "2010-11-26",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030847&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL100/KSOS",
+   "doc_type": "výroční zpráva r. 2009 - konsolidovaná",
+   "years": [
+    2009
+   ],
+   "created_on": null,
+   "received_on": "2010-11-15",
+   "filed_on": "2010-11-18",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030843&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL99/KSOS",
+   "doc_type": "výroční zpráva r.2009,úč.záv.,§66a/9,zpr.aud.",
+   "years": [
+    2009
+   ],
+   "created_on": null,
+   "received_on": "2010-11-15",
+   "filed_on": "2010-11-18",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030841&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL98/KSOS",
+   "doc_type": "posudek znalce č. 34-05/2010 - hodnota akcií",
+   "years": [],
+   "created_on": "2010-05-06",
+   "received_on": "2010-06-16",
+   "filed_on": "2010-06-17",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030838&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL97/KSOS",
+   "doc_type": "notářský zápis [NZ 258/2010] - přechod akcií",
+   "years": [],
+   "created_on": "2010-06-11",
+   "received_on": "2010-06-16",
+   "filed_on": "2010-06-17",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030836&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL96/KSOS",
+   "doc_type": "posudek znalce č.33-03/2010-hodn.části podn.",
+   "years": [],
+   "created_on": "2010-03-15",
+   "received_on": "2010-04-23",
+   "filed_on": "2010-04-28",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030834&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL95/KSOS",
+   "doc_type": "smlouva o prodeji/převodu -sml.o převodu části podniku",
+   "years": [],
+   "created_on": "2010-03-18",
+   "received_on": "2010-04-23",
+   "filed_on": "2010-04-28",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030832&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL94/KSOS",
+   "doc_type": "notářský zápis [NZ 111/2010] rozh.jed.společ.",
+   "years": [],
+   "created_on": "2010-03-18",
+   "received_on": "2010-04-23",
+   "filed_on": "2010-04-28",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030830&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL93/KSOS",
+   "doc_type": "stanovy společnosti - ÚZ ke dni 12.3.2010",
+   "years": [
+    2010
+   ],
+   "created_on": "2010-03-18",
+   "received_on": "2010-04-01",
+   "filed_on": "2010-04-09",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030828&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL92/KSOS",
+   "doc_type": "notářský zápis [NZ 110/2010] - Rozh.mimoř.VH",
+   "years": [],
+   "created_on": "2010-03-18",
+   "received_on": "2010-04-01",
+   "filed_on": "2010-04-09",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030824&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL91/KSOS",
+   "doc_type": "rozhod. o statut. orgánu - Protokol - volby čl.doz.rady",
+   "years": [],
+   "created_on": "2009-11-13",
+   "received_on": "2010-01-25",
+   "filed_on": "2010-01-28",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030819&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL89/KSOS",
+   "doc_type": "rozhod. o statut. orgánu -zápis z dozorčí rady",
+   "years": [],
+   "created_on": "2009-05-12",
+   "received_on": "2010-01-05",
+   "filed_on": "2010-01-08",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030812&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL87/KSOS",
+   "doc_type": "rozhod. o statut. orgánu -záp.z představ č.47/09-volba",
+   "years": [],
+   "created_on": "2009-10-29",
+   "received_on": "2009-11-13",
+   "filed_on": "2009-11-20",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030804&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL85/KSOS",
+   "doc_type": "notářský zápis [NZ 459/2009] - Rozh. VH",
+   "years": [],
+   "created_on": "2009-08-20",
+   "received_on": "2009-10-07",
+   "filed_on": "2009-10-12",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030798&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL84/KSOS",
+   "doc_type": "rozhod. o statut. orgánu - zápis z mimořádné valné hrom",
+   "years": [],
+   "created_on": "2009-08-20",
+   "received_on": "2009-10-06",
+   "filed_on": "2009-10-09",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030794&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL83/KSOS",
+   "doc_type": "rozhod. o statut. orgánu -zápis z valné hromady",
+   "years": [],
+   "created_on": "2009-06-18",
+   "received_on": "2009-10-06",
+   "filed_on": "2009-10-09",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030789&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL82/KSOS",
+   "doc_type": "rozhod. o statut. orgánu -zápis ze zasedání představen.",
+   "years": [],
+   "created_on": "2009-08-26",
+   "received_on": "2009-10-06",
+   "filed_on": "2009-10-09",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030784&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL81/KSOS",
+   "doc_type": "stanovy společnosti - ÚZ od 18/6/2009",
+   "years": [],
+   "created_on": "2009-06-18",
+   "received_on": "2009-09-04",
+   "filed_on": "2009-10-02",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030780&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL80/KSOS",
+   "doc_type": "notářský zápis [NZ 34/09] Roz.VH o změně Stanov",
+   "years": [],
+   "created_on": "2009-06-18",
+   "received_on": "2009-09-04",
+   "filed_on": "2009-10-02",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030775&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL77/KSOS",
+   "doc_type": "rozhod. o statut. orgánu - Rozh. jediného akcionáře",
+   "years": [],
+   "created_on": "2009-06-17",
+   "received_on": "2009-08-11",
+   "filed_on": "2009-09-11",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030761&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL76/KSOS",
+   "doc_type": "notářský zápis [NZ 430/2009] - zm. stanov",
+   "years": [],
+   "created_on": "2009-07-23",
+   "received_on": "2009-08-11",
+   "filed_on": "2009-09-11",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030758&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL75/KSOS",
+   "doc_type": "ostatní - Zápis ze zased. představ.",
+   "years": [],
+   "created_on": "2009-07-23",
+   "received_on": "2009-08-11",
+   "filed_on": "2009-09-11",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030753&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL74/KSOS",
+   "doc_type": "ostatní - Zápis ze zased. představ.",
+   "years": [],
+   "created_on": "2009-04-22",
+   "received_on": "2009-08-11",
+   "filed_on": "2009-09-11",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030764&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL73/KSOS",
+   "doc_type": "rozhod. o statut. orgánu - Zápis ze zased. představ.",
+   "years": [],
+   "created_on": "2009-06-18",
+   "received_on": "2009-08-20",
+   "filed_on": "2009-08-25",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030745&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL72/KSOS",
+   "doc_type": "rozhod. o statut. orgánu - Zápis ze zased. představ.",
+   "years": [],
+   "created_on": "2009-06-17",
+   "received_on": "2009-08-20",
+   "filed_on": "2009-08-25",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030741&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL71/KSOS",
+   "doc_type": "ostatní - Zápis ze zased. doz. rady",
+   "years": [],
+   "created_on": "2009-03-17",
+   "received_on": "2009-08-20",
+   "filed_on": "2009-08-25",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030737&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL70/KSOS",
+   "doc_type": "ostatní - Zápis o VH",
+   "years": [],
+   "created_on": "2009-06-18",
+   "received_on": "2009-08-20",
+   "filed_on": "2009-08-25",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030734&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL69/KSOS",
+   "doc_type": "ostatní - Zápis o VH vč.schv.úč.záv.",
+   "years": [],
+   "created_on": "2009-06-18",
+   "received_on": "2009-08-14",
+   "filed_on": "2009-08-25",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030731&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL68/KSOS",
+   "doc_type": "výroční zpráva konsol.za 9 měs.k 31.12.2008",
+   "years": [
+    2008
+   ],
+   "created_on": null,
+   "received_on": "2009-06-24",
+   "filed_on": "2009-07-08",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030728&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL67/KSOS",
+   "doc_type": "výroční zpráva za 9 měs.k 31.12.2008",
+   "years": [
+    2008
+   ],
+   "created_on": null,
+   "received_on": "2009-06-24",
+   "filed_on": "2009-07-08",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030726&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL66/KSOS",
+   "doc_type": "výroční zpráva za jed.měs.-kons. k 31.3.2008",
+   "years": [
+    2008
+   ],
+   "created_on": null,
+   "received_on": "2008-12-02",
+   "filed_on": "2008-12-08",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030723&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL65/KSOS",
+   "doc_type": "výroční zpráva za jed.měsíc k 31.3.2008",
+   "years": [
+    2008
+   ],
+   "created_on": null,
+   "received_on": "2008-12-02",
+   "filed_on": "2008-12-08",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030720&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL64/KSOS",
+   "doc_type": "výroční zpráva k 29.2.2008-konsolid.,úč.z.,au",
+   "years": [
+    2008
+   ],
+   "created_on": null,
+   "received_on": "2008-12-02",
+   "filed_on": "2008-12-08",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030718&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL63/KSOS",
+   "doc_type": "výroční zpráva do 29.2.2008,úč.z.,aud.,",
+   "years": [
+    2008
+   ],
+   "created_on": null,
+   "received_on": "2008-12-02",
+   "filed_on": "2008-12-08",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030715&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL62/KSOS",
+   "doc_type": "rozhod. o statut. orgánu -zápis ze zasedání DR",
+   "years": [],
+   "created_on": "2008-10-23",
+   "received_on": "2008-11-24",
+   "filed_on": "2008-11-28",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030712&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL61/KSOS",
+   "doc_type": "rozhod. o statut. orgánu - Zápis ze zas. představenstva",
+   "years": [],
+   "created_on": "2008-08-20",
+   "received_on": "2008-11-07",
+   "filed_on": "2008-11-10",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030707&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL60/KSOS",
+   "doc_type": "stanovy společnosti - úplné znění",
+   "years": [],
+   "created_on": "2008-08-20",
+   "received_on": "2008-10-21",
+   "filed_on": "2008-11-04",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030704&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL59/KSOS",
+   "doc_type": "notářský zápis [NZ 455/2008] vč. zm.stanov",
+   "years": [],
+   "created_on": "2008-08-20",
+   "received_on": "2008-10-21",
+   "filed_on": "2008-11-04",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030701&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL58/KSOS",
+   "doc_type": "zpráva auditora vč. zahaj. rozv. k 1.4.2008",
+   "years": [
+    2008
+   ],
+   "created_on": "2008-06-02",
+   "received_on": "2008-08-26",
+   "filed_on": "2008-09-11",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030697&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL57/KSOS",
+   "doc_type": "zpráva auditora vč. úč.záv.za období 1 měsíce",
+   "years": [],
+   "created_on": "2008-05-30",
+   "received_on": "2008-08-26",
+   "filed_on": "2008-09-11",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030694&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL56/KSOS",
+   "doc_type": "zpráva auditora vč. úč. záv. k 31.3.2008",
+   "years": [
+    2008
+   ],
+   "created_on": "2008-05-16",
+   "received_on": "2008-08-26",
+   "filed_on": "2008-09-11",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030692&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL55/KSOS",
+   "doc_type": "notářský zápis [NZ 457/2008] - Sml. o fúzi",
+   "years": [],
+   "created_on": "2008-08-20",
+   "received_on": "2008-08-26",
+   "filed_on": "2008-09-11",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030686&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL54/KSOS",
+   "doc_type": "změna právní formy, fúze - Návrh smlouvy o fúzi",
+   "years": [],
+   "created_on": "2008-06-24",
+   "received_on": "2008-06-27",
+   "filed_on": "2008-06-27",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030683&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL53/KSOS",
+   "doc_type": "notářský zápis [NZ 528/2007]",
+   "years": [],
+   "created_on": "2007-08-24",
+   "received_on": "2007-12-06",
+   "filed_on": "2007-12-10",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030680&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL52/KSOS",
+   "doc_type": "stanovy společnosti",
+   "years": [],
+   "created_on": "2007-08-24",
+   "received_on": "2007-12-06",
+   "filed_on": "2007-12-10",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030677&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL51/KSOS",
+   "doc_type": "výroční zpráva k 28.2.07,úč.záv.,zpr.au.,§66a",
+   "years": [],
+   "created_on": null,
+   "received_on": "2007-09-14",
+   "filed_on": "2007-10-17",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030674&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL50/KSOS",
+   "doc_type": "rozhod. o statut. orgánu zápis VH",
+   "years": [],
+   "created_on": "2007-07-27",
+   "received_on": "2007-09-11",
+   "filed_on": "2007-09-13",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030670&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL49/KSOS",
+   "doc_type": "stanovy společnosti - k 27.7.2007",
+   "years": [
+    2007
+   ],
+   "created_on": null,
+   "received_on": "2007-07-30",
+   "filed_on": "2007-08-23",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030666&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL48/KSOS",
+   "doc_type": "notářský zápis [NZ 496/2007] + zm. stanov",
+   "years": [],
+   "created_on": "2007-07-27",
+   "received_on": "2007-07-30",
+   "filed_on": "2007-08-23",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030663&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL47/KSOS",
+   "doc_type": "rozhod. o statut. orgánu zápis VH",
+   "years": [],
+   "created_on": "2006-07-03",
+   "received_on": "2007-04-05",
+   "filed_on": "2007-04-20",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030660&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL46/KSOS",
+   "doc_type": "rozhod. o statut. orgánu závěr.protok.o výsl.voleb",
+   "years": [],
+   "created_on": "2006-10-13",
+   "received_on": "2007-01-22",
+   "filed_on": "2007-01-26",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030658&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL44/KSOS",
+   "doc_type": "účetní závěrka zah..rozvah. k 1.3.2006,zpr.au",
+   "years": [
+    2006
+   ],
+   "created_on": null,
+   "received_on": "2006-09-04",
+   "filed_on": "2006-09-20",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030652&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL43/KSOS",
+   "doc_type": "účetní závěrka k 28.2.2006,zpr.aud.",
+   "years": [
+    2006
+   ],
+   "created_on": null,
+   "received_on": "2006-09-04",
+   "filed_on": "2006-09-20",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030649&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL42/KSOS",
+   "doc_type": "notářský zápis [NZ 501/2006] sml.o fúzi",
+   "years": [],
+   "created_on": "2006-08-14",
+   "received_on": "2006-09-04",
+   "filed_on": "2006-09-20",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030646&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL41/KSOS",
+   "doc_type": "notářský zápis [NZ 500/2006] rozh. o fúzi",
+   "years": [],
+   "created_on": "2006-08-14",
+   "received_on": "2006-09-04",
+   "filed_on": "2006-09-20",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030643&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL40/KSOS",
+   "doc_type": "ostatní zápis VH",
+   "years": [],
+   "created_on": "2006-07-03",
+   "received_on": "2006-08-10",
+   "filed_on": "2006-08-16",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030638&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL39/KSOS",
+   "doc_type": "výroční zpráva k 28.2.2006",
+   "years": [
+    2006
+   ],
+   "created_on": null,
+   "received_on": "2006-08-10",
+   "filed_on": "2006-08-16",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030634&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL38/KSOS",
+   "doc_type": "stanovy společnosti",
+   "years": [],
+   "created_on": "2006-07-03",
+   "received_on": "2006-08-10",
+   "filed_on": "2006-08-16",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030630&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL37/KSOS",
+   "doc_type": "notářský zápis [NZ 429/2006] rozh. VH",
+   "years": [],
+   "created_on": "2006-07-03",
+   "received_on": "2006-08-10",
+   "filed_on": "2006-08-16",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030626&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL36/KSOS",
+   "doc_type": "změna právní formy, fúze -návrh sml. o fúzi",
+   "years": [],
+   "created_on": "2006-05-19",
+   "received_on": "2006-05-30",
+   "filed_on": "2006-05-31",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030623&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL35/KSOS",
+   "doc_type": "výroční zpráva r. 1999 vč.účet.záv.,audit",
+   "years": [
+    1999
+   ],
+   "created_on": null,
+   "received_on": "2006-01-27",
+   "filed_on": "2006-02-01",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030620&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL34/KSOS",
+   "doc_type": "výroční zpráva r. 1998 vč.účet.záv.,audit",
+   "years": [
+    1998
+   ],
+   "created_on": null,
+   "received_on": "2006-01-27",
+   "filed_on": "2006-02-01",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030617&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL33/KSOS",
+   "doc_type": "výroční zpráva r. 1997 vč.účet.záv.,audit",
+   "years": [
+    1997
+   ],
+   "created_on": null,
+   "received_on": "2006-01-27",
+   "filed_on": "2006-02-01",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030614&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL32/KSOS",
+   "doc_type": "výroční zpráva r. 1996 vč.účet.záv.,audit",
+   "years": [
+    1996
+   ],
+   "created_on": null,
+   "received_on": "2006-01-27",
+   "filed_on": "2006-02-01",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030611&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL31/KSOS",
+   "doc_type": "stanovy společnosti",
+   "years": [],
+   "created_on": "2005-12-09",
+   "received_on": "2006-01-27",
+   "filed_on": "2006-02-01",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030609&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL30/KSOS",
+   "doc_type": "rozhod. o statut. orgánu -zápis ze zased.DR",
+   "years": [],
+   "created_on": "2005-10-10",
+   "received_on": "2006-01-27",
+   "filed_on": "2006-02-01",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030606&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL29/KSOS",
+   "doc_type": "rozhod. o statut. orgánu -zápis o náhrad.VH",
+   "years": [],
+   "created_on": "2005-12-09",
+   "received_on": "2006-01-27",
+   "filed_on": "2006-02-01",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030603&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL28/KSOS",
+   "doc_type": "notářský zápis [NZ 618/2005]",
+   "years": [],
+   "created_on": "2005-08-31",
+   "received_on": "2005-10-11",
+   "filed_on": "2005-12-15",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030600&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL27/KSOS",
+   "doc_type": "rozhod. o statut. orgánu -volba členů DR+sch.úč.záv.",
+   "years": [],
+   "created_on": "2005-08-31",
+   "received_on": "2005-10-11",
+   "filed_on": "2005-12-15",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030597&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL26/KSOS",
+   "doc_type": "výroční zpráva k 28.2.2005",
+   "years": [
+    2005
+   ],
+   "created_on": null,
+   "received_on": "2005-09-21",
+   "filed_on": "2005-09-23",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030594&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL24/KSOS",
+   "doc_type": "rozhod. o statut. orgánu zápis VH",
+   "years": [],
+   "created_on": "2004-11-26",
+   "received_on": "2005-01-05",
+   "filed_on": "2005-01-06",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030588&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL23/KSOS",
+   "doc_type": "stanovy společnosti úplné znění",
+   "years": [],
+   "created_on": "2004-11-26",
+   "received_on": "2004-01-05",
+   "filed_on": "2005-01-06",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030586&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL22/KSOS",
+   "doc_type": "notářský zápis [NZ 1089/2004] vč. rozh. VH",
+   "years": [],
+   "created_on": "2004-11-26",
+   "received_on": "2005-01-05",
+   "filed_on": "2005-01-06",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030583&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL20/KSOS",
+   "doc_type": "ostatní -zápis z VH",
+   "years": [],
+   "created_on": "2004-06-30",
+   "received_on": null,
+   "filed_on": "2004-10-12",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030578&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL19/KSOS",
+   "doc_type": "stanovy společnosti",
+   "years": [],
+   "created_on": "2004-06-30",
+   "received_on": null,
+   "filed_on": "2004-10-12",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030575&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL18/KSOS",
+   "doc_type": "notářský zápis [NZ 603/2004]",
+   "years": [],
+   "created_on": "2004-06-30",
+   "received_on": null,
+   "filed_on": "2004-10-12",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030573&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL17/KSOS",
+   "doc_type": "ostatní -§ 66a/9 o.z. (r.2003)-dodatek",
+   "years": [
+    2003
+   ],
+   "created_on": "2004-04-20",
+   "received_on": "2004-08-24",
+   "filed_on": "2004-08-27",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030569&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL16/KSOS",
+   "doc_type": "výroční zpráva r. 2003 vč.úč.záv.,§ 66a/9",
+   "years": [
+    2003
+   ],
+   "created_on": null,
+   "received_on": "2004-05-03",
+   "filed_on": "2004-05-04",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030567&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL13/KSOS",
+   "doc_type": "stanovy společnosti",
+   "years": [],
+   "created_on": "2003-06-30",
+   "received_on": "2003-08-07",
+   "filed_on": "2003-08-12",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030562&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL12/KSOS",
+   "doc_type": "výroční zpráva r. 2002 vč.úč.záv.-konsolid.",
+   "years": [
+    2002
+   ],
+   "created_on": null,
+   "received_on": "2003-07-22",
+   "filed_on": "2003-07-29",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030561&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL11/KSOS",
+   "doc_type": "stanovy společnosti",
+   "years": [],
+   "created_on": "2002-06-27",
+   "received_on": "2002-07-19",
+   "filed_on": "2002-07-23",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030559&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL10/KSOS",
+   "doc_type": "účetní závěrka r.2001-konsolidovaná",
+   "years": [
+    2001
+   ],
+   "created_on": null,
+   "received_on": "2002-07-19",
+   "filed_on": "2002-07-23",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030556&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL9/KSOS",
+   "doc_type": "účetní závěrka r.2001",
+   "years": [
+    2001
+   ],
+   "created_on": null,
+   "received_on": "2002-07-19",
+   "filed_on": "2002-07-23",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030555&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL8/KSOS",
+   "doc_type": "výroční zpráva r. 2001 vč.§ 66a/9 o.z.",
+   "years": [
+    2001
+   ],
+   "created_on": null,
+   "received_on": "2002-07-19",
+   "filed_on": "2002-07-23",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030552&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL7/KSOS",
+   "doc_type": "ostatní -zápis VH",
+   "years": [],
+   "created_on": "2003-06-30",
+   "received_on": "2003-08-07",
+   "filed_on": "2003-08-12",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030548&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  },
+  {
+   "number": "B 297/SL6/KSOS",
+   "doc_type": "výroční zpráva r. 2002 vč.účet.záv., § 66a/9",
+   "years": [
+    2002
+   ],
+   "created_on": null,
+   "received_on": "2003-07-18",
+   "filed_on": "2003-07-24",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030545&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL5/KSOS",
+   "doc_type": "účetní závěrka r. 2000-konsolidovaná",
+   "years": [
+    2000
+   ],
+   "created_on": null,
+   "received_on": "2001-06-14",
+   "filed_on": "2001-06-15",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030539&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL4/KSOS",
+   "doc_type": "účetní závěrka r. 2000",
+   "years": [
+    2000
+   ],
+   "created_on": null,
+   "received_on": "2001-06-14",
+   "filed_on": "2001-06-15",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030537&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL3/KSOS",
+   "doc_type": "výroční zpráva r. 2000 - dodatek",
+   "years": [
+    2000
+   ],
+   "created_on": null,
+   "received_on": "2001-06-14",
+   "filed_on": "2001-06-15",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030533&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL2/KSOS",
+   "doc_type": "výroční zpráva r. 2000",
+   "years": [
+    2000
+   ],
+   "created_on": null,
+   "received_on": "2001-06-14",
+   "filed_on": "2001-06-15",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030529&subjektId=688223&spis=816496",
+   "is_financial": true,
+   "files": []
+  },
+  {
+   "number": "B 297/SL1/KSOS",
+   "doc_type": "notářský zápis [NZ 608/2003] Rozhodnutí VH",
+   "years": [],
+   "created_on": "2003-06-30",
+   "received_on": "2003-08-07",
+   "filed_on": "2003-08-12",
+   "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=15030525&subjektId=688223&spis=816496",
+   "is_financial": false,
+   "files": []
+  }
+ ],
+ "docs": [
+  {
+   "doc": {
+    "number": "B 297/SL238/KSOS",
+    "doc_type": "účetní závěrka [2021] , výroční zpráva [2021] , zpráva o vztazích [2021] , zpráva auditora [2021]",
+    "years": [
+     2021
+    ],
+    "created_on": null,
+    "received_on": "2023-11-20",
+    "filed_on": "2023-11-21",
+    "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=79177497&subjektId=688223&spis=816496",
+    "is_financial": true,
+    "files": []
+   },
+   "files": [
+    "Liberty_Ostrava_výroční_zpráva_3_2022.pdf"
+   ],
+   "extraction": null,
+   "ground_truth": {},
+   "error": "extrakce selhala: LLMError: Demo režim (CMC_DEMO): volání AI je vypnuté"
+  },
+  {
+   "doc": {
+    "number": "B 297/SL233/KSOS",
+    "doc_type": "účetní závěrka [2020] , výroční zpráva [2020] , zpráva o vztazích [2020] , zpráva auditora [2020]",
+    "years": [
+     2020
+    ],
+    "created_on": null,
+    "received_on": "2023-01-06",
+    "filed_on": "2023-01-06",
+    "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=74860848&subjektId=688223&spis=816496",
+    "is_financial": true,
+    "files": []
+   },
+   "files": [
+    "Liberty_Ostrava_vyrocni_zprava.pdf"
+   ],
+   "extraction": null,
+   "ground_truth": {},
+   "error": "extrakce selhala: LLMError: Demo režim (CMC_DEMO): volání AI je vypnuté"
+  },
+  {
+   "doc": {
+    "number": "B 297/SL221/KSOS",
+    "doc_type": "účetní závěrka [2019] , výroční zpráva [2019] , zpráva o vztazích [2019] , zpráva auditora [2019] k 30.06.2020",
+    "years": [
+     2019
+    ],
+    "created_on": null,
+    "received_on": "2021-03-03",
+    "filed_on": "2021-03-04",
+    "detail_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=65409194&subjektId=688223&spis=816496",
+    "is_financial": true,
+    "files": []
+   },
+   "files": [
+    "Liberty_Ostrava_výroční_zpráva.pdf"
+   ],
+   "extraction": null,
+   "ground_truth": {},
+   "error": "extrakce selhala: LLMError: Demo režim (CMC_DEMO): volání AI je vypnuté"
+  }
+ ],
+ "statements": [],
+ "checks": [],
+ "warnings": [],
+ "errors": [],
+ "audit": null
+}

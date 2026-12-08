@@ -1,0 +1,16 @@
+# Render Blueprint – read-only public demo (CMC_DEMO=1).
+# Shows only stored snapshots from data/demo/ (built locally by scripts/build_demo.py):
+# no LLM calls, no registry calls, no API key on the server. See README "Veřejné demo".
+services:
+  - type: web
+    name: credit-memo-copilot-demo
+    runtime: python
+    plan: free
+    buildCommand: pip install uv && uv sync --frozen --no-dev
+    startCommand: uv run --frozen --no-dev streamlit run app/streamlit_app.py --server.port $PORT --server.address 0.0.0.0
+    autoDeploy: true
+    envVars:
+      - key: CMC_DEMO
+        value: "1"
+      - key: PYTHON_VERSION
+        value: "3.12.8"
