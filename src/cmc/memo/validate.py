@@ -68,6 +68,7 @@ class UnverifiedNumber:
 class ValidationReport:
     numbers: int = 0
     verified: int = 0
+    sentences_with_numbers: int = 0
     unverified: list[UnverifiedNumber] = field(default_factory=list)
     sentences_without_citation: list[str] = field(default_factory=list)
 
@@ -128,6 +129,8 @@ def validate(text: str, allowed: set[float]) -> ValidationReport:
                 rep.verified += 1
             else:
                 rep.unverified.append(UnverifiedNumber(text=m.group(1), sentence=sentence))
+        if needs_citation:
+            rep.sentences_with_numbers += 1
         if needs_citation and not CITATION_RE.search(sentence):
             rep.sentences_without_citation.append(sentence)
     return rep
@@ -146,6 +149,7 @@ def save(path, reports: dict[str, ValidationReport]) -> dict:
         "numbers": sum(r.numbers for r in reports.values()),
         "verified": sum(r.verified for r in reports.values()),
         "unverified": sum(len(r.unverified) for r in reports.values()),
+        "sentences_with_numbers": sum(r.sentences_with_numbers for r in reports.values()),
         "sentences_without_citation": sum(len(r.sentences_without_citation) for r in reports.values()),
     }
     path.write_text(json.dumps(summary, ensure_ascii=False, indent=1), encoding="utf-8")
