@@ -31,3 +31,8 @@ def score(in05_value: float | None, signals: list[Signal], rules: dict | None = 
     if any(s.code in cfg["force_E_if"] and s.status == "triggered" for s in signals):
         grade = "E"
     return points, grade, breakdown
+
+
+def points_label(n: int) -> str:
+    """Czech plural: 1 bod, 2–4 body, 0 and 5+ bodů."""
+    return f"{n} " + ("bod" if n == 1 else "body" if 2 <= n <= 4 else "bodů")

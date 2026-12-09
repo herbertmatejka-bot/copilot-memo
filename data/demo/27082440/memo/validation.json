@@ -9,25 +9,25 @@
    "ok": true
   },
   "loan": {
-   "numbers": 5,
-   "verified": 5,
-   "sentences_with_numbers": 5,
+   "numbers": 6,
+   "verified": 6,
+   "sentences_with_numbers": 4,
    "unverified": [],
    "sentences_without_citation": [],
    "ok": true
   },
   "financials": {
-   "numbers": 26,
-   "verified": 26,
+   "numbers": 24,
+   "verified": 24,
    "sentences_with_numbers": 11,
    "unverified": [],
    "sentences_without_citation": [],
    "ok": true
   },
   "debt_service": {
-   "numbers": 16,
-   "verified": 16,
-   "sentences_with_numbers": 7,
+   "numbers": 14,
+   "verified": 14,
+   "sentences_with_numbers": 6,
    "unverified": [],
    "sentences_without_citation": [],
    "ok": true
@@ -41,8 +41,8 @@
    "ok": true
   },
   "covenants": {
-   "numbers": 10,
-   "verified": 10,
+   "numbers": 11,
+   "verified": 11,
    "sentences_with_numbers": 5,
    "unverified": [],
    "sentences_without_citation": [],
@@ -51,15 +51,15 @@
   "summary": {
    "numbers": 15,
    "verified": 15,
-   "sentences_with_numbers": 11,
+   "sentences_with_numbers": 8,
    "unverified": [],
    "sentences_without_citation": [],
    "ok": true
   }
  },
- "numbers": 85,
- "verified": 85,
+ "numbers": 83,
+ "verified": 83,
  "unverified": 0,
- "sentences_with_numbers": 46,
+ "sentences_with_numbers": 41,
  "sentences_without_citation": 0
 }

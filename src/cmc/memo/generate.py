@@ -157,7 +157,7 @@ def facts(a: AnalysisResult, data: DataResult, loan: LoanRequest) -> dict:
                                "evidence": s.evidence, "ref": _signal_ref(s.code, a)} for s in triggered],
         "signals_unknown": [{"label": S.LABELS[s.code], "reason": s.evidence}
                             for s in a.signals if s.status == "unknown"],
-        "grade": {"display": a.grade, "points": f"{a.score_points} bodů", "ref": "[Výpočet: scorecard]",
+        "grade": {"display": a.grade, "points": scorecard.points_label(a.score_points), "ref": "[Výpočet: scorecard]",
                   "recommendation": scorecard.RECOMMENDATION[a.grade]}
                  | ({"note": a.grade_note} if a.grade_note else {}),
         "covenants": [{"text": c, "ref": "[Výpočet: kovenant]"} for c in a.covenants],

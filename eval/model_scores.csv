@@ -1,12 +1,12 @@
 ico,hodnotitel,spravnost,uplnost,srozumitelnost,pouzitelnost,komentar
-45193258,Claude Opus 5.5 (model),4,4,4,4,"Memo 9. 12. 16:24. Závěr nedoporučit (konkurs, výhrada auditora) správný; hospodářský rok 1. 4.–31. 3. je vysvětlen (závěrka 2021 = rok 2022 ve výkazech), dřívější zmatek kolem zdroje dat zmizel. Kontrola zaměřená na dříve nalezené vady."
-27082440,Claude Opus 5.5 (model),4,4,4,4,"Memo 9. 12. 16:25. Čísla a závěr konzistentní, dobře komentuje ROE 100 % a záporný pracovní kapitál. Výrok auditora se nepodařilo vytěžit (sken ve výroční zprávě), memo to správně uvádí jako neověřené."
-03024130,Claude Opus 5.5 (model),4,4,4,4,"Memo 9. 12. 16:27. Obrat ze záporného VK, citlivosti DSCR i opakované pozdní podání závěrek dobře popsány. Výrok auditora nevytěžen."
+45193258,Claude Opus 5.5 (model),4,4,4,4,"Memo 9. 12. 17:35 (přegenerováno). Závěr nedoporučit (konkurs, výhrada auditora) správný; hospodářský rok 1. 4.–31. 3. vysvětlen. Všechny věty s číslem mají zdroj."
+27082440,Claude Opus 5.5 (model),4,4,4,4,Memo 9. 12. 17:23 (přegenerováno). Výrok auditora nově vytěžen ze skenu výroční zprávy (bez výhrad). Dobře komentuje ROE 100 % a záporný pracovní kapitál.
+03024130,Claude Opus 5.5 (model),4,4,4,4,"Memo 9. 12. 17:39 (přegenerováno). Výrok auditora z nejnovější listiny (bez výhrad). Obrat ze záporného VK, citlivosti DSCR i opakované pozdní podání závěrek dobře popsány."
 05516269,Claude Opus 5.5 (model),3,4,4,3,"Memo 9. 12. 16:28. Stupeň E se třemi signály včetně konzervativního DSCR 0,61x. Srovnání let dál komplikují nuly ve VZZ minulého období a nesoulad rozvahy 2023 (vada vstupních dat, memo ji uvádí)."
-46679120,Claude Opus 5.5 (model),4,4,4,4,"Memo 9. 12. 16:29. Stupeň C, shrnutí uvádí konzervativní DSCR 0,80x pod kovenantem jako hlavní riziko. Výrok auditora nevytěžen."
-60875909,Claude Opus 5.5 (model),4,4,4,4,"Memo 9. 12. 16:29. Konzistentní, dobře vysvětluje slabou likviditu financovanou dodavateli."
-46357238,Claude Opus 5.5 (model),4,4,4,4,"Memo 9. 12. 16:31. Úrokové krytí jako hlavní slabina, konzervativní DSCR jako směrodatné. Dřívější nestandardní značky zdrojů zmizely."
-26350513,Claude Opus 5.5 (model),4,3,4,3,"Memo 9. 12. 16:32. Konkrétní důvody chybějících údajů (zkrácená rozvaha neuvádí bankovní úvěry). Úplnost omezují data: čistý dluh a konzervativní DSCR nelze spočítat, za 2023 chybí VZZ."
+46679120,Claude Opus 5.5 (model),4,4,4,4,"Memo 9. 12. 17:25 (přegenerováno). Výrok auditora vytěžen (bez výhrad). Stupeň C, konzervativní DSCR 0,80x pod kovenantem uvedeno jako hlavní riziko."
+60875909,Claude Opus 5.5 (model),4,4,4,4,Memo 9. 12. 17:26 (přegenerováno). Chybějící zpráva auditora správně vysvětlena (poslední založena 2022). Dobře popisuje slabou likviditu financovanou dodavateli.
+46357238,Claude Opus 5.5 (model),4,4,4,4,"Memo 9. 12. 17:32 (přegenerováno). Úrokové krytí jako hlavní slabina, konzervativní DSCR jako směrodatné; chybějící zpráva auditora vysvětlena. Drobnost: ve finanční kapitole tvrdí, že DSCR není v podkladech (je v kap. 5)."
+26350513,Claude Opus 5.5 (model),4,3,4,3,"Memo 9. 12. 17:30 (přegenerováno). Konkrétní důvody chybějících údajů (zkrácená rozvaha, VZZ 2023 chybí). Úplnost omezují data; u kovenantu chybí důvod nespočitatelnosti."
 28646291,Claude Opus 5.5 (model),4,4,4,4,"Memo 9. 12. 16:32. Upozorňuje na pokles marže a na porušení kovenantu při EBITDA −20 % (DSCR 1,10x)."
-29149908,Claude Opus 5.5 (model),3,3,4,3,"Memo 9. 12. 16:33. Matoucí upozornění, že výkazy jsou 'zkrácené nebo bez VZZ', přestože VZZ je k dispozici (zkrácená je jen rozvaha); memo pak radí ověřit zdroj. Opraveno v kódu, memo zatím nepřegenerováno."
-26381001,Claude Opus 5.5 (model),4,3,4,3,"Memo 9. 12. 16:34. Stupeň C s důvodem (DSCR nelze ověřit) a podmínkou čerpání doložit VZZ. Úplnost a použitelnost omezuje závěrka bez VZZ."
+29149908,Claude Opus 5.5 (model),4,3,4,4,"Memo 9. 12. 17:29 (přegenerováno). Zkrácená rozvaha správně odlišena od VZZ, chybějící čistý dluh a konzervativní DSCR konkrétně zdůvodněny. U kovenantu čistý dluh / EBITDA chybí důvod, proč nelze spočítat."
+26381001,Claude Opus 5.5 (model),4,3,4,3,Memo 9. 12. 16:34. Stupeň C s důvodem (DSCR nelze ověřit) a podmínkou čerpání doložit VZZ. Úplnost a použitelnost omezuje závěrka bez VZZ.

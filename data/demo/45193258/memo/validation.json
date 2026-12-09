@@ -1,8 +1,8 @@
 {
  "chapters": {
   "profile": {
-   "numbers": 10,
-   "verified": 10,
+   "numbers": 8,
+   "verified": 8,
    "sentences_with_numbers": 5,
    "unverified": [],
    "sentences_without_citation": [],
@@ -17,30 +17,28 @@
    "ok": true
   },
   "financials": {
-   "numbers": 24,
-   "verified": 24,
-   "sentences_with_numbers": 10,
+   "numbers": 23,
+   "verified": 23,
+   "sentences_with_numbers": 11,
    "unverified": [],
    "sentences_without_citation": [],
    "ok": true
   },
   "debt_service": {
-   "numbers": 14,
-   "verified": 14,
-   "sentences_with_numbers": 8,
+   "numbers": 13,
+   "verified": 13,
+   "sentences_with_numbers": 7,
    "unverified": [],
    "sentences_without_citation": [],
    "ok": true
   },
   "risks": {
-   "numbers": 6,
-   "verified": 6,
-   "sentences_with_numbers": 3,
+   "numbers": 4,
+   "verified": 4,
+   "sentences_with_numbers": 2,
    "unverified": [],
-   "sentences_without_citation": [
-    "- **Pozdní nebo chybějící účetní závěrka (střední závažnost).** Poslední závěrka ve Sbírce listin je za rok 2021, tedy za hospodářský rok končící 31. 3. 2022, který je ve výkazech vedený jako rok 2022."
-   ],
-   "ok": false
+   "sentences_without_citation": [],
+   "ok": true
   },
   "covenants": {
    "numbers": 9,
@@ -51,17 +49,17 @@
    "ok": true
   },
   "summary": {
-   "numbers": 14,
-   "verified": 14,
-   "sentences_with_numbers": 8,
+   "numbers": 13,
+   "verified": 13,
+   "sentences_with_numbers": 5,
    "unverified": [],
    "sentences_without_citation": [],
    "ok": true
   }
  },
- "numbers": 82,
- "verified": 82,
+ "numbers": 75,
+ "verified": 75,
  "unverified": 0,
- "sentences_with_numbers": 43,
- "sentences_without_citation": 1
+ "sentences_with_numbers": 39,
+ "sentences_without_citation": 0
 }

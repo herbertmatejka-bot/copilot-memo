@@ -15,7 +15,9 @@ from dataclasses import asdict, dataclass, field
 from typing import Any, Iterable
 
 # number: optional sign, digits with optional (nb)space thousands groups, optional decimal comma
-NUMBER_RE = re.compile(r"(?<![\w,.])([−-]?\d{1,3}(?:[  ]\d{3})+(?:,\d+)?|[−-]?\d+(?:,\d+)?)(?!\d)(?!,\d)")
+# "1.zemědělská a.s." – a digit glued to a dot and a letter is part of a name, not an amount
+# (Czech decimals use a comma)
+NUMBER_RE = re.compile(r"(?<![\w,.])([−-]?\d{1,3}(?:[  ]\d{3})+(?:,\d+)?|[−-]?\d+(?:,\d+)?)(?!\d)(?!,\d)(?!\.[^\W\d_])")
 CITATION_RE = re.compile(r"\[[^\[\]]*\]")
 HIGHLIGHT_RE = re.compile(r"==([^=]+)==")
 SENTENCE_RE = re.compile(r"(?<=[.!?])\s+(?=[A-ZÁČĎÉĚÍŇÓŘŠŤÚŮÝŽ\-*|])|\n+")
@@ -52,6 +54,10 @@ def collect_allowed(context: Any) -> set[float]:
 def _is_allowed(value: float, decimals: int, allowed: Iterable[float]) -> bool:
     tol = 0.5 * 10 ** (-decimals) + 1e-9  # rounding of the last shown digit
     return any(abs(value - a) <= tol for a in allowed) or any(abs(-value - a) <= tol for a in allowed)
+
+
+# calendar dates ("31. 3. 2022", "14. 9.") are treated like years: not amounts, no citation needed
+DATE_RE = re.compile(r"(?<![\w,.])\d{1,2}\.\s?\d{1,2}\.(?:\s?\d{4})?(?!\d)")
 
 
 def _is_year(value: float, decimals: int) -> bool:
@@ -117,7 +123,7 @@ def validate(text: str, allowed: set[float]) -> ValidationReport:
     for sentence in split_sentences(text):
         if not sentence or sentence.startswith("|"):  # code-generated table rows are not validated
             continue
-        body = CITATION_RE.sub(" ", HIGHLIGHT_RE.sub(r"\1", sentence))
+        body = DATE_RE.sub(" ", CITATION_RE.sub(" ", HIGHLIGHT_RE.sub(r"\1", sentence)))
         needs_citation = False
         for m in NUMBER_RE.finditer(body):
             value, decimals = parse_number(m.group(1))

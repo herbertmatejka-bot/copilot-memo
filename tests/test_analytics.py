@@ -221,3 +221,8 @@ def test_fiscal_year_is_explained_in_late_filing_signal():
                                                      received_on=date(2023, 11, 21), detail_url="u", is_financial=True)])
     ev = sig["late_or_missing_filing"].evidence
     assert sig["late_or_missing_filing"].status == "triggered" and "končící 31. 3. 2022, ve výkazech rok 2022" in ev
+
+
+def test_points_label_czech_plural():
+    from cmc.analytics.scorecard import points_label
+    assert [points_label(n) for n in (0, 1, 2, 4, 5, 9)] == ["0 bodů", "1 bod", "2 body", "4 body", "5 bodů", "9 bodů"]

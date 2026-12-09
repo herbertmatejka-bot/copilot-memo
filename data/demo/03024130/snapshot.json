@@ -1,6 +1,6 @@
 {
  "version": 1,
- "created_at": "2026-12-09T16:48:06",
+ "created_at": "2026-12-09T17:41:17",
  "ico": "03024130",
  "profile": {
   "ico": "03024130",
@@ -4245,5 +4245,11 @@
   "C 226550/SL53/MSPH: Scan OCR is partly garbled in the balance sheet. Several current-year totals (B., C., C.I., C.II., total assets, C.II.2, trade receivables, A.IV, C., C.II.) were read from the partially legible totals and checked against the sub-items. The prior-period column is the opening balance sheet at 1.5.2022 after the merger, and its P&L column covers 1.5.2021-30.4.2022 for both companies combined. Unreadable prior-period items were omitted (total assets, fixed assets, cash, receivables, retained earnings, current result, operating profit, net profit, cogs, depreciation). Current-year operating profit was also omitted because it was illegible."
  ],
  "errors": [],
- "audit": null
+ "audit": {
+  "opinion": "bez výhrad",
+  "going_concern": false,
+  "quote": "Podle našeho názoru přiložená účetní závěrka podává věrný a poctivý obraz aktiv a pasiv Společnosti k 30. dubnu 2025 a nákladů a výnosů a výsledku jejího hospodaření a peněžních toků za rok končící 30. dubnu 2025 v souladu s českými účetními předpisy.",
+  "page": 9,
+  "pdf": "VP_Annual_Report_FY2024_30.4.2025_with_audit_opinion_.pdf"
+ }
 }

@@ -55,6 +55,7 @@ def _run(args) -> int:
     from pathlib import Path
 
     from cmc import pipeline
+    from cmc.analytics import scorecard
     from cmc.memo import generate
     from cmc.models import LoanRequest
 
@@ -68,7 +69,7 @@ def _run(args) -> int:
     if analysis is None:
         print("Analýzu nelze provést: nejsou k dispozici vytěžené výkazy (zkuste --pdf).")
         return 1
-    print(f"Stupeň rizika {analysis.grade} ({analysis.score_points} bodů)")
+    print(f"Stupeň rizika {analysis.grade} ({scorecard.points_label(analysis.score_points)})")
     memo = generate.generate(analysis, data, loan, progress=lambda m: print(f"· {m}"))
     v = memo.validation
     print(f"Memo: {memo.out_dir / 'memo.md'}")

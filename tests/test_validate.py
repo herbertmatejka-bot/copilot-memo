@@ -54,3 +54,17 @@ def test_save_summary(tmp_path):
     reps = {"a": v.validate(GOOD, ALLOWED), "b": v.validate("Zisk 5 tis. Kč.", ALLOWED)}
     s = v.save(tmp_path / "validation.json", reps)
     assert s["numbers"] == 7 and s["unverified"] == 1 and s["sentences_without_citation"] == 1
+
+
+def test_ordinal_in_company_name_is_not_a_number():
+    from cmc.memo import validate as V
+    rep = V.validate("Klientem je 1.zemědělská a.s. Chorušice. Tržby jsou 5 000 tis. Kč [VZZ 2025, ř. I.].", {5000.0})
+    assert rep.numbers == 1 and rep.verified == 1 and rep.sentences_without_citation == []
+
+
+def test_dates_need_no_citation():
+    from cmc.memo import validate as V
+    rep = V.validate("Poslední závěrka je za hospodářský rok končící 31. 3. 2022. Došla 14. 9. 2026.", set())
+    assert rep.numbers == 0 and rep.sentences_without_citation == [] and rep.unverified == []
+    rep = V.validate("DSCR je 1,5x.", set())  # decimals are still amounts
+    assert rep.numbers == 1 and rep.unverified

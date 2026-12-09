@@ -1,5 +1,92 @@
 [
  {
+  "id": "20261209-172657",
+  "summary": {
+   "Běh": "09. 12. 2026 17:26",
+   "Model": "anthropic/claude-sonnet-5.5",
+   "Stupeň": "B",
+   "Volání": 7,
+   "Tokeny vstup": 14092,
+   "Tokeny výstup": 8031,
+   "Tokeny z cache": 0,
+   "Extrakce ($)": 0,
+   "Memo ($)": 0.1085,
+   "Cena ($)": 0.1085
+  },
+  "calls": [
+   {
+    "label": "memo profile",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 1113,
+    "output_tokens": 750,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.009726,
+    "seconds": 6.12,
+    "attempt": 1
+   },
+   {
+    "label": "memo loan",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 860,
+    "output_tokens": 449,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.00621,
+    "seconds": 3.77,
+    "attempt": 1
+   },
+   {
+    "label": "memo financials",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 5863,
+    "output_tokens": 2197,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.033696,
+    "seconds": 13.94,
+    "attempt": 1
+   },
+   {
+    "label": "memo debt_service",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 1472,
+    "output_tokens": 1552,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.018464,
+    "seconds": 10.72,
+    "attempt": 1
+   },
+   {
+    "label": "memo risks",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 1767,
+    "output_tokens": 797,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.011504,
+    "seconds": 6.61,
+    "attempt": 1
+   },
+   {
+    "label": "memo covenants",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 1066,
+    "output_tokens": 1194,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.014072,
+    "seconds": 8.91,
+    "attempt": 1
+   },
+   {
+    "label": "memo summary",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 1951,
+    "output_tokens": 1092,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.014822,
+    "seconds": 6.55,
+    "attempt": 1
+   }
+  ]
+ },
+ {
   "id": "20261209-162959",
   "summary": {
    "Běh": "09. 12. 2026 16:29",

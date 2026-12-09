@@ -6,7 +6,7 @@ Datum: 9. 12. 2026 · Stupeň rizika: **C** · Doporučení: **schválit s podm�
 
 ## 1. Shrnutí a doporučení
 
-**Doporučuji schválit s podmínkami, stupeň rizika C**, scorecard 3 bodů [Výpočet: scorecard]. Stupeň byl zvýšen na C, protože schopnost splácet (DSCR) nelze z výkazů ověřit a bez ní nelze doporučit prosté schválení [Výpočet: DSCR].
+**Doporučuji schválit s podmínkami, stupeň rizika C**, scorecard 3 body [Výpočet: scorecard]. Stupeň byl zvýšen na C, protože schopnost splácet (DSCR) nelze z výkazů ověřit a bez ní nelze doporučit prosté schválení [Výpočet: DSCR].
 
 Klientem je Petr Fiala - velkoobchod s drogérií s.r.o., IČO 26381001 [ARES], bez insolvenčního řízení [ISIR]. Žádá provozní úvěr 5 000 tis. Kč na 5 let se sazbou 6,50 % p. a. [Vstup analytika]. Roční anuita činí 1 174 tis. Kč [Výpočet: Roční anuita].
 
@@ -139,7 +139,7 @@ Absence spuštěných signálů v těchto bodech neznamená, že jsou v pořádk
 
 ## 7. Návrh podmínek a kovenantů
 
-Stupeň rizika je **C** (3 bodů) [Výpočet: scorecard] a doporučení zní: schválit s podmínkami. Stupeň byl zvýšen na C, protože schopnost splácet (DSCR) nelze z dostupných výkazů ověřit. Bez ověřeného DSCR nelze doporučit prosté schválení [Výpočet: scorecard]. Podmínky proto směřují především k doložení podkladů pro výpočet DSCR a k jeho následnému sledování.
+Stupeň rizika je **C** (3 body) [Výpočet: scorecard] a doporučení zní: schválit s podmínkami. Stupeň byl zvýšen na C, protože schopnost splácet (DSCR) nelze z dostupných výkazů ověřit. Bez ověřeného DSCR nelze doporučit prosté schválení [Výpočet: scorecard]. Podmínky proto směřují především k doložení podkladů pro výpočet DSCR a k jeho následnému sledování.
 
 **Doporučené podmínky a kovenanty:**
 
