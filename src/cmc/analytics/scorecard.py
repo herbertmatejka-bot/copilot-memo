@@ -22,6 +22,12 @@ def score(in05_value: float | None, signals: list[Signal], rules: dict | None = 
             breakdown[s.code] = p
             points += p
     grade = next(g for g, (lo, hi) in cfg["grades"].items() if lo <= points <= hi)
+    order = list(cfg["grades"])  # A (best) ... E (worst)
+    for s in signals:
+        floor = cfg.get("min_grade_if_unknown", {}).get(s.code)
+        if floor and s.status == "unknown" and order.index(grade) < order.index(floor):
+            grade = floor
+            breakdown["floor"] = f"{floor} ({s.code} neověřeno)"
     if any(s.code in cfg["force_E_if"] and s.status == "triggered" for s in signals):
         grade = "E"
     return points, grade, breakdown

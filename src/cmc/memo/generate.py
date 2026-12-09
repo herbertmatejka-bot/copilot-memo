@@ -55,6 +55,12 @@ def _missing_reason(a: AnalysisResult, name: str, year: int) -> str:
     return reasons.get(name, "chybí vstupní údaj ve výkazech")
 
 
+def _dscr_missing_reason(a: AnalysisResult, key: str) -> str:
+    if key == "dscr_conservative" and a.sensitivity.get("dscr_base") is not None:
+        return "krátkodobé bankovní úvěry nejsou ve výkazech uvedeny (zkrácená rozvaha)"
+    return "chybí EBITDA nebo daň z příjmů"
+
+
 def metric_item(a: AnalysisResult, name: str, year: int) -> dict:
     m = M.get(a.metrics, name, year)
     label = M.LABELS.get(name, name)
@@ -110,17 +116,19 @@ def facts(a: AnalysisResult, data: DataResult, loan: LoanRequest) -> dict:
         "years": ys,
         "metrics": {name: [metric_item(a, name, y) for y in ys] for name in TABLE_METRICS},
         "in05": {"display": fmt.metric_display(a.in05, "index"), "ref": "[Výpočet: IN05]",
-                 "zone": in05_mod.ZONE_LABELS.get(z), "year": last.year,
-                 "missing_reason": "chybí údaje z rozvahy nebo VZZ"},
-        "dscr": {k: {"label": SENS_LABELS[k], "display": fmt.metric_display(v, "x"), "ref": "[Výpočet: DSCR]",
-                     "missing_reason": "chybí EBITDA nebo daň z příjmů"} for k, v in a.sensitivity.items()},
+                 "zone": in05_mod.ZONE_LABELS.get(z), "year": last.year}
+                | ({} if a.in05 is not None else {"missing_reason": "chybí údaje z rozvahy nebo VZZ"}),
+        "dscr": {k: {"label": SENS_LABELS[k], "display": fmt.metric_display(v, "x"), "ref": "[Výpočet: DSCR]"}
+                    | ({} if v is not None else {"missing_reason": _dscr_missing_reason(a, k)})
+                 for k, v in a.sensitivity.items()},
         "min_dscr": {"display": f"{fmt.num(config.rules()['covenants']['min_dscr'], 1)}x", "ref": "[Výpočet: kovenant]"},
         "signals_triggered": [{"label": S.LABELS[s.code], "severity": SEVERITY_CZ[s.severity],
                                "evidence": s.evidence, "ref": _signal_ref(s.code, a)} for s in triggered],
         "signals_unknown": [{"label": S.LABELS[s.code], "reason": s.evidence}
                             for s in a.signals if s.status == "unknown"],
         "grade": {"display": a.grade, "points": f"{a.score_points} bodů", "ref": "[Výpočet: scorecard]",
-                  "recommendation": scorecard.RECOMMENDATION[a.grade]},
+                  "recommendation": scorecard.RECOMMENDATION[a.grade]}
+                 | ({"note": a.grade_note} if a.grade_note else {}),
         "covenants": a.covenants,
         "data_warnings": a.data_warnings,
     }

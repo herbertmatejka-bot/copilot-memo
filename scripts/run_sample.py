@@ -28,7 +28,7 @@ def failure_category(data: pipeline.DataResult) -> str | None:
         return "ARES / neplatné IČO"
     errs = " ".join(dr.error or "" for dr in data.docs)
     if not data.statements:
-        if "ESEF" in errs:
+        if "ESEF" in errs or "IFRS" in errs:
             return "mimo rozsah (ESEF / IFRS)"
         if any(k in errs for k in ("401", "402", "403", "limit", "expired")):
             return "API klíč (vypršel / limit)"

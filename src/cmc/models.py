@@ -110,6 +110,7 @@ class AnalysisResult(BaseModel):
     in05: float | None
     grade: Literal["A", "B", "C", "D", "E"]
     score_points: int
+    grade_note: str | None = None  # why the grade differs from the points (floor rule)
     covenants: list[str]
     sensitivity: dict[str, float | None]
     data_warnings: list[str]

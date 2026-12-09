@@ -39,7 +39,8 @@ def main() -> int:
             print(f"skip   {ico} {row['name'][:40]:40} (není v cache)")
             continue
         data = pipeline.gather(ico)
-        memo_dir = newest_memo(ico)
+        # no statements (e.g. IFRS, out of scope) -> no analysis, so an older memo must not be shown
+        memo_dir = newest_memo(ico) if data.statements else None
         demo.save(data, memo_dir, runs=run_history.history(ico))
         years = ",".join(str(s.year) for s in data.statements) or "—"
         print(f"ok     {ico} {row['name'][:40]:40} roky={years:20} memo={'ano' if memo_dir else 'ne'}")

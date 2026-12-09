@@ -15,6 +15,7 @@ LABELS = {
     "high_leverage": "Vysoké zadlužení (čistý dluh / EBITDA)",
     "low_interest_cover": "Nízké úrokové krytí",
     "low_dscr": "Nízké krytí dluhové služby (DSCR)",
+    "low_dscr_conservative": "Nízké DSCR v konzervativní variantě (vč. krátkodobých úvěrů)",
     "low_current_ratio": "Nízká běžná likvidita",
     "negative_ebitda": "Záporná EBITDA",
     "insolvency": "Insolvenční řízení",
@@ -36,7 +37,8 @@ def _months(a: date, b: date) -> int:
 def evaluate(*, statements: list[Statement], metrics: list[Metric], in05: Metric | None,
              dscr: float | None, profile: CompanyProfile | None, isir: IsirResult | None,
              documents: list[FilingDocument], checks: list[CheckReport],
-             audit: dict | None = None, today: date | None = None, rules: dict | None = None) -> list[Signal]:
+             audit: dict | None = None, today: date | None = None, rules: dict | None = None,
+             dscr_conservative: float | None = None) -> list[Signal]:
     today = today or date.today()
     cfg = (rules or config.rules())["signals"]
     stmts = sorted(statements, key=lambda s: s.year, reverse=True)
@@ -101,6 +103,15 @@ def evaluate(*, statements: list[Statement], metrics: list[Metric], in05: Metric
     else:
         add("low_dscr", "triggered" if dscr < thr else "ok",
             f"pro forma DSCR {_fmt(dscr)}x (práh {_fmt(thr, 1)}x)", [SourceRef(kind="calc")])
+
+    thr = cfg["low_dscr_conservative"]["threshold"]
+    if dscr_conservative is None:
+        add("low_dscr_conservative", "unknown",
+            "konzervativní DSCR nelze spočítat (chybí EBITDA, daň nebo krátkodobé bankovní úvěry)")
+    else:
+        add("low_dscr_conservative", "triggered" if dscr_conservative < thr else "ok",
+            f"DSCR včetně krátkodobých bankovních úvěrů {_fmt(dscr_conservative)}x (práh {_fmt(thr, 1)}x)",
+            [SourceRef(kind="calc")])
 
     metric_rule("low_current_ratio", "current_ratio", lambda v, t: v < t,
                 lambda v, t: f"běžná likvidita {_fmt(v)}x (práh {_fmt(t, 1)}x)",

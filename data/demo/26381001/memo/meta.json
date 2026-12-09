@@ -5,8 +5,8 @@
   "years": 5,
   "rate_pct": 6.5
  },
- "grade": "B",
+ "grade": "C",
  "model": "anthropic/claude-sonnet-5.5",
  "provider": "openrouter",
- "generated_at": "20261209-152440"
+ "generated_at": "20261209-160951"
 }

@@ -48,6 +48,10 @@ uv run python scripts/prefetch.py --csv data/sample/companies.csv      # celý v
   systémy*. Brno: Masarykova univerzita, s. 143–148.
 - **DSCR** pro forma = (EBITDA − daň) / (nákladové úroky + roční anuita nového úvěru). Splátky jistiny
   stávajících úvěrů z výkazů neznáme; konzervativní varianta přičítá krátkodobé bankovní úvěry.
+- **Scorecard** (`config/rules.yaml`): body za IN05 a spuštěné signály → stupeň A–E. Konzervativní DSCR
+  (včetně krátkodobých bankovních úvěrů) pod 1,2x je samostatný signál střední závažnosti. Když DSCR nejde
+  spočítat (např. závěrka bez VZZ), stupeň je nejlépe C (`min_grade_if_unknown`) a přibude podmínka čerpání
+  doložit VZZ. Výkazy podle IFRS se nepřebírají (mimo rozsah, stejně jako ESEF).
 - **Benchmarky** MPO („Finanční analýza podnikové sféry“) se doplňují do `data/benchmarks/mpo_nace2.csv`.
 
 ## Veřejné demo (Render)

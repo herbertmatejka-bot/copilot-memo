@@ -6,6 +6,7 @@ signals:
   high_leverage:          {severity: medium, threshold: 4.0}     # čistý dluh / EBITDA
   low_interest_cover:     {severity: medium, threshold: 2.0}
   low_dscr:               {severity: high,   threshold: 1.2}
+  low_dscr_conservative:  {severity: medium, threshold: 1.2}     # DSCR včetně krátkodobých bankovních úvěrů
   low_current_ratio:      {severity: low,    threshold: 1.0}
   negative_ebitda:        {severity: high}
   insolvency:             {severity: high}                        # ISIR, jakékoli řízení za 5 let
@@ -18,10 +19,14 @@ scorecard:
   severity_points: {high: 3, medium: 2, low: 1}
   grades: {A: [0, 1], B: [2, 3], C: [4, 5], D: [6, 8], E: [9, 999]}
   force_E_if: [insolvency]
+  # bez ověřené schopnosti splácet nelze doporučit prosté schválení: stupeň nejvýš tak dobrý jako uvedený
+  min_grade_if_unknown: {low_dscr: C}
 covenants:
   max_net_debt_ebitda: {headroom: 1.0, cap: 4.5}
   min_dscr: 1.2
   reporting: "roční účetní závěrka do 6 měsíců, pololetní výkazy do 3 měsíců"
+  # podmínka přidaná, když schopnost splácet nejde ověřit (stupeň zvýšen podle min_grade_if_unknown)
+  unverified_repayment: "před čerpáním doložit výkaz zisku a ztráty (případně interní výkazy) za poslední 2 roky a přepočítat DSCR"
 
 http:
   timeout_s: 30

@@ -190,3 +190,25 @@ def test_conservative_dscr_treats_omitted_short_loans_as_zero_in_full_statement(
     assert sens["dscr_conservative"] == pytest.approx(sens["dscr_base"], abs=TOL)
     _, sens = debt_service.analyze(stmt(bank_loans_short=None, abbreviated=True), loan)
     assert sens["dscr_conservative"] is None
+
+
+def test_scorecard_unknown_dscr_cannot_be_approved_outright():
+    """Petr Fiala: no P&L -> DSCR unknown; grade B (schválit) must be lifted to the configured floor C."""
+    pts, grade, bd = scorecard.score(None, [_sig("low_dscr", "high", "unknown"), _sig("low_current_ratio", "low")])
+    assert (pts, grade) == (3, "C") and bd["floor"] == "C (low_dscr neověřeno)"
+    assert scorecard.score(None, [_sig("low_dscr", "high", "unknown"), _sig("a", "high"), _sig("b", "high")])[1] == "D"
+    assert scorecard.score(1.7, [_sig("low_dscr", "high", "ok")])[1] == "A"
+
+
+def test_conservative_dscr_signal():
+    """STATUS stavební: base DSCR 8,2x passes, conservative 0,80x fails the 1,2x covenant."""
+    s = run_signals([stmt(2025), stmt(2024)], dscr=8.2, dscr_conservative=0.8)
+    assert s["low_dscr_conservative"].status == "triggered" and "0,80x" in s["low_dscr_conservative"].evidence
+    assert run_signals([stmt(2025)], dscr_conservative=1.5)["low_dscr_conservative"].status == "ok"
+    assert run_signals([stmt(2025)], dscr_conservative=None)["low_dscr_conservative"].status == "unknown"
+
+
+def test_covenants_add_drawdown_condition_when_repayment_unverified():
+    c = covenants.propose(None, repayment_unverified=True)
+    assert len(c) == 4 and c[3].startswith("Podmínka čerpání: před čerpáním doložit výkaz zisku a ztráty")
+    assert len(covenants.propose(None)) == 3

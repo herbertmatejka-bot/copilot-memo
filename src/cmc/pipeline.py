@@ -130,6 +130,9 @@ def gather(ico: str, *, years: int = 3, uploads: list[tuple[str, bytes]] | None 
                                     "mimo rozsah nástroje; čísla se nevytěžují")
                     else:
                         dr.error = f"žádné čitelné PDF (soubory: {', '.join(kinds) or '—'})"
+                elif dr.extraction.output.framework == "ifrs":
+                    dr.error = ("výkazy podle IFRS – mimo rozsah nástroje (český standard, vyhláška 500/2002 Sb.); "
+                                "čísla se do analýzy nepřebírají")
                 else:
                     exts.append(dr.extraction)
                     res.warnings += dr.extraction.warnings
@@ -188,9 +191,13 @@ def analyze(data: DataResult, loan: LoanRequest, *, nace2: str | None = None,
     all_metrics = benchmarks.apply(ms + in05_by_year + ds_metrics, nace2)
     in05_last = in05_by_year[0]
     sigs = signals.evaluate(statements=stmts, metrics=all_metrics, in05=in05_last,
-                            dscr=sensitivity["dscr_base"], profile=data.profile, isir=data.isir,
+                            dscr=sensitivity["dscr_base"], dscr_conservative=sensitivity["dscr_conservative"],
+                            profile=data.profile, isir=data.isir,
                             documents=data.all_documents, checks=data.checks, audit=audit or data.audit)
-    points, grade, _ = scorecard.score(in05_last.value, sigs)
+    points, grade, breakdown = scorecard.score(in05_last.value, sigs)
+    floor = breakdown.get("floor")
+    grade_note = (f"stupeň zvýšen na {grade}: schopnost splácet (DSCR) nelze z výkazů ověřit, "
+                  "bez ní nelze doporučit prosté schválení") if floor and grade == floor[0] else None
     nd_e = metrics.get(all_metrics, "net_debt_ebitda", last.year)
     warnings = list(data.warnings)
     for c in data.checks:
@@ -205,8 +212,8 @@ def analyze(data: DataResult, loan: LoanRequest, *, nace2: str | None = None,
         warnings.append("Převažující NACE není známo – srovnání s oborem nedostupné")
     return AnalysisResult(
         profile=data.profile, statements=stmts, metrics=all_metrics, signals=sigs,
-        in05=in05_last.value, grade=grade, score_points=points,
-        covenants=covenants.propose(nd_e.value if nd_e else None),
+        in05=in05_last.value, grade=grade, score_points=points, grade_note=grade_note,
+        covenants=covenants.propose(nd_e.value if nd_e else None, repayment_unverified=grade_note is not None),
         sensitivity=sensitivity, data_warnings=warnings,
     )
 
