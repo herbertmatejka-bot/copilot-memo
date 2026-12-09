@@ -76,9 +76,9 @@ def main() -> int:
          f"{no_cite} vět s číslem bez značky zdroje"),
         ("Robustnost", pct(len(done), len(in_scope)), f"{len(done)}/{len(in_scope)} firem v rozsahu doběhlo"
          + (" · selhání: " + ", ".join(f"{k} ({v})" for k, v in failures.items()) if failures else "")),
-        ("Efektivita – medián doby", f"{statistics.median(secs):.0f} s" if secs else "—", "na jedno memo"),
+        ("Efektivita – medián doby", f"{statistics.median(secs):.0f} s" if secs else "—", "na jedno memo v tomto běhu (extrakce z cache se nepočítá)"),
         ("Efektivita – medián ceny", f"${statistics.median(costs):.2f}" if costs else "—",
-         "API na jedno memo (včetně extrakce, bez cache)"),
+         "API zaplacené v tomto běhu; extrakce načtená z cache = 0 $, plná cena memo od nuly je vyšší"),
     ]
     for c in CRITERIA:
         vals = human[c]

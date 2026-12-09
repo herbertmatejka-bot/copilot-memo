@@ -11,8 +11,8 @@ Vzorek: 13 firem, z toho 12 v rozsahu nástroje. Zdroj: `runs/sample_results.jso
 | Věrnost čísel v memo | 100.0% | 947/947 čísel ověřeno validátorem |
 | Pokrytí citacemi | 99.6% | 2 vět s číslem bez značky zdroje |
 | Robustnost | 100.0% | 12/12 firem v rozsahu doběhlo |
-| Efektivita – medián doby | 62 s | na jedno memo |
-| Efektivita – medián ceny | $0.11 | API na jedno memo (včetně extrakce, bez cache) |
+| Efektivita – medián doby | 62 s | na jedno memo v tomto běhu (extrakce z cache se nepočítá) |
+| Efektivita – medián ceny | $0.11 | API zaplacené v tomto běhu; extrakce načtená z cache = 0 $, plná cena memo od nuly je vyšší |
 | Ruční hodnocení – spravnost | — | doplňte eval/human_scores.csv |
 | Ruční hodnocení – uplnost | — | doplňte eval/human_scores.csv |
 | Ruční hodnocení – srozumitelnost | — | doplňte eval/human_scores.csv |
