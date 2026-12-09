@@ -30,6 +30,8 @@ def parse_xml(content: bytes | str, doc_url: str | None = None) -> list[Statemen
     for el in root:
         if "c_radku" in el.attrib:
             rows[(el.tag, int(el.get("c_radku")))] = el.attrib
+    if not rows:  # header-only XML (seen in Sbírka listin): no data, not a statement of zeros
+        return None
     has_pl = any(tag == "VetaUB" for tag, _ in rows)
     period_end = _d(hdr.get("d_uv"))
     out = []

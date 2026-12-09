@@ -28,7 +28,13 @@ uv run python scripts/prefetch.py --csv data/sample/companies.csv      # celý v
   daňový portál se přesnost měří proti XML (`scripts/extract_sample.py`).
 - **Fáze 3 – analytika**: ukazatele, IN05, anuita a pro forma DSCR s citlivostí, oborové benchmarky,
   rizikové signály a scorecard podle `config/rules.yaml`, kovenanty.
-- **Aplikace** (náhled): `uv run streamlit run app/streamlit_app.py` – záložky Data a Analýza.
+- **Fáze 4 – memo**: kapitoly generuje LLM z předem spočítaných hodnot, validátor čísel ověřuje
+  každé číslo proti extrahovaným a spočítaným hodnotám, export Markdown + DOCX
+  (`uv run python -m cmc.cli run --ico ...`).
+- **Fáze 5 – aplikace a vzorek**: `uv run streamlit run app/streamlit_app.py` – záložky Data, Analýza,
+  Memo, Běh; běh na vzorku `uv run python scripts/run_sample.py` → `runs/sample_report.md`.
+- **Fáze 6 – evaluace**: `uv run python eval/run_eval.py` → `eval/results.md`, `eval/results.csv`;
+  ruční hodnocení podle `eval/rubric.md` se doplňuje do `eval/human_scores.csv`.
 
 ## Metodika a zjednodušení
 

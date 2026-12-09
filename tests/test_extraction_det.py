@@ -61,3 +61,10 @@ def test_checks_skip_missing_income_statement():
     s = stmt(total_assets=100, total_liabilities_equity=100, profit_current=3)
     rep = checks.check_statement(s)
     assert rep.passed and "VH rozvaha = VH VZZ" in rep.skipped
+
+
+def test_xml_header_only_returns_none():
+    """Filing whose XML carries only the header (Kofola 2024): no rows -> no ground truth, not zeros."""
+    xml = ('<UcetniZaverka verze="06.03"><VetaD uv_rozsah="P" uv_vyhl="500" zdobd_od="1.1.2024" '
+           'd_uv="31.12.2024" uz_rad="T" uv_mena="CZK"/></UcetniZaverka>')
+    assert xml_statements.parse_xml(xml) is None

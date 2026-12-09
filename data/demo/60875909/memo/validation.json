@@ -1,0 +1,65 @@
+{
+ "chapters": {
+  "profile": {
+   "numbers": 7,
+   "verified": 7,
+   "sentences_with_numbers": 4,
+   "unverified": [],
+   "sentences_without_citation": [],
+   "ok": true
+  },
+  "loan": {
+   "numbers": 5,
+   "verified": 5,
+   "sentences_with_numbers": 4,
+   "unverified": [],
+   "sentences_without_citation": [],
+   "ok": true
+  },
+  "financials": {
+   "numbers": 31,
+   "verified": 31,
+   "sentences_with_numbers": 14,
+   "unverified": [],
+   "sentences_without_citation": [],
+   "ok": true
+  },
+  "debt_service": {
+   "numbers": 15,
+   "verified": 15,
+   "sentences_with_numbers": 9,
+   "unverified": [],
+   "sentences_without_citation": [],
+   "ok": true
+  },
+  "risks": {
+   "numbers": 5,
+   "verified": 5,
+   "sentences_with_numbers": 3,
+   "unverified": [],
+   "sentences_without_citation": [],
+   "ok": true
+  },
+  "covenants": {
+   "numbers": 12,
+   "verified": 12,
+   "sentences_with_numbers": 7,
+   "unverified": [],
+   "sentences_without_citation": [],
+   "ok": true
+  },
+  "summary": {
+   "numbers": 17,
+   "verified": 17,
+   "sentences_with_numbers": 12,
+   "unverified": [],
+   "sentences_without_citation": [],
+   "ok": true
+  }
+ },
+ "numbers": 92,
+ "verified": 92,
+ "unverified": 0,
+ "sentences_with_numbers": 53,
+ "sentences_without_citation": 0
+}

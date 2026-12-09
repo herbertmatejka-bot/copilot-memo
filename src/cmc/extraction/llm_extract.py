@@ -117,6 +117,11 @@ def choose_pdf(paths: list[Path]) -> PdfInfo | None:
     with_text = [i for i in infos if len(i.statement_pages) >= 2]
     if with_text:
         return max(with_text, key=lambda i: i.score)
+    # an abbreviated balance sheet alone fits on one page (tax-portal form of a micro entity);
+    # it still beats a longer text file without any statement page, e.g. the notes
+    one_page = [i for i in infos if i.statement_pages and not i.is_scan]
+    if one_page:
+        return max(one_page, key=lambda i: (len(i.statement_pages), -i.pages))
     # no statement text found anywhere: likely a scan – take the largest scanned file.
     # A one-page file without text is a blank cover (tax-portal PDFs whose data is only in XML).
     scans = [i for i in infos if i.pages > 1]

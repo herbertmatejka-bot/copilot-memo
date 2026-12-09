@@ -59,3 +59,19 @@ def test_merge_newer_wins_and_warns_and_fills_gaps():
     assert s23.total_assets == 90  # newer document wins
     assert s23.equity == 30  # gap filled from the older document
     assert len(warns) == 1 and "2023" in warns[0] and "SL2" in warns[0]
+
+
+def test_choose_pdf_prefers_one_statement_page_over_notes(monkeypatch, tmp_path):
+    """Tax-portal PDF with only an abbreviated balance sheet (1 statement page) beats a longer
+    text PDF of notes with no statement page at all (Medicalc 2023/2024)."""
+    form, notes = tmp_path / "UZ-1.pdf", tmp_path / "priloha.pdf"
+    infos = {form: lx.PdfInfo(form, 2, 700, [0], [0, 1]), notes: lx.PdfInfo(notes, 4, 1250, [], [])}
+    monkeypatch.setattr(lx, "inspect_pdf", lambda p: infos[p])
+    assert lx.choose_pdf([notes, form]).path == form
+
+
+def test_choose_pdf_scan_fallback_unchanged(monkeypatch, tmp_path):
+    scan, cover = tmp_path / "scan.pdf", tmp_path / "cover.pdf"
+    infos = {scan: lx.PdfInfo(scan, 8, 5, [], []), cover: lx.PdfInfo(cover, 1, 0, [], [])}
+    monkeypatch.setattr(lx, "inspect_pdf", lambda p: infos[p])
+    assert lx.choose_pdf([cover, scan]).path == scan

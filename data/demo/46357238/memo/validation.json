@@ -1,0 +1,69 @@
+{
+ "chapters": {
+  "profile": {
+   "numbers": 8,
+   "verified": 8,
+   "sentences_with_numbers": 6,
+   "unverified": [],
+   "sentences_without_citation": [
+    "**Identifikace.** Obchodní firma zní 1.zemědělská a.s."
+   ],
+   "ok": false
+  },
+  "loan": {
+   "numbers": 4,
+   "verified": 4,
+   "sentences_with_numbers": 3,
+   "unverified": [],
+   "sentences_without_citation": [],
+   "ok": true
+  },
+  "financials": {
+   "numbers": 32,
+   "verified": 32,
+   "sentences_with_numbers": 15,
+   "unverified": [],
+   "sentences_without_citation": [],
+   "ok": true
+  },
+  "debt_service": {
+   "numbers": 15,
+   "verified": 15,
+   "sentences_with_numbers": 8,
+   "unverified": [],
+   "sentences_without_citation": [],
+   "ok": true
+  },
+  "risks": {
+   "numbers": 5,
+   "verified": 5,
+   "sentences_with_numbers": 3,
+   "unverified": [],
+   "sentences_without_citation": [],
+   "ok": true
+  },
+  "covenants": {
+   "numbers": 9,
+   "verified": 9,
+   "sentences_with_numbers": 5,
+   "unverified": [],
+   "sentences_without_citation": [],
+   "ok": true
+  },
+  "summary": {
+   "numbers": 18,
+   "verified": 18,
+   "sentences_with_numbers": 13,
+   "unverified": [],
+   "sentences_without_citation": [
+    "Klientem je 1.zemědělská a.s."
+   ],
+   "ok": false
+  }
+ },
+ "numbers": 91,
+ "verified": 91,
+ "unverified": 0,
+ "sentences_with_numbers": 53,
+ "sentences_without_citation": 2
+}

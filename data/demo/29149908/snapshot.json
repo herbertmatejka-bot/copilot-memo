@@ -1,6 +1,6 @@
 {
  "version": 1,
- "created_at": "2026-12-08T20:24:11",
+ "created_at": "2026-12-09T15:25:39",
  "ico": "29149908",
  "profile": {
   "ico": "29149908",
@@ -351,7 +351,828 @@
     "UZ-452100083058-20260409-143459.xml",
     "UZ-452100083058-20260409-143459.pdf"
    ],
-   "extraction": null,
+   "extraction": {
+    "doc_number": "C 204311/SL24/MSPH",
+    "pdf": "UZ-452100083058-20260409-143459.pdf",
+    "pages_sent": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "output": {
+     "company_name": null,
+     "unit": "tis. Kč",
+     "framework": "cz_gaap",
+     "consolidated": false,
+     "abbreviated": true,
+     "has_income_statement": true,
+     "years": [
+      {
+       "year": 2025,
+       "period_end": "2025-12-31",
+       "items": [
+        {
+         "field": "total_assets",
+         "value": 143794.0,
+         "line": "AKTIVA CELKEM",
+         "page": 1
+        },
+        {
+         "field": "fixed_assets",
+         "value": 132738.0,
+         "line": "B.",
+         "page": 1
+        },
+        {
+         "field": "current_assets",
+         "value": 10518.0,
+         "line": "C.",
+         "page": 1
+        },
+        {
+         "field": "inventories",
+         "value": 1091.0,
+         "line": "C.I.",
+         "page": 1
+        },
+        {
+         "field": "receivables",
+         "value": 1381.0,
+         "line": "C.II.",
+         "page": 1
+        },
+        {
+         "field": "short_term_receivables",
+         "value": 1381.0,
+         "line": "C.II.2.",
+         "page": 1
+        },
+        {
+         "field": "short_term_fin_assets",
+         "value": 0.0,
+         "line": "C.III.",
+         "page": 1
+        },
+        {
+         "field": "cash",
+         "value": 8046.0,
+         "line": "C.IV.",
+         "page": 1
+        },
+        {
+         "field": "total_liabilities_equity",
+         "value": 143794.0,
+         "line": "PASIVA CELKEM",
+         "page": 2
+        },
+        {
+         "field": "equity",
+         "value": 127423.0,
+         "line": "A.",
+         "page": 2
+        },
+        {
+         "field": "retained_earnings",
+         "value": -8142.0,
+         "line": "A.IV.",
+         "page": 2
+        },
+        {
+         "field": "profit_current",
+         "value": -234.0,
+         "line": "A.V",
+         "page": 2
+        },
+        {
+         "field": "provisions",
+         "value": 0.0,
+         "line": "B.",
+         "page": 2
+        },
+        {
+         "field": "liabilities",
+         "value": 15640.0,
+         "line": "C.",
+         "page": 2
+        },
+        {
+         "field": "long_term_liabilities",
+         "value": 0.0,
+         "line": "C.I.",
+         "page": 2
+        },
+        {
+         "field": "short_term_liabilities",
+         "value": 15640.0,
+         "line": "C.II.",
+         "page": 2
+        },
+        {
+         "field": "revenue_products_services",
+         "value": 61656.0,
+         "line": "I.",
+         "page": 3
+        },
+        {
+         "field": "revenue_goods",
+         "value": 0.0,
+         "line": "II.",
+         "page": 3
+        },
+        {
+         "field": "cogs_material",
+         "value": 34446.0,
+         "line": "A.",
+         "page": 3
+        },
+        {
+         "field": "personnel_costs",
+         "value": 24028.0,
+         "line": "D.",
+         "page": 3
+        },
+        {
+         "field": "depreciation",
+         "value": 3367.0,
+         "line": "E.",
+         "page": 3
+        },
+        {
+         "field": "operating_profit",
+         "value": 341.0,
+         "line": "*",
+         "page": 3
+        },
+        {
+         "field": "interest_expense",
+         "value": 0.0,
+         "line": "J.",
+         "page": 4
+        },
+        {
+         "field": "profit_before_tax",
+         "value": -234.0,
+         "line": "**",
+         "page": 4
+        },
+        {
+         "field": "income_tax",
+         "value": 0.0,
+         "line": "L.",
+         "page": 4
+        },
+        {
+         "field": "net_profit",
+         "value": -234.0,
+         "line": "***",
+         "page": 4
+        },
+        {
+         "field": "total_revenues",
+         "value": 61656.0,
+         "line": "*",
+         "page": 4
+        }
+       ]
+      },
+      {
+       "year": 2024,
+       "period_end": "2024-12-31",
+       "items": [
+        {
+         "field": "total_assets",
+         "value": 146550.0,
+         "line": "AKTIVA CELKEM",
+         "page": 1
+        },
+        {
+         "field": "fixed_assets",
+         "value": 135817.0,
+         "line": "B.",
+         "page": 1
+        },
+        {
+         "field": "current_assets",
+         "value": 9345.0,
+         "line": "C.",
+         "page": 1
+        },
+        {
+         "field": "inventories",
+         "value": 1423.0,
+         "line": "C.I.",
+         "page": 1
+        },
+        {
+         "field": "receivables",
+         "value": 1053.0,
+         "line": "C.II.",
+         "page": 1
+        },
+        {
+         "field": "short_term_receivables",
+         "value": 1053.0,
+         "line": "C.II.2.",
+         "page": 1
+        },
+        {
+         "field": "short_term_fin_assets",
+         "value": 0.0,
+         "line": "C.III.",
+         "page": 1
+        },
+        {
+         "field": "cash",
+         "value": 6869.0,
+         "line": "C.IV.",
+         "page": 1
+        },
+        {
+         "field": "total_liabilities_equity",
+         "value": 146550.0,
+         "line": "PASIVA CELKEM",
+         "page": 2
+        },
+        {
+         "field": "equity",
+         "value": 128657.0,
+         "line": "A.",
+         "page": 2
+        },
+        {
+         "field": "retained_earnings",
+         "value": -9398.0,
+         "line": "A.IV.",
+         "page": 2
+        },
+        {
+         "field": "profit_current",
+         "value": 1256.0,
+         "line": "A.V",
+         "page": 2
+        },
+        {
+         "field": "provisions",
+         "value": 0.0,
+         "line": "B.",
+         "page": 2
+        },
+        {
+         "field": "liabilities",
+         "value": 17575.0,
+         "line": "C.",
+         "page": 2
+        },
+        {
+         "field": "long_term_liabilities",
+         "value": 89.0,
+         "line": "C.I.",
+         "page": 2
+        },
+        {
+         "field": "short_term_liabilities",
+         "value": 17486.0,
+         "line": "C.II.",
+         "page": 2
+        },
+        {
+         "field": "revenue_products_services",
+         "value": 59722.0,
+         "line": "I.",
+         "page": 3
+        },
+        {
+         "field": "revenue_goods",
+         "value": 0.0,
+         "line": "II.",
+         "page": 3
+        },
+        {
+         "field": "cogs_material",
+         "value": 33583.0,
+         "line": "A.",
+         "page": 3
+        },
+        {
+         "field": "personnel_costs",
+         "value": 23125.0,
+         "line": "D.",
+         "page": 3
+        },
+        {
+         "field": "depreciation",
+         "value": 2346.0,
+         "line": "E.",
+         "page": 3
+        },
+        {
+         "field": "operating_profit",
+         "value": 1801.0,
+         "line": "*",
+         "page": 3
+        },
+        {
+         "field": "interest_expense",
+         "value": 4.0,
+         "line": "J.",
+         "page": 4
+        },
+        {
+         "field": "profit_before_tax",
+         "value": 1256.0,
+         "line": "**",
+         "page": 4
+        },
+        {
+         "field": "income_tax",
+         "value": 1.0,
+         "line": "L.",
+         "page": 4
+        },
+        {
+         "field": "net_profit",
+         "value": 1255.0,
+         "line": "***",
+         "page": 4
+        },
+        {
+         "field": "total_revenues",
+         "value": 59916.0,
+         "line": "*",
+         "page": 4
+        }
+       ]
+      }
+     ],
+     "notes": "Rozvaha je ve zkráceném rozsahu pro malou účetní jednotku; VZZ je v plném rozsahu. Název společnosti ve výkazu není uveden (pouze IČ 29149908)."
+    },
+    "statements": [
+     {
+      "year": 2025,
+      "period_end": "2025-12-31",
+      "unit_original": "tis. Kč",
+      "abbreviated": true,
+      "total_assets": 143794.0,
+      "fixed_assets": 132738.0,
+      "current_assets": 10518.0,
+      "inventories": 1091.0,
+      "receivables": 1381.0,
+      "short_term_receivables": 1381.0,
+      "trade_receivables": null,
+      "short_term_fin_assets": 0.0,
+      "cash": 8046.0,
+      "total_liabilities_equity": 143794.0,
+      "equity": 127423.0,
+      "retained_earnings": -8142.0,
+      "profit_current": -234.0,
+      "provisions": 0.0,
+      "liabilities": 15640.0,
+      "long_term_liabilities": 0.0,
+      "short_term_liabilities": 15640.0,
+      "bank_loans_long": null,
+      "bank_loans_short": null,
+      "bonds": null,
+      "trade_payables": null,
+      "revenue_products_services": 61656.0,
+      "revenue_goods": 0.0,
+      "cogs_material": 34446.0,
+      "personnel_costs": 24028.0,
+      "depreciation": 3367.0,
+      "operating_profit": 341.0,
+      "interest_expense": 0.0,
+      "profit_before_tax": -234.0,
+      "income_tax": 0.0,
+      "net_profit": -234.0,
+      "total_revenues": 61656.0,
+      "sources": {
+       "total_assets": {
+        "kind": "rozvaha",
+        "year": 2025,
+        "line": "AKTIVA CELKEM",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "fixed_assets": {
+        "kind": "rozvaha",
+        "year": 2025,
+        "line": "B.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "current_assets": {
+        "kind": "rozvaha",
+        "year": 2025,
+        "line": "C.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "inventories": {
+        "kind": "rozvaha",
+        "year": 2025,
+        "line": "C.I.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "receivables": {
+        "kind": "rozvaha",
+        "year": 2025,
+        "line": "C.II.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "short_term_receivables": {
+        "kind": "rozvaha",
+        "year": 2025,
+        "line": "C.II.2.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "short_term_fin_assets": {
+        "kind": "rozvaha",
+        "year": 2025,
+        "line": "C.III.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "cash": {
+        "kind": "rozvaha",
+        "year": 2025,
+        "line": "C.IV.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "total_liabilities_equity": {
+        "kind": "rozvaha",
+        "year": 2025,
+        "line": "PASIVA CELKEM",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "equity": {
+        "kind": "rozvaha",
+        "year": 2025,
+        "line": "A.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "retained_earnings": {
+        "kind": "rozvaha",
+        "year": 2025,
+        "line": "A.IV.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "profit_current": {
+        "kind": "rozvaha",
+        "year": 2025,
+        "line": "A.V",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "provisions": {
+        "kind": "rozvaha",
+        "year": 2025,
+        "line": "B.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "liabilities": {
+        "kind": "rozvaha",
+        "year": 2025,
+        "line": "C.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "long_term_liabilities": {
+        "kind": "rozvaha",
+        "year": 2025,
+        "line": "C.I.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "short_term_liabilities": {
+        "kind": "rozvaha",
+        "year": 2025,
+        "line": "C.II.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "revenue_products_services": {
+        "kind": "vzz",
+        "year": 2025,
+        "line": "I.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 3
+       },
+       "revenue_goods": {
+        "kind": "vzz",
+        "year": 2025,
+        "line": "II.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 3
+       },
+       "cogs_material": {
+        "kind": "vzz",
+        "year": 2025,
+        "line": "A.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 3
+       },
+       "personnel_costs": {
+        "kind": "vzz",
+        "year": 2025,
+        "line": "D.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 3
+       },
+       "depreciation": {
+        "kind": "vzz",
+        "year": 2025,
+        "line": "E.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 3
+       },
+       "operating_profit": {
+        "kind": "vzz",
+        "year": 2025,
+        "line": "*",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 3
+       },
+       "interest_expense": {
+        "kind": "vzz",
+        "year": 2025,
+        "line": "J.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 4
+       },
+       "profit_before_tax": {
+        "kind": "vzz",
+        "year": 2025,
+        "line": "**",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 4
+       },
+       "income_tax": {
+        "kind": "vzz",
+        "year": 2025,
+        "line": "L.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 4
+       },
+       "net_profit": {
+        "kind": "vzz",
+        "year": 2025,
+        "line": "***",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 4
+       },
+       "total_revenues": {
+        "kind": "vzz",
+        "year": 2025,
+        "line": "*",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 4
+       }
+      },
+      "extraction_confidence": {}
+     },
+     {
+      "year": 2024,
+      "period_end": "2024-12-31",
+      "unit_original": "tis. Kč",
+      "abbreviated": true,
+      "total_assets": 146550.0,
+      "fixed_assets": 135817.0,
+      "current_assets": 9345.0,
+      "inventories": 1423.0,
+      "receivables": 1053.0,
+      "short_term_receivables": 1053.0,
+      "trade_receivables": null,
+      "short_term_fin_assets": 0.0,
+      "cash": 6869.0,
+      "total_liabilities_equity": 146550.0,
+      "equity": 128657.0,
+      "retained_earnings": -9398.0,
+      "profit_current": 1256.0,
+      "provisions": 0.0,
+      "liabilities": 17575.0,
+      "long_term_liabilities": 89.0,
+      "short_term_liabilities": 17486.0,
+      "bank_loans_long": null,
+      "bank_loans_short": null,
+      "bonds": null,
+      "trade_payables": null,
+      "revenue_products_services": 59722.0,
+      "revenue_goods": 0.0,
+      "cogs_material": 33583.0,
+      "personnel_costs": 23125.0,
+      "depreciation": 2346.0,
+      "operating_profit": 1801.0,
+      "interest_expense": 4.0,
+      "profit_before_tax": 1256.0,
+      "income_tax": 1.0,
+      "net_profit": 1255.0,
+      "total_revenues": 59916.0,
+      "sources": {
+       "total_assets": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "AKTIVA CELKEM",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "fixed_assets": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "B.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "current_assets": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "C.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "inventories": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "C.I.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "receivables": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "C.II.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "short_term_receivables": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "C.II.2.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "short_term_fin_assets": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "C.III.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "cash": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "C.IV.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "total_liabilities_equity": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "PASIVA CELKEM",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "equity": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "A.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "retained_earnings": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "A.IV.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "profit_current": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "A.V",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "provisions": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "B.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "liabilities": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "C.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "long_term_liabilities": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "C.I.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "short_term_liabilities": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "C.II.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "revenue_products_services": {
+        "kind": "vzz",
+        "year": 2024,
+        "line": "I.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 3
+       },
+       "revenue_goods": {
+        "kind": "vzz",
+        "year": 2024,
+        "line": "II.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 3
+       },
+       "cogs_material": {
+        "kind": "vzz",
+        "year": 2024,
+        "line": "A.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 3
+       },
+       "personnel_costs": {
+        "kind": "vzz",
+        "year": 2024,
+        "line": "D.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 3
+       },
+       "depreciation": {
+        "kind": "vzz",
+        "year": 2024,
+        "line": "E.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 3
+       },
+       "operating_profit": {
+        "kind": "vzz",
+        "year": 2024,
+        "line": "*",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 3
+       },
+       "interest_expense": {
+        "kind": "vzz",
+        "year": 2024,
+        "line": "J.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 4
+       },
+       "profit_before_tax": {
+        "kind": "vzz",
+        "year": 2024,
+        "line": "**",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 4
+       },
+       "income_tax": {
+        "kind": "vzz",
+        "year": 2024,
+        "line": "L.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 4
+       },
+       "net_profit": {
+        "kind": "vzz",
+        "year": 2024,
+        "line": "***",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 4
+       },
+       "total_revenues": {
+        "kind": "vzz",
+        "year": 2024,
+        "line": "*",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+        "page": 4
+       }
+      },
+      "extraction_confidence": {}
+     }
+    ],
+    "warnings": [
+     "C 204311/SL24/MSPH: Rozvaha je ve zkráceném rozsahu pro malou účetní jednotku; VZZ je v plném rozsahu. Název společnosti ve výkazu není uveden (pouze IČ 29149908)."
+    ]
+   },
    "ground_truth": {
     "2025": {
      "year": 2025,
@@ -884,7 +1705,7 @@
      "extraction_confidence": {}
     }
    },
-   "error": "extrakce selhala: LLMError: Demo režim (CMC_DEMO): volání AI je vypnuté"
+   "error": null
   },
   {
    "doc": {
@@ -905,7 +1726,815 @@
     "UZ-452100062367-20250408-100635.xml",
     "UZ-452100062367-20250408-100635.pdf"
    ],
-   "extraction": null,
+   "extraction": {
+    "doc_number": "C 204311/SL23/MSPH",
+    "pdf": "UZ-452100062367-20250408-100635.pdf",
+    "pages_sent": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "output": {
+     "company_name": null,
+     "unit": "tis. Kč",
+     "framework": "cz_gaap",
+     "consolidated": false,
+     "abbreviated": true,
+     "has_income_statement": true,
+     "years": [
+      {
+       "year": 2024,
+       "period_end": "2024-12-31",
+       "items": [
+        {
+         "field": "total_assets",
+         "value": 146550.0,
+         "line": "AKTIVA CELKEM",
+         "page": 1
+        },
+        {
+         "field": "fixed_assets",
+         "value": 135818.0,
+         "line": "B.",
+         "page": 1
+        },
+        {
+         "field": "current_assets",
+         "value": 9345.0,
+         "line": "C.",
+         "page": 1
+        },
+        {
+         "field": "inventories",
+         "value": 1423.0,
+         "line": "C.I.",
+         "page": 1
+        },
+        {
+         "field": "receivables",
+         "value": 1053.0,
+         "line": "C.II.",
+         "page": 1
+        },
+        {
+         "field": "short_term_receivables",
+         "value": 1053.0,
+         "line": "C.II.2.",
+         "page": 1
+        },
+        {
+         "field": "short_term_fin_assets",
+         "value": 0.0,
+         "line": "C.III.",
+         "page": 1
+        },
+        {
+         "field": "cash",
+         "value": 6869.0,
+         "line": "C.IV.",
+         "page": 1
+        },
+        {
+         "field": "total_liabilities_equity",
+         "value": 146550.0,
+         "line": "PASIVA CELKEM",
+         "page": 2
+        },
+        {
+         "field": "equity",
+         "value": 128657.0,
+         "line": "A.",
+         "page": 2
+        },
+        {
+         "field": "retained_earnings",
+         "value": -9398.0,
+         "line": "A.IV.",
+         "page": 2
+        },
+        {
+         "field": "profit_current",
+         "value": 1256.0,
+         "line": "A.V",
+         "page": 2
+        },
+        {
+         "field": "provisions",
+         "value": 0.0,
+         "line": "B.",
+         "page": 2
+        },
+        {
+         "field": "liabilities",
+         "value": 17575.0,
+         "line": "C.",
+         "page": 2
+        },
+        {
+         "field": "long_term_liabilities",
+         "value": 89.0,
+         "line": "C.I.",
+         "page": 2
+        },
+        {
+         "field": "short_term_liabilities",
+         "value": 17486.0,
+         "line": "C.II.",
+         "page": 2
+        },
+        {
+         "field": "revenue_products_services",
+         "value": 59722.0,
+         "line": "I.",
+         "page": 3
+        },
+        {
+         "field": "revenue_goods",
+         "value": 0.0,
+         "line": "II.",
+         "page": 3
+        },
+        {
+         "field": "cogs_material",
+         "value": 33583.0,
+         "line": "A.",
+         "page": 3
+        },
+        {
+         "field": "personnel_costs",
+         "value": 23125.0,
+         "line": "D.",
+         "page": 3
+        },
+        {
+         "field": "depreciation",
+         "value": 2346.0,
+         "line": "E.",
+         "page": 3
+        },
+        {
+         "field": "operating_profit",
+         "value": 1801.0,
+         "line": "*",
+         "page": 3
+        },
+        {
+         "field": "interest_expense",
+         "value": 3.0,
+         "line": "J.",
+         "page": 4
+        },
+        {
+         "field": "profit_before_tax",
+         "value": 1257.0,
+         "line": "**",
+         "page": 4
+        },
+        {
+         "field": "income_tax",
+         "value": 1.0,
+         "line": "L.",
+         "page": 4
+        },
+        {
+         "field": "net_profit",
+         "value": 1256.0,
+         "line": "***",
+         "page": 4
+        },
+        {
+         "field": "total_revenues",
+         "value": 59916.0,
+         "line": "*",
+         "page": 4
+        }
+       ]
+      },
+      {
+       "year": 2023,
+       "period_end": "2023-12-31",
+       "items": [
+        {
+         "field": "total_assets",
+         "value": 146554.0,
+         "line": "AKTIVA CELKEM",
+         "page": 1
+        },
+        {
+         "field": "fixed_assets",
+         "value": 134269.0,
+         "line": "B.",
+         "page": 1
+        },
+        {
+         "field": "current_assets",
+         "value": 10182.0,
+         "line": "C.",
+         "page": 1
+        },
+        {
+         "field": "inventories",
+         "value": 1546.0,
+         "line": "C.I.",
+         "page": 1
+        },
+        {
+         "field": "receivables",
+         "value": 1256.0,
+         "line": "C.II.",
+         "page": 1
+        },
+        {
+         "field": "short_term_receivables",
+         "value": 1256.0,
+         "line": "C.II.2.",
+         "page": 1
+        },
+        {
+         "field": "short_term_fin_assets",
+         "value": 0.0,
+         "line": "C.III.",
+         "page": 1
+        },
+        {
+         "field": "cash",
+         "value": 7380.0,
+         "line": "C.IV.",
+         "page": 1
+        },
+        {
+         "field": "total_liabilities_equity",
+         "value": 146554.0,
+         "line": "PASIVA CELKEM",
+         "page": 2
+        },
+        {
+         "field": "equity",
+         "value": 128402.0,
+         "line": "A.",
+         "page": 2
+        },
+        {
+         "field": "retained_earnings",
+         "value": -11100.0,
+         "line": "A.IV.",
+         "page": 2
+        },
+        {
+         "field": "profit_current",
+         "value": 1703.0,
+         "line": "A.V",
+         "page": 2
+        },
+        {
+         "field": "provisions",
+         "value": 0.0,
+         "line": "B.",
+         "page": 2
+        },
+        {
+         "field": "liabilities",
+         "value": 18110.0,
+         "line": "C.",
+         "page": 2
+        },
+        {
+         "field": "long_term_liabilities",
+         "value": 1567.0,
+         "line": "C.I.",
+         "page": 2
+        },
+        {
+         "field": "short_term_liabilities",
+         "value": 16543.0,
+         "line": "C.II.",
+         "page": 2
+        },
+        {
+         "field": "revenue_products_services",
+         "value": 57582.0,
+         "line": "I.",
+         "page": 3
+        },
+        {
+         "field": "revenue_goods",
+         "value": 0.0,
+         "line": "II.",
+         "page": 3
+        },
+        {
+         "field": "cogs_material",
+         "value": 31772.0,
+         "line": "A.",
+         "page": 3
+        },
+        {
+         "field": "personnel_costs",
+         "value": 21672.0,
+         "line": "D.",
+         "page": 3
+        },
+        {
+         "field": "depreciation",
+         "value": 1469.0,
+         "line": "E.",
+         "page": 3
+        },
+        {
+         "field": "operating_profit",
+         "value": 2331.0,
+         "line": "*",
+         "page": 3
+        },
+        {
+         "field": "interest_expense",
+         "value": 4.0,
+         "line": "J.",
+         "page": 4
+        },
+        {
+         "field": "profit_before_tax",
+         "value": 1704.0,
+         "line": "**",
+         "page": 4
+        },
+        {
+         "field": "income_tax",
+         "value": 0.0,
+         "line": "L.",
+         "page": 4
+        },
+        {
+         "field": "net_profit",
+         "value": 1704.0,
+         "line": "***",
+         "page": 4
+        }
+       ]
+      }
+     ],
+     "notes": "Rozvaha ve zkráceném rozsahu, VZZ v plném rozsahu. Název společnosti ve výkazu není uveden (pouze IČ 29149908). Čistý obrat za minulé období není uveden. Výsledek hospodaření běžného období v rozvaze minulého období (1703) se liší od VZZ (1704), přepsáno tak, jak je uvedeno."
+    },
+    "statements": [
+     {
+      "year": 2024,
+      "period_end": "2024-12-31",
+      "unit_original": "tis. Kč",
+      "abbreviated": true,
+      "total_assets": 146550.0,
+      "fixed_assets": 135818.0,
+      "current_assets": 9345.0,
+      "inventories": 1423.0,
+      "receivables": 1053.0,
+      "short_term_receivables": 1053.0,
+      "trade_receivables": null,
+      "short_term_fin_assets": 0.0,
+      "cash": 6869.0,
+      "total_liabilities_equity": 146550.0,
+      "equity": 128657.0,
+      "retained_earnings": -9398.0,
+      "profit_current": 1256.0,
+      "provisions": 0.0,
+      "liabilities": 17575.0,
+      "long_term_liabilities": 89.0,
+      "short_term_liabilities": 17486.0,
+      "bank_loans_long": null,
+      "bank_loans_short": null,
+      "bonds": null,
+      "trade_payables": null,
+      "revenue_products_services": 59722.0,
+      "revenue_goods": 0.0,
+      "cogs_material": 33583.0,
+      "personnel_costs": 23125.0,
+      "depreciation": 2346.0,
+      "operating_profit": 1801.0,
+      "interest_expense": 3.0,
+      "profit_before_tax": 1257.0,
+      "income_tax": 1.0,
+      "net_profit": 1256.0,
+      "total_revenues": 59916.0,
+      "sources": {
+       "total_assets": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "AKTIVA CELKEM",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "fixed_assets": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "B.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "current_assets": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "C.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "inventories": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "C.I.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "receivables": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "C.II.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "short_term_receivables": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "C.II.2.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "short_term_fin_assets": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "C.III.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "cash": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "C.IV.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "total_liabilities_equity": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "PASIVA CELKEM",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "equity": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "A.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "retained_earnings": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "A.IV.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "profit_current": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "A.V",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "provisions": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "B.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "liabilities": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "C.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "long_term_liabilities": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "C.I.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "short_term_liabilities": {
+        "kind": "rozvaha",
+        "year": 2024,
+        "line": "C.II.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "revenue_products_services": {
+        "kind": "vzz",
+        "year": 2024,
+        "line": "I.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 3
+       },
+       "revenue_goods": {
+        "kind": "vzz",
+        "year": 2024,
+        "line": "II.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 3
+       },
+       "cogs_material": {
+        "kind": "vzz",
+        "year": 2024,
+        "line": "A.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 3
+       },
+       "personnel_costs": {
+        "kind": "vzz",
+        "year": 2024,
+        "line": "D.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 3
+       },
+       "depreciation": {
+        "kind": "vzz",
+        "year": 2024,
+        "line": "E.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 3
+       },
+       "operating_profit": {
+        "kind": "vzz",
+        "year": 2024,
+        "line": "*",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 3
+       },
+       "interest_expense": {
+        "kind": "vzz",
+        "year": 2024,
+        "line": "J.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 4
+       },
+       "profit_before_tax": {
+        "kind": "vzz",
+        "year": 2024,
+        "line": "**",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 4
+       },
+       "income_tax": {
+        "kind": "vzz",
+        "year": 2024,
+        "line": "L.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 4
+       },
+       "net_profit": {
+        "kind": "vzz",
+        "year": 2024,
+        "line": "***",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 4
+       },
+       "total_revenues": {
+        "kind": "vzz",
+        "year": 2024,
+        "line": "*",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 4
+       }
+      },
+      "extraction_confidence": {}
+     },
+     {
+      "year": 2023,
+      "period_end": "2023-12-31",
+      "unit_original": "tis. Kč",
+      "abbreviated": true,
+      "total_assets": 146554.0,
+      "fixed_assets": 134269.0,
+      "current_assets": 10182.0,
+      "inventories": 1546.0,
+      "receivables": 1256.0,
+      "short_term_receivables": 1256.0,
+      "trade_receivables": null,
+      "short_term_fin_assets": 0.0,
+      "cash": 7380.0,
+      "total_liabilities_equity": 146554.0,
+      "equity": 128402.0,
+      "retained_earnings": -11100.0,
+      "profit_current": 1703.0,
+      "provisions": 0.0,
+      "liabilities": 18110.0,
+      "long_term_liabilities": 1567.0,
+      "short_term_liabilities": 16543.0,
+      "bank_loans_long": null,
+      "bank_loans_short": null,
+      "bonds": null,
+      "trade_payables": null,
+      "revenue_products_services": 57582.0,
+      "revenue_goods": 0.0,
+      "cogs_material": 31772.0,
+      "personnel_costs": 21672.0,
+      "depreciation": 1469.0,
+      "operating_profit": 2331.0,
+      "interest_expense": 4.0,
+      "profit_before_tax": 1704.0,
+      "income_tax": 0.0,
+      "net_profit": 1704.0,
+      "total_revenues": null,
+      "sources": {
+       "total_assets": {
+        "kind": "rozvaha",
+        "year": 2023,
+        "line": "AKTIVA CELKEM",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "fixed_assets": {
+        "kind": "rozvaha",
+        "year": 2023,
+        "line": "B.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "current_assets": {
+        "kind": "rozvaha",
+        "year": 2023,
+        "line": "C.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "inventories": {
+        "kind": "rozvaha",
+        "year": 2023,
+        "line": "C.I.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "receivables": {
+        "kind": "rozvaha",
+        "year": 2023,
+        "line": "C.II.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "short_term_receivables": {
+        "kind": "rozvaha",
+        "year": 2023,
+        "line": "C.II.2.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "short_term_fin_assets": {
+        "kind": "rozvaha",
+        "year": 2023,
+        "line": "C.III.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "cash": {
+        "kind": "rozvaha",
+        "year": 2023,
+        "line": "C.IV.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "total_liabilities_equity": {
+        "kind": "rozvaha",
+        "year": 2023,
+        "line": "PASIVA CELKEM",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "equity": {
+        "kind": "rozvaha",
+        "year": 2023,
+        "line": "A.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "retained_earnings": {
+        "kind": "rozvaha",
+        "year": 2023,
+        "line": "A.IV.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "profit_current": {
+        "kind": "rozvaha",
+        "year": 2023,
+        "line": "A.V",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "provisions": {
+        "kind": "rozvaha",
+        "year": 2023,
+        "line": "B.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "liabilities": {
+        "kind": "rozvaha",
+        "year": 2023,
+        "line": "C.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "long_term_liabilities": {
+        "kind": "rozvaha",
+        "year": 2023,
+        "line": "C.I.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "short_term_liabilities": {
+        "kind": "rozvaha",
+        "year": 2023,
+        "line": "C.II.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "revenue_products_services": {
+        "kind": "vzz",
+        "year": 2023,
+        "line": "I.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 3
+       },
+       "revenue_goods": {
+        "kind": "vzz",
+        "year": 2023,
+        "line": "II.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 3
+       },
+       "cogs_material": {
+        "kind": "vzz",
+        "year": 2023,
+        "line": "A.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 3
+       },
+       "personnel_costs": {
+        "kind": "vzz",
+        "year": 2023,
+        "line": "D.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 3
+       },
+       "depreciation": {
+        "kind": "vzz",
+        "year": 2023,
+        "line": "E.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 3
+       },
+       "operating_profit": {
+        "kind": "vzz",
+        "year": 2023,
+        "line": "*",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 3
+       },
+       "interest_expense": {
+        "kind": "vzz",
+        "year": 2023,
+        "line": "J.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 4
+       },
+       "profit_before_tax": {
+        "kind": "vzz",
+        "year": 2023,
+        "line": "**",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 4
+       },
+       "income_tax": {
+        "kind": "vzz",
+        "year": 2023,
+        "line": "L.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 4
+       },
+       "net_profit": {
+        "kind": "vzz",
+        "year": 2023,
+        "line": "***",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+        "page": 4
+       }
+      },
+      "extraction_confidence": {}
+     }
+    ],
+    "warnings": [
+     "C 204311/SL23/MSPH: Rozvaha ve zkráceném rozsahu, VZZ v plném rozsahu. Název společnosti ve výkazu není uveden (pouze IČ 29149908). Čistý obrat za minulé období není uveden. Výsledek hospodaření běžného období v rozvaze minulého období (1703) se liší od VZZ (1704), přepsáno tak, jak je uvedeno."
+    ]
+   },
    "ground_truth": {
     "2024": {
      "year": 2024,
@@ -1438,7 +3067,7 @@
      "extraction_confidence": {}
     }
    },
-   "error": "extrakce selhala: LLMError: Demo režim (CMC_DEMO): volání AI je vypnuté"
+   "error": null
   },
   {
    "doc": {
@@ -1459,7 +3088,828 @@
     "UZ-452100039050-20240515-065331.xml",
     "UZ-452100039050-20240515-065331.pdf"
    ],
-   "extraction": null,
+   "extraction": {
+    "doc_number": "C 204311/SL22/MSPH",
+    "pdf": "UZ-452100039050-20240515-065331.pdf",
+    "pages_sent": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "output": {
+     "company_name": null,
+     "unit": "tis. Kč",
+     "framework": "cz_gaap",
+     "consolidated": false,
+     "abbreviated": true,
+     "has_income_statement": true,
+     "years": [
+      {
+       "year": 2023,
+       "period_end": "2023-12-31",
+       "items": [
+        {
+         "field": "total_assets",
+         "value": 146553.0,
+         "line": "AKTIVA CELKEM",
+         "page": 1
+        },
+        {
+         "field": "fixed_assets",
+         "value": 134268.0,
+         "line": "B.",
+         "page": 1
+        },
+        {
+         "field": "current_assets",
+         "value": 10182.0,
+         "line": "C.",
+         "page": 1
+        },
+        {
+         "field": "inventories",
+         "value": 1546.0,
+         "line": "C.I.",
+         "page": 1
+        },
+        {
+         "field": "receivables",
+         "value": 1255.0,
+         "line": "C.II.",
+         "page": 1
+        },
+        {
+         "field": "short_term_receivables",
+         "value": 1255.0,
+         "line": "C.II.2.",
+         "page": 1
+        },
+        {
+         "field": "short_term_fin_assets",
+         "value": 0.0,
+         "line": "C.III.",
+         "page": 1
+        },
+        {
+         "field": "cash",
+         "value": 7381.0,
+         "line": "C.IV.",
+         "page": 1
+        },
+        {
+         "field": "total_liabilities_equity",
+         "value": 146553.0,
+         "line": "PASIVA CELKEM",
+         "page": 2
+        },
+        {
+         "field": "equity",
+         "value": 128403.0,
+         "line": "A.",
+         "page": 2
+        },
+        {
+         "field": "retained_earnings",
+         "value": -11099.0,
+         "line": "A.IV.",
+         "page": 2
+        },
+        {
+         "field": "profit_current",
+         "value": 1703.0,
+         "line": "A.V",
+         "page": 2
+        },
+        {
+         "field": "provisions",
+         "value": 0.0,
+         "line": "B.",
+         "page": 2
+        },
+        {
+         "field": "liabilities",
+         "value": 18109.0,
+         "line": "C.",
+         "page": 2
+        },
+        {
+         "field": "long_term_liabilities",
+         "value": 1567.0,
+         "line": "C.I.",
+         "page": 2
+        },
+        {
+         "field": "short_term_liabilities",
+         "value": 16542.0,
+         "line": "C.II.",
+         "page": 2
+        },
+        {
+         "field": "revenue_products_services",
+         "value": 57582.0,
+         "line": "I.",
+         "page": 3
+        },
+        {
+         "field": "revenue_goods",
+         "value": 0.0,
+         "line": "II.",
+         "page": 3
+        },
+        {
+         "field": "cogs_material",
+         "value": 31772.0,
+         "line": "A.",
+         "page": 3
+        },
+        {
+         "field": "personnel_costs",
+         "value": 21673.0,
+         "line": "D.",
+         "page": 3
+        },
+        {
+         "field": "depreciation",
+         "value": 1470.0,
+         "line": "E.",
+         "page": 3
+        },
+        {
+         "field": "operating_profit",
+         "value": 2330.0,
+         "line": "*",
+         "page": 3
+        },
+        {
+         "field": "interest_expense",
+         "value": 4.0,
+         "line": "J.",
+         "page": 4
+        },
+        {
+         "field": "profit_before_tax",
+         "value": 1703.0,
+         "line": "**",
+         "page": 4
+        },
+        {
+         "field": "income_tax",
+         "value": 0.0,
+         "line": "L.",
+         "page": 4
+        },
+        {
+         "field": "net_profit",
+         "value": 1703.0,
+         "line": "***",
+         "page": 4
+        },
+        {
+         "field": "total_revenues",
+         "value": 57757.0,
+         "line": "*",
+         "page": 4
+        }
+       ]
+      },
+      {
+       "year": 2022,
+       "period_end": "2022-12-31",
+       "items": [
+        {
+         "field": "total_assets",
+         "value": 143987.0,
+         "line": "AKTIVA CELKEM",
+         "page": 1
+        },
+        {
+         "field": "fixed_assets",
+         "value": 133987.0,
+         "line": "B.",
+         "page": 1
+        },
+        {
+         "field": "current_assets",
+         "value": 6882.0,
+         "line": "C.",
+         "page": 1
+        },
+        {
+         "field": "inventories",
+         "value": 1716.0,
+         "line": "C.I.",
+         "page": 1
+        },
+        {
+         "field": "receivables",
+         "value": 1957.0,
+         "line": "C.II.",
+         "page": 1
+        },
+        {
+         "field": "short_term_receivables",
+         "value": 1957.0,
+         "line": "C.II.2.",
+         "page": 1
+        },
+        {
+         "field": "short_term_fin_assets",
+         "value": 0.0,
+         "line": "C.III.",
+         "page": 1
+        },
+        {
+         "field": "cash",
+         "value": 3209.0,
+         "line": "C.IV.",
+         "page": 1
+        },
+        {
+         "field": "total_liabilities_equity",
+         "value": 143987.0,
+         "line": "PASIVA CELKEM",
+         "page": 2
+        },
+        {
+         "field": "equity",
+         "value": 126696.0,
+         "line": "A.",
+         "page": 2
+        },
+        {
+         "field": "retained_earnings",
+         "value": -14092.0,
+         "line": "A.IV.",
+         "page": 2
+        },
+        {
+         "field": "profit_current",
+         "value": 2989.0,
+         "line": "A.V",
+         "page": 2
+        },
+        {
+         "field": "provisions",
+         "value": 0.0,
+         "line": "B.",
+         "page": 2
+        },
+        {
+         "field": "liabilities",
+         "value": 17166.0,
+         "line": "C.",
+         "page": 2
+        },
+        {
+         "field": "long_term_liabilities",
+         "value": 1787.0,
+         "line": "C.I.",
+         "page": 2
+        },
+        {
+         "field": "short_term_liabilities",
+         "value": 15379.0,
+         "line": "C.II.",
+         "page": 2
+        },
+        {
+         "field": "revenue_products_services",
+         "value": 49736.0,
+         "line": "I.",
+         "page": 3
+        },
+        {
+         "field": "revenue_goods",
+         "value": 0.0,
+         "line": "II.",
+         "page": 3
+        },
+        {
+         "field": "cogs_material",
+         "value": 26652.0,
+         "line": "A.",
+         "page": 3
+        },
+        {
+         "field": "personnel_costs",
+         "value": 19455.0,
+         "line": "D.",
+         "page": 3
+        },
+        {
+         "field": "depreciation",
+         "value": 0.0,
+         "line": "E.",
+         "page": 3
+        },
+        {
+         "field": "operating_profit",
+         "value": 3546.0,
+         "line": "*",
+         "page": 3
+        },
+        {
+         "field": "interest_expense",
+         "value": 0.0,
+         "line": "J.",
+         "page": 4
+        },
+        {
+         "field": "profit_before_tax",
+         "value": 2992.0,
+         "line": "**",
+         "page": 4
+        },
+        {
+         "field": "income_tax",
+         "value": 0.0,
+         "line": "L.",
+         "page": 4
+        },
+        {
+         "field": "net_profit",
+         "value": 2992.0,
+         "line": "***",
+         "page": 4
+        },
+        {
+         "field": "total_revenues",
+         "value": 50228.0,
+         "line": "*",
+         "page": 4
+        }
+       ]
+      }
+     ],
+     "notes": "Rozvaha je ve zkráceném rozsahu pro malou účetní jednotku, VZZ je v plném rozsahu. Minulé období: A.V v rozvaze (2989) se liší od VZZ (2992), přepsáno tak, jak je uvedeno. Název firmy ve výkazu není uveden (pouze IČ 29149908)."
+    },
+    "statements": [
+     {
+      "year": 2023,
+      "period_end": "2023-12-31",
+      "unit_original": "tis. Kč",
+      "abbreviated": true,
+      "total_assets": 146553.0,
+      "fixed_assets": 134268.0,
+      "current_assets": 10182.0,
+      "inventories": 1546.0,
+      "receivables": 1255.0,
+      "short_term_receivables": 1255.0,
+      "trade_receivables": null,
+      "short_term_fin_assets": 0.0,
+      "cash": 7381.0,
+      "total_liabilities_equity": 146553.0,
+      "equity": 128403.0,
+      "retained_earnings": -11099.0,
+      "profit_current": 1703.0,
+      "provisions": 0.0,
+      "liabilities": 18109.0,
+      "long_term_liabilities": 1567.0,
+      "short_term_liabilities": 16542.0,
+      "bank_loans_long": null,
+      "bank_loans_short": null,
+      "bonds": null,
+      "trade_payables": null,
+      "revenue_products_services": 57582.0,
+      "revenue_goods": 0.0,
+      "cogs_material": 31772.0,
+      "personnel_costs": 21673.0,
+      "depreciation": 1470.0,
+      "operating_profit": 2330.0,
+      "interest_expense": 4.0,
+      "profit_before_tax": 1703.0,
+      "income_tax": 0.0,
+      "net_profit": 1703.0,
+      "total_revenues": 57757.0,
+      "sources": {
+       "total_assets": {
+        "kind": "rozvaha",
+        "year": 2023,
+        "line": "AKTIVA CELKEM",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "fixed_assets": {
+        "kind": "rozvaha",
+        "year": 2023,
+        "line": "B.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "current_assets": {
+        "kind": "rozvaha",
+        "year": 2023,
+        "line": "C.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "inventories": {
+        "kind": "rozvaha",
+        "year": 2023,
+        "line": "C.I.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "receivables": {
+        "kind": "rozvaha",
+        "year": 2023,
+        "line": "C.II.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "short_term_receivables": {
+        "kind": "rozvaha",
+        "year": 2023,
+        "line": "C.II.2.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "short_term_fin_assets": {
+        "kind": "rozvaha",
+        "year": 2023,
+        "line": "C.III.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "cash": {
+        "kind": "rozvaha",
+        "year": 2023,
+        "line": "C.IV.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "total_liabilities_equity": {
+        "kind": "rozvaha",
+        "year": 2023,
+        "line": "PASIVA CELKEM",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "equity": {
+        "kind": "rozvaha",
+        "year": 2023,
+        "line": "A.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "retained_earnings": {
+        "kind": "rozvaha",
+        "year": 2023,
+        "line": "A.IV.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "profit_current": {
+        "kind": "rozvaha",
+        "year": 2023,
+        "line": "A.V",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "provisions": {
+        "kind": "rozvaha",
+        "year": 2023,
+        "line": "B.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "liabilities": {
+        "kind": "rozvaha",
+        "year": 2023,
+        "line": "C.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "long_term_liabilities": {
+        "kind": "rozvaha",
+        "year": 2023,
+        "line": "C.I.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "short_term_liabilities": {
+        "kind": "rozvaha",
+        "year": 2023,
+        "line": "C.II.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "revenue_products_services": {
+        "kind": "vzz",
+        "year": 2023,
+        "line": "I.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 3
+       },
+       "revenue_goods": {
+        "kind": "vzz",
+        "year": 2023,
+        "line": "II.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 3
+       },
+       "cogs_material": {
+        "kind": "vzz",
+        "year": 2023,
+        "line": "A.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 3
+       },
+       "personnel_costs": {
+        "kind": "vzz",
+        "year": 2023,
+        "line": "D.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 3
+       },
+       "depreciation": {
+        "kind": "vzz",
+        "year": 2023,
+        "line": "E.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 3
+       },
+       "operating_profit": {
+        "kind": "vzz",
+        "year": 2023,
+        "line": "*",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 3
+       },
+       "interest_expense": {
+        "kind": "vzz",
+        "year": 2023,
+        "line": "J.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 4
+       },
+       "profit_before_tax": {
+        "kind": "vzz",
+        "year": 2023,
+        "line": "**",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 4
+       },
+       "income_tax": {
+        "kind": "vzz",
+        "year": 2023,
+        "line": "L.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 4
+       },
+       "net_profit": {
+        "kind": "vzz",
+        "year": 2023,
+        "line": "***",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 4
+       },
+       "total_revenues": {
+        "kind": "vzz",
+        "year": 2023,
+        "line": "*",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 4
+       }
+      },
+      "extraction_confidence": {}
+     },
+     {
+      "year": 2022,
+      "period_end": "2022-12-31",
+      "unit_original": "tis. Kč",
+      "abbreviated": true,
+      "total_assets": 143987.0,
+      "fixed_assets": 133987.0,
+      "current_assets": 6882.0,
+      "inventories": 1716.0,
+      "receivables": 1957.0,
+      "short_term_receivables": 1957.0,
+      "trade_receivables": null,
+      "short_term_fin_assets": 0.0,
+      "cash": 3209.0,
+      "total_liabilities_equity": 143987.0,
+      "equity": 126696.0,
+      "retained_earnings": -14092.0,
+      "profit_current": 2989.0,
+      "provisions": 0.0,
+      "liabilities": 17166.0,
+      "long_term_liabilities": 1787.0,
+      "short_term_liabilities": 15379.0,
+      "bank_loans_long": null,
+      "bank_loans_short": null,
+      "bonds": null,
+      "trade_payables": null,
+      "revenue_products_services": 49736.0,
+      "revenue_goods": 0.0,
+      "cogs_material": 26652.0,
+      "personnel_costs": 19455.0,
+      "depreciation": 0.0,
+      "operating_profit": 3546.0,
+      "interest_expense": 0.0,
+      "profit_before_tax": 2992.0,
+      "income_tax": 0.0,
+      "net_profit": 2992.0,
+      "total_revenues": 50228.0,
+      "sources": {
+       "total_assets": {
+        "kind": "rozvaha",
+        "year": 2022,
+        "line": "AKTIVA CELKEM",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "fixed_assets": {
+        "kind": "rozvaha",
+        "year": 2022,
+        "line": "B.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "current_assets": {
+        "kind": "rozvaha",
+        "year": 2022,
+        "line": "C.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "inventories": {
+        "kind": "rozvaha",
+        "year": 2022,
+        "line": "C.I.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "receivables": {
+        "kind": "rozvaha",
+        "year": 2022,
+        "line": "C.II.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "short_term_receivables": {
+        "kind": "rozvaha",
+        "year": 2022,
+        "line": "C.II.2.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "short_term_fin_assets": {
+        "kind": "rozvaha",
+        "year": 2022,
+        "line": "C.III.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "cash": {
+        "kind": "rozvaha",
+        "year": 2022,
+        "line": "C.IV.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 1
+       },
+       "total_liabilities_equity": {
+        "kind": "rozvaha",
+        "year": 2022,
+        "line": "PASIVA CELKEM",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "equity": {
+        "kind": "rozvaha",
+        "year": 2022,
+        "line": "A.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "retained_earnings": {
+        "kind": "rozvaha",
+        "year": 2022,
+        "line": "A.IV.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "profit_current": {
+        "kind": "rozvaha",
+        "year": 2022,
+        "line": "A.V",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "provisions": {
+        "kind": "rozvaha",
+        "year": 2022,
+        "line": "B.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "liabilities": {
+        "kind": "rozvaha",
+        "year": 2022,
+        "line": "C.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "long_term_liabilities": {
+        "kind": "rozvaha",
+        "year": 2022,
+        "line": "C.I.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "short_term_liabilities": {
+        "kind": "rozvaha",
+        "year": 2022,
+        "line": "C.II.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 2
+       },
+       "revenue_products_services": {
+        "kind": "vzz",
+        "year": 2022,
+        "line": "I.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 3
+       },
+       "revenue_goods": {
+        "kind": "vzz",
+        "year": 2022,
+        "line": "II.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 3
+       },
+       "cogs_material": {
+        "kind": "vzz",
+        "year": 2022,
+        "line": "A.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 3
+       },
+       "personnel_costs": {
+        "kind": "vzz",
+        "year": 2022,
+        "line": "D.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 3
+       },
+       "depreciation": {
+        "kind": "vzz",
+        "year": 2022,
+        "line": "E.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 3
+       },
+       "operating_profit": {
+        "kind": "vzz",
+        "year": 2022,
+        "line": "*",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 3
+       },
+       "interest_expense": {
+        "kind": "vzz",
+        "year": 2022,
+        "line": "J.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 4
+       },
+       "profit_before_tax": {
+        "kind": "vzz",
+        "year": 2022,
+        "line": "**",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 4
+       },
+       "income_tax": {
+        "kind": "vzz",
+        "year": 2022,
+        "line": "L.",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 4
+       },
+       "net_profit": {
+        "kind": "vzz",
+        "year": 2022,
+        "line": "***",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 4
+       },
+       "total_revenues": {
+        "kind": "vzz",
+        "year": 2022,
+        "line": "*",
+        "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+        "page": 4
+       }
+      },
+      "extraction_confidence": {}
+     }
+    ],
+    "warnings": [
+     "C 204311/SL22/MSPH: Rozvaha je ve zkráceném rozsahu pro malou účetní jednotku, VZZ je v plném rozsahu. Minulé období: A.V v rozvaze (2989) se liší od VZZ (2992), přepsáno tak, jak je uvedeno. Název firmy ve výkazu není uveden (pouze IČ 29149908)."
+    ]
+   },
    "ground_truth": {
     "2023": {
      "year": 2023,
@@ -1992,12 +4442,964 @@
      "extraction_confidence": {}
     }
    },
-   "error": "extrakce selhala: LLMError: Demo režim (CMC_DEMO): volání AI je vypnuté"
+   "error": null
   }
  ],
- "statements": [],
- "checks": [],
- "warnings": [],
+ "statements": [
+  {
+   "year": 2025,
+   "period_end": "2025-12-31",
+   "unit_original": "tis. Kč",
+   "abbreviated": true,
+   "total_assets": 143794.0,
+   "fixed_assets": 132738.0,
+   "current_assets": 10518.0,
+   "inventories": 1091.0,
+   "receivables": 1381.0,
+   "short_term_receivables": 1381.0,
+   "trade_receivables": null,
+   "short_term_fin_assets": 0.0,
+   "cash": 8046.0,
+   "total_liabilities_equity": 143794.0,
+   "equity": 127423.0,
+   "retained_earnings": -8142.0,
+   "profit_current": -234.0,
+   "provisions": 0.0,
+   "liabilities": 15640.0,
+   "long_term_liabilities": 0.0,
+   "short_term_liabilities": 15640.0,
+   "bank_loans_long": null,
+   "bank_loans_short": null,
+   "bonds": null,
+   "trade_payables": null,
+   "revenue_products_services": 61656.0,
+   "revenue_goods": 0.0,
+   "cogs_material": 34446.0,
+   "personnel_costs": 24028.0,
+   "depreciation": 3367.0,
+   "operating_profit": 341.0,
+   "interest_expense": 0.0,
+   "profit_before_tax": -234.0,
+   "income_tax": 0.0,
+   "net_profit": -234.0,
+   "total_revenues": 61656.0,
+   "sources": {
+    "total_assets": {
+     "kind": "rozvaha",
+     "year": 2025,
+     "line": "AKTIVA CELKEM",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 1
+    },
+    "fixed_assets": {
+     "kind": "rozvaha",
+     "year": 2025,
+     "line": "B.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 1
+    },
+    "current_assets": {
+     "kind": "rozvaha",
+     "year": 2025,
+     "line": "C.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 1
+    },
+    "inventories": {
+     "kind": "rozvaha",
+     "year": 2025,
+     "line": "C.I.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 1
+    },
+    "receivables": {
+     "kind": "rozvaha",
+     "year": 2025,
+     "line": "C.II.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 1
+    },
+    "short_term_receivables": {
+     "kind": "rozvaha",
+     "year": 2025,
+     "line": "C.II.2.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 1
+    },
+    "short_term_fin_assets": {
+     "kind": "rozvaha",
+     "year": 2025,
+     "line": "C.III.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 1
+    },
+    "cash": {
+     "kind": "rozvaha",
+     "year": 2025,
+     "line": "C.IV.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 1
+    },
+    "total_liabilities_equity": {
+     "kind": "rozvaha",
+     "year": 2025,
+     "line": "PASIVA CELKEM",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 2
+    },
+    "equity": {
+     "kind": "rozvaha",
+     "year": 2025,
+     "line": "A.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 2
+    },
+    "retained_earnings": {
+     "kind": "rozvaha",
+     "year": 2025,
+     "line": "A.IV.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 2
+    },
+    "profit_current": {
+     "kind": "rozvaha",
+     "year": 2025,
+     "line": "A.V",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 2
+    },
+    "provisions": {
+     "kind": "rozvaha",
+     "year": 2025,
+     "line": "B.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 2
+    },
+    "liabilities": {
+     "kind": "rozvaha",
+     "year": 2025,
+     "line": "C.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 2
+    },
+    "long_term_liabilities": {
+     "kind": "rozvaha",
+     "year": 2025,
+     "line": "C.I.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 2
+    },
+    "short_term_liabilities": {
+     "kind": "rozvaha",
+     "year": 2025,
+     "line": "C.II.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 2
+    },
+    "revenue_products_services": {
+     "kind": "vzz",
+     "year": 2025,
+     "line": "I.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 3
+    },
+    "revenue_goods": {
+     "kind": "vzz",
+     "year": 2025,
+     "line": "II.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 3
+    },
+    "cogs_material": {
+     "kind": "vzz",
+     "year": 2025,
+     "line": "A.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 3
+    },
+    "personnel_costs": {
+     "kind": "vzz",
+     "year": 2025,
+     "line": "D.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 3
+    },
+    "depreciation": {
+     "kind": "vzz",
+     "year": 2025,
+     "line": "E.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 3
+    },
+    "operating_profit": {
+     "kind": "vzz",
+     "year": 2025,
+     "line": "*",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 3
+    },
+    "interest_expense": {
+     "kind": "vzz",
+     "year": 2025,
+     "line": "J.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 4
+    },
+    "profit_before_tax": {
+     "kind": "vzz",
+     "year": 2025,
+     "line": "**",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 4
+    },
+    "income_tax": {
+     "kind": "vzz",
+     "year": 2025,
+     "line": "L.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 4
+    },
+    "net_profit": {
+     "kind": "vzz",
+     "year": 2025,
+     "line": "***",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 4
+    },
+    "total_revenues": {
+     "kind": "vzz",
+     "year": 2025,
+     "line": "*",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 4
+    }
+   },
+   "extraction_confidence": {}
+  },
+  {
+   "year": 2024,
+   "period_end": "2024-12-31",
+   "unit_original": "tis. Kč",
+   "abbreviated": true,
+   "total_assets": 146550.0,
+   "fixed_assets": 135817.0,
+   "current_assets": 9345.0,
+   "inventories": 1423.0,
+   "receivables": 1053.0,
+   "short_term_receivables": 1053.0,
+   "trade_receivables": null,
+   "short_term_fin_assets": 0.0,
+   "cash": 6869.0,
+   "total_liabilities_equity": 146550.0,
+   "equity": 128657.0,
+   "retained_earnings": -9398.0,
+   "profit_current": 1256.0,
+   "provisions": 0.0,
+   "liabilities": 17575.0,
+   "long_term_liabilities": 89.0,
+   "short_term_liabilities": 17486.0,
+   "bank_loans_long": null,
+   "bank_loans_short": null,
+   "bonds": null,
+   "trade_payables": null,
+   "revenue_products_services": 59722.0,
+   "revenue_goods": 0.0,
+   "cogs_material": 33583.0,
+   "personnel_costs": 23125.0,
+   "depreciation": 2346.0,
+   "operating_profit": 1801.0,
+   "interest_expense": 4.0,
+   "profit_before_tax": 1256.0,
+   "income_tax": 1.0,
+   "net_profit": 1255.0,
+   "total_revenues": 59916.0,
+   "sources": {
+    "total_assets": {
+     "kind": "rozvaha",
+     "year": 2024,
+     "line": "AKTIVA CELKEM",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 1
+    },
+    "fixed_assets": {
+     "kind": "rozvaha",
+     "year": 2024,
+     "line": "B.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 1
+    },
+    "current_assets": {
+     "kind": "rozvaha",
+     "year": 2024,
+     "line": "C.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 1
+    },
+    "inventories": {
+     "kind": "rozvaha",
+     "year": 2024,
+     "line": "C.I.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 1
+    },
+    "receivables": {
+     "kind": "rozvaha",
+     "year": 2024,
+     "line": "C.II.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 1
+    },
+    "short_term_receivables": {
+     "kind": "rozvaha",
+     "year": 2024,
+     "line": "C.II.2.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 1
+    },
+    "short_term_fin_assets": {
+     "kind": "rozvaha",
+     "year": 2024,
+     "line": "C.III.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 1
+    },
+    "cash": {
+     "kind": "rozvaha",
+     "year": 2024,
+     "line": "C.IV.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 1
+    },
+    "total_liabilities_equity": {
+     "kind": "rozvaha",
+     "year": 2024,
+     "line": "PASIVA CELKEM",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 2
+    },
+    "equity": {
+     "kind": "rozvaha",
+     "year": 2024,
+     "line": "A.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 2
+    },
+    "retained_earnings": {
+     "kind": "rozvaha",
+     "year": 2024,
+     "line": "A.IV.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 2
+    },
+    "profit_current": {
+     "kind": "rozvaha",
+     "year": 2024,
+     "line": "A.V",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 2
+    },
+    "provisions": {
+     "kind": "rozvaha",
+     "year": 2024,
+     "line": "B.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 2
+    },
+    "liabilities": {
+     "kind": "rozvaha",
+     "year": 2024,
+     "line": "C.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 2
+    },
+    "long_term_liabilities": {
+     "kind": "rozvaha",
+     "year": 2024,
+     "line": "C.I.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 2
+    },
+    "short_term_liabilities": {
+     "kind": "rozvaha",
+     "year": 2024,
+     "line": "C.II.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 2
+    },
+    "revenue_products_services": {
+     "kind": "vzz",
+     "year": 2024,
+     "line": "I.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 3
+    },
+    "revenue_goods": {
+     "kind": "vzz",
+     "year": 2024,
+     "line": "II.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 3
+    },
+    "cogs_material": {
+     "kind": "vzz",
+     "year": 2024,
+     "line": "A.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 3
+    },
+    "personnel_costs": {
+     "kind": "vzz",
+     "year": 2024,
+     "line": "D.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 3
+    },
+    "depreciation": {
+     "kind": "vzz",
+     "year": 2024,
+     "line": "E.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 3
+    },
+    "operating_profit": {
+     "kind": "vzz",
+     "year": 2024,
+     "line": "*",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 3
+    },
+    "interest_expense": {
+     "kind": "vzz",
+     "year": 2024,
+     "line": "J.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 4
+    },
+    "profit_before_tax": {
+     "kind": "vzz",
+     "year": 2024,
+     "line": "**",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 4
+    },
+    "income_tax": {
+     "kind": "vzz",
+     "year": 2024,
+     "line": "L.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 4
+    },
+    "net_profit": {
+     "kind": "vzz",
+     "year": 2024,
+     "line": "***",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 4
+    },
+    "total_revenues": {
+     "kind": "vzz",
+     "year": 2024,
+     "line": "*",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=90881143&subjektId=181709&spis=282130",
+     "page": 4
+    }
+   },
+   "extraction_confidence": {}
+  },
+  {
+   "year": 2023,
+   "period_end": "2023-12-31",
+   "unit_original": "tis. Kč",
+   "abbreviated": true,
+   "total_assets": 146554.0,
+   "fixed_assets": 134269.0,
+   "current_assets": 10182.0,
+   "inventories": 1546.0,
+   "receivables": 1256.0,
+   "short_term_receivables": 1256.0,
+   "trade_receivables": null,
+   "short_term_fin_assets": 0.0,
+   "cash": 7380.0,
+   "total_liabilities_equity": 146554.0,
+   "equity": 128402.0,
+   "retained_earnings": -11100.0,
+   "profit_current": 1703.0,
+   "provisions": 0.0,
+   "liabilities": 18110.0,
+   "long_term_liabilities": 1567.0,
+   "short_term_liabilities": 16543.0,
+   "bank_loans_long": null,
+   "bank_loans_short": null,
+   "bonds": null,
+   "trade_payables": null,
+   "revenue_products_services": 57582.0,
+   "revenue_goods": 0.0,
+   "cogs_material": 31772.0,
+   "personnel_costs": 21672.0,
+   "depreciation": 1469.0,
+   "operating_profit": 2331.0,
+   "interest_expense": 4.0,
+   "profit_before_tax": 1704.0,
+   "income_tax": 0.0,
+   "net_profit": 1704.0,
+   "total_revenues": 57757.0,
+   "sources": {
+    "total_assets": {
+     "kind": "rozvaha",
+     "year": 2023,
+     "line": "AKTIVA CELKEM",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+     "page": 1
+    },
+    "fixed_assets": {
+     "kind": "rozvaha",
+     "year": 2023,
+     "line": "B.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+     "page": 1
+    },
+    "current_assets": {
+     "kind": "rozvaha",
+     "year": 2023,
+     "line": "C.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+     "page": 1
+    },
+    "inventories": {
+     "kind": "rozvaha",
+     "year": 2023,
+     "line": "C.I.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+     "page": 1
+    },
+    "receivables": {
+     "kind": "rozvaha",
+     "year": 2023,
+     "line": "C.II.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+     "page": 1
+    },
+    "short_term_receivables": {
+     "kind": "rozvaha",
+     "year": 2023,
+     "line": "C.II.2.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+     "page": 1
+    },
+    "short_term_fin_assets": {
+     "kind": "rozvaha",
+     "year": 2023,
+     "line": "C.III.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+     "page": 1
+    },
+    "cash": {
+     "kind": "rozvaha",
+     "year": 2023,
+     "line": "C.IV.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+     "page": 1
+    },
+    "total_liabilities_equity": {
+     "kind": "rozvaha",
+     "year": 2023,
+     "line": "PASIVA CELKEM",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+     "page": 2
+    },
+    "equity": {
+     "kind": "rozvaha",
+     "year": 2023,
+     "line": "A.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+     "page": 2
+    },
+    "retained_earnings": {
+     "kind": "rozvaha",
+     "year": 2023,
+     "line": "A.IV.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+     "page": 2
+    },
+    "profit_current": {
+     "kind": "rozvaha",
+     "year": 2023,
+     "line": "A.V",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+     "page": 2
+    },
+    "provisions": {
+     "kind": "rozvaha",
+     "year": 2023,
+     "line": "B.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+     "page": 2
+    },
+    "liabilities": {
+     "kind": "rozvaha",
+     "year": 2023,
+     "line": "C.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+     "page": 2
+    },
+    "long_term_liabilities": {
+     "kind": "rozvaha",
+     "year": 2023,
+     "line": "C.I.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+     "page": 2
+    },
+    "short_term_liabilities": {
+     "kind": "rozvaha",
+     "year": 2023,
+     "line": "C.II.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+     "page": 2
+    },
+    "revenue_products_services": {
+     "kind": "vzz",
+     "year": 2023,
+     "line": "I.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+     "page": 3
+    },
+    "revenue_goods": {
+     "kind": "vzz",
+     "year": 2023,
+     "line": "II.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+     "page": 3
+    },
+    "cogs_material": {
+     "kind": "vzz",
+     "year": 2023,
+     "line": "A.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+     "page": 3
+    },
+    "personnel_costs": {
+     "kind": "vzz",
+     "year": 2023,
+     "line": "D.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+     "page": 3
+    },
+    "depreciation": {
+     "kind": "vzz",
+     "year": 2023,
+     "line": "E.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+     "page": 3
+    },
+    "operating_profit": {
+     "kind": "vzz",
+     "year": 2023,
+     "line": "*",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+     "page": 3
+    },
+    "interest_expense": {
+     "kind": "vzz",
+     "year": 2023,
+     "line": "J.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+     "page": 4
+    },
+    "profit_before_tax": {
+     "kind": "vzz",
+     "year": 2023,
+     "line": "**",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+     "page": 4
+    },
+    "income_tax": {
+     "kind": "vzz",
+     "year": 2023,
+     "line": "L.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+     "page": 4
+    },
+    "net_profit": {
+     "kind": "vzz",
+     "year": 2023,
+     "line": "***",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=85901115&subjektId=181709&spis=282130",
+     "page": 4
+    },
+    "total_revenues": {
+     "kind": "vzz",
+     "year": 2023,
+     "line": "*",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+     "page": 4
+    }
+   },
+   "extraction_confidence": {}
+  },
+  {
+   "year": 2022,
+   "period_end": "2022-12-31",
+   "unit_original": "tis. Kč",
+   "abbreviated": true,
+   "total_assets": 143987.0,
+   "fixed_assets": 133987.0,
+   "current_assets": 6882.0,
+   "inventories": 1716.0,
+   "receivables": 1957.0,
+   "short_term_receivables": 1957.0,
+   "trade_receivables": null,
+   "short_term_fin_assets": 0.0,
+   "cash": 3209.0,
+   "total_liabilities_equity": 143987.0,
+   "equity": 126696.0,
+   "retained_earnings": -14092.0,
+   "profit_current": 2989.0,
+   "provisions": 0.0,
+   "liabilities": 17166.0,
+   "long_term_liabilities": 1787.0,
+   "short_term_liabilities": 15379.0,
+   "bank_loans_long": null,
+   "bank_loans_short": null,
+   "bonds": null,
+   "trade_payables": null,
+   "revenue_products_services": 49736.0,
+   "revenue_goods": 0.0,
+   "cogs_material": 26652.0,
+   "personnel_costs": 19455.0,
+   "depreciation": 0.0,
+   "operating_profit": 3546.0,
+   "interest_expense": 0.0,
+   "profit_before_tax": 2992.0,
+   "income_tax": 0.0,
+   "net_profit": 2992.0,
+   "total_revenues": 50228.0,
+   "sources": {
+    "total_assets": {
+     "kind": "rozvaha",
+     "year": 2022,
+     "line": "AKTIVA CELKEM",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+     "page": 1
+    },
+    "fixed_assets": {
+     "kind": "rozvaha",
+     "year": 2022,
+     "line": "B.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+     "page": 1
+    },
+    "current_assets": {
+     "kind": "rozvaha",
+     "year": 2022,
+     "line": "C.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+     "page": 1
+    },
+    "inventories": {
+     "kind": "rozvaha",
+     "year": 2022,
+     "line": "C.I.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+     "page": 1
+    },
+    "receivables": {
+     "kind": "rozvaha",
+     "year": 2022,
+     "line": "C.II.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+     "page": 1
+    },
+    "short_term_receivables": {
+     "kind": "rozvaha",
+     "year": 2022,
+     "line": "C.II.2.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+     "page": 1
+    },
+    "short_term_fin_assets": {
+     "kind": "rozvaha",
+     "year": 2022,
+     "line": "C.III.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+     "page": 1
+    },
+    "cash": {
+     "kind": "rozvaha",
+     "year": 2022,
+     "line": "C.IV.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+     "page": 1
+    },
+    "total_liabilities_equity": {
+     "kind": "rozvaha",
+     "year": 2022,
+     "line": "PASIVA CELKEM",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+     "page": 2
+    },
+    "equity": {
+     "kind": "rozvaha",
+     "year": 2022,
+     "line": "A.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+     "page": 2
+    },
+    "retained_earnings": {
+     "kind": "rozvaha",
+     "year": 2022,
+     "line": "A.IV.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+     "page": 2
+    },
+    "profit_current": {
+     "kind": "rozvaha",
+     "year": 2022,
+     "line": "A.V",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+     "page": 2
+    },
+    "provisions": {
+     "kind": "rozvaha",
+     "year": 2022,
+     "line": "B.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+     "page": 2
+    },
+    "liabilities": {
+     "kind": "rozvaha",
+     "year": 2022,
+     "line": "C.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+     "page": 2
+    },
+    "long_term_liabilities": {
+     "kind": "rozvaha",
+     "year": 2022,
+     "line": "C.I.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+     "page": 2
+    },
+    "short_term_liabilities": {
+     "kind": "rozvaha",
+     "year": 2022,
+     "line": "C.II.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+     "page": 2
+    },
+    "revenue_products_services": {
+     "kind": "vzz",
+     "year": 2022,
+     "line": "I.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+     "page": 3
+    },
+    "revenue_goods": {
+     "kind": "vzz",
+     "year": 2022,
+     "line": "II.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+     "page": 3
+    },
+    "cogs_material": {
+     "kind": "vzz",
+     "year": 2022,
+     "line": "A.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+     "page": 3
+    },
+    "personnel_costs": {
+     "kind": "vzz",
+     "year": 2022,
+     "line": "D.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+     "page": 3
+    },
+    "depreciation": {
+     "kind": "vzz",
+     "year": 2022,
+     "line": "E.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+     "page": 3
+    },
+    "operating_profit": {
+     "kind": "vzz",
+     "year": 2022,
+     "line": "*",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+     "page": 3
+    },
+    "interest_expense": {
+     "kind": "vzz",
+     "year": 2022,
+     "line": "J.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+     "page": 4
+    },
+    "profit_before_tax": {
+     "kind": "vzz",
+     "year": 2022,
+     "line": "**",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+     "page": 4
+    },
+    "income_tax": {
+     "kind": "vzz",
+     "year": 2022,
+     "line": "L.",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+     "page": 4
+    },
+    "net_profit": {
+     "kind": "vzz",
+     "year": 2022,
+     "line": "***",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+     "page": 4
+    },
+    "total_revenues": {
+     "kind": "vzz",
+     "year": 2022,
+     "line": "*",
+     "doc_url": "https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=81545242&subjektId=181709&spis=282130",
+     "page": 4
+    }
+   },
+   "extraction_confidence": {}
+  }
+ ],
+ "checks": [
+  {
+   "year": 2025,
+   "passed": true,
+   "failures": [],
+   "skipped": []
+  },
+  {
+   "year": 2024,
+   "passed": true,
+   "failures": [],
+   "skipped": []
+  },
+  {
+   "year": 2023,
+   "passed": true,
+   "failures": [],
+   "skipped": []
+  },
+  {
+   "year": 2022,
+   "passed": false,
+   "failures": [
+    "VH běžného období v rozvaze 2 989 ≠ VH ve VZZ 2 992"
+   ],
+   "skipped": []
+  }
+ ],
+ "warnings": [
+  "C 204311/SL24/MSPH: Rozvaha je ve zkráceném rozsahu pro malou účetní jednotku; VZZ je v plném rozsahu. Název společnosti ve výkazu není uveden (pouze IČ 29149908).",
+  "C 204311/SL23/MSPH: Rozvaha ve zkráceném rozsahu, VZZ v plném rozsahu. Název společnosti ve výkazu není uveden (pouze IČ 29149908). Čistý obrat za minulé období není uveden. Výsledek hospodaření běžného období v rozvaze minulého období (1703) se liší od VZZ (1704), přepsáno tak, jak je uvedeno.",
+  "C 204311/SL22/MSPH: Rozvaha je ve zkráceném rozsahu pro malou účetní jednotku, VZZ je v plném rozsahu. Minulé období: A.V v rozvaze (2989) se liší od VZZ (2992), přepsáno tak, jak je uvedeno. Název firmy ve výkazu není uveden (pouze IČ 29149908)."
+ ],
  "errors": [],
  "audit": null
 }
