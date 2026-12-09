@@ -16,6 +16,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 RESULTS = ROOT / "runs" / "sample_results.json"
 HUMAN = ROOT / "eval" / "human_scores.csv"
+MODEL = ROOT / "eval" / "model_scores.csv"  # LLM-as-judge, reported separately from human ratings
 OUT_MD = ROOT / "eval" / "results.md"
 OUT_CSV = ROOT / "eval" / "results.csv"
 CRITERIA = ["spravnost", "uplnost", "srozumitelnost", "pouzitelnost"]
@@ -23,6 +24,19 @@ CRITERIA = ["spravnost", "uplnost", "srozumitelnost", "pouzitelnost"]
 
 def pct(a: float, b: float) -> str:
     return f"{a / b:.1%}" if b else "—"
+
+
+def read_scores(path: Path) -> dict[str, list[float]]:
+    out: dict[str, list[float]] = {c: [] for c in CRITERIA}
+    if path.exists():
+        with open(path, encoding="utf-8") as f:
+            for row in csv.DictReader(f):
+                for c in CRITERIA:
+                    try:
+                        out[c].append(float(row[c]))
+                    except (KeyError, ValueError, TypeError):
+                        pass  # empty cell = not rated yet
+    return out
 
 
 def main() -> int:
@@ -56,15 +70,8 @@ def main() -> int:
             k = r["failure"].split(":")[0]
             failures[k] = failures.get(k, 0) + 1
 
-    human: dict[str, list[float]] = {c: [] for c in CRITERIA}
-    if HUMAN.exists():
-        with open(HUMAN, encoding="utf-8") as f:
-            for row in csv.DictReader(f):
-                for c in CRITERIA:
-                    try:
-                        human[c].append(float(row[c]))
-                    except (KeyError, ValueError, TypeError):
-                        pass
+    human = read_scores(HUMAN)
+    model = read_scores(MODEL)
 
     rows = [
         ("Přesnost extrakce – celkem", pct(all_ok, all_n), f"{all_ok}/{all_n} polí, tolerance 1 tis. Kč vs XML"),
@@ -84,6 +91,11 @@ def main() -> int:
         vals = human[c]
         rows.append((f"Ruční hodnocení – {c}", f"{statistics.mean(vals):.2f} / 5" if vals else "—",
                      f"n = {len(vals)}" if vals else "doplňte eval/human_scores.csv"))
+    for c in CRITERIA:
+        vals = model[c]
+        if vals:
+            rows.append((f"Hodnocení modelem (LLM) – {c}", f"{statistics.mean(vals):.2f} / 5",
+                         f"n = {len(vals)}, eval/model_scores.csv; není ruční hodnocení"))
 
     with open(OUT_CSV, "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
@@ -98,6 +110,7 @@ def main() -> int:
     if notes.exists():
         md += ["", notes.read_text(encoding="utf-8").strip()]
     OUT_MD.write_text("\n".join(md) + "\n", encoding="utf-8")
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")  # Windows console is cp1250
     print("\n".join(md))
     return 0
 

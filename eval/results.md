@@ -17,6 +17,10 @@ Vzorek: 13 firem, z toho 12 v rozsahu nástroje. Zdroj: `runs/sample_results.jso
 | Ruční hodnocení – uplnost | — | doplňte eval/human_scores.csv |
 | Ruční hodnocení – srozumitelnost | — | doplňte eval/human_scores.csv |
 | Ruční hodnocení – pouzitelnost | — | doplňte eval/human_scores.csv |
+| Hodnocení modelem (LLM) – spravnost | 3.33 / 5 | n = 12, eval/model_scores.csv; není ruční hodnocení |
+| Hodnocení modelem (LLM) – uplnost | 3.50 / 5 | n = 12, eval/model_scores.csv; není ruční hodnocení |
+| Hodnocení modelem (LLM) – srozumitelnost | 3.75 / 5 | n = 12, eval/model_scores.csv; není ruční hodnocení |
+| Hodnocení modelem (LLM) – pouzitelnost | 3.25 / 5 | n = 12, eval/model_scores.csv; není ruční hodnocení |
 
 Přesnost extrakce se měří jen u závěrek podaných přes daňový portál, kde je ve Sbírce listin i strukturované XML (ground truth: `data/ground_truth/gt.csv`).
 
