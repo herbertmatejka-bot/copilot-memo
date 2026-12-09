@@ -3,10 +3,10 @@
   "profile": {
    "numbers": 8,
    "verified": 8,
-   "sentences_with_numbers": 6,
+   "sentences_with_numbers": 5,
    "unverified": [],
    "sentences_without_citation": [
-    "**Identifikace.** Obchodní firma zní 1.zemědělská a.s."
+    "Obchodní firma zní **1.zemědělská a.s."
    ],
    "ok": false
   },
@@ -19,9 +19,9 @@
    "ok": true
   },
   "financials": {
-   "numbers": 32,
-   "verified": 32,
-   "sentences_with_numbers": 15,
+   "numbers": 31,
+   "verified": 31,
+   "sentences_with_numbers": 13,
    "unverified": [],
    "sentences_without_citation": [],
    "ok": true
@@ -53,7 +53,7 @@
   "summary": {
    "numbers": 18,
    "verified": 18,
-   "sentences_with_numbers": 13,
+   "sentences_with_numbers": 11,
    "unverified": [],
    "sentences_without_citation": [
     "Klientem je 1.zemědělská a.s."
@@ -61,9 +61,9 @@
    "ok": false
   }
  },
- "numbers": 91,
- "verified": 91,
+ "numbers": 90,
+ "verified": 90,
  "unverified": 0,
- "sentences_with_numbers": 53,
+ "sentences_with_numbers": 48,
  "sentences_without_citation": 2
 }

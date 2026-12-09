@@ -17,16 +17,16 @@
    "ok": true
   },
   "financials": {
-   "numbers": 31,
-   "verified": 31,
-   "sentences_with_numbers": 15,
+   "numbers": 25,
+   "verified": 25,
+   "sentences_with_numbers": 14,
    "unverified": [],
    "sentences_without_citation": [],
    "ok": true
   },
   "debt_service": {
-   "numbers": 16,
-   "verified": 16,
+   "numbers": 15,
+   "verified": 15,
    "sentences_with_numbers": 7,
    "unverified": [],
    "sentences_without_citation": [],
@@ -35,7 +35,7 @@
   "risks": {
    "numbers": 5,
    "verified": 5,
-   "sentences_with_numbers": 2,
+   "sentences_with_numbers": 3,
    "unverified": [],
    "sentences_without_citation": [],
    "ok": true
@@ -51,15 +51,15 @@
   "summary": {
    "numbers": 18,
    "verified": 18,
-   "sentences_with_numbers": 10,
+   "sentences_with_numbers": 13,
    "unverified": [],
    "sentences_without_citation": [],
    "ok": true
   }
  },
- "numbers": 91,
- "verified": 91,
+ "numbers": 84,
+ "verified": 84,
  "unverified": 0,
- "sentences_with_numbers": 47,
+ "sentences_with_numbers": 50,
  "sentences_without_citation": 0
 }

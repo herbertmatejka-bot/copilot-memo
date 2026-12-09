@@ -6,41 +6,37 @@ Datum: 9. 12. 2026 · Stupeň rizika: **E** · Doporučení: **nedoporučit**
 
 ## 1. Shrnutí a doporučení
 
-**Doporučení: úvěr nedoporučit, stupeň rizika E (8 bodů)** [Výpočet: scorecard].
+**Doporučení: nedoporučit, stupeň rizika E (8 bodů)** [Výpočet: scorecard]. Klientem je Liberty Ostrava a.s., IČO 45193258 [ARES]. Žádá o provozní úvěr 5 000 tis. Kč na 5 let při sazbě 6,50 % p. a. [Vstup analytika]. Roční anuita činí 1 174 tis. Kč [Výpočet: Roční anuita].
 
-Klient Liberty Ostrava a.s., IČO 45193258 [ARES], žádá o provozní úvěr 5 000 tis. Kč na 5 let při sazbě 6,50 % p. a. [Vstup analytika]. Roční anuita činí 1 174 tis. Kč [Výpočet: Roční anuita].
+Hlavní rizika:
+- **Insolvenční řízení:** vedeno pod sp. zn. 37 INS 10270/2024 (Krajský soud v Ostravě), konkurs [ISIR].
+- **Výhrada auditora / going concern:** výrok s výhradou, going concern: ano [Výpočet: Výhrada auditora / going concern].
+- **Pozdní nebo chybějící účetní závěrka:** poslední závěrka ve Sbírce listin je za rok 2021 (hospodářský rok končící 31. 3. 2022), novější chybí [Sbírka listin].
 
-Hlavní rizika (spuštěné signály):
-- **Insolvenční řízení (vysoká):** 37 INS 10270/2024 (Krajský soud v Ostravě), konkurs [ISIR].
-- **Výhrada auditora / going concern (vysoká):** výrok s výhradou, going concern: ano [Výpočet: Výhrada auditora / going concern].
-- **Chybějící závěrka (střední):** poslední závěrka ve Sbírce listin je za rok 2021, novější chybí [Sbírka listin].
-
-Klíčové ukazatele za rok 2022: tržby 56 269 071 tis. Kč [Výpočet: Tržby], EBITDA marže 14,7 % [Výpočet: EBITDA marže], podíl vlastního kapitálu 46,2 % [Výpočet: Podíl vlastního kapitálu], čistý dluh / EBITDA 0,18x [Výpočet: Čistý dluh / EBITDA], DSCR 29,23x [Výpočet: DSCR].
-
-Příznivé ukazatele nevyvažují konkurs a výhradu auditora. Analytik by měl ověřit, z jakého zdroje pocházejí data za rok 2022, protože ve Sbírce listin je závěrka až za rok 2021 [Sbírka listin].
+Klíčové ukazatele za rok 2022: tržby 56 269 071 tis. Kč [Výpočet: Tržby], EBITDA marže 14,7 % [Výpočet: EBITDA marže], podíl vlastního kapitálu 46,2 % [Výpočet: Podíl vlastního kapitálu]. DSCR v základním scénáři je 29,23x [Výpočet: DSCR]. Tyto hodnoty vycházejí z neaktuální závěrky a insolvenční řízení v nich není zohledněno.
 
 ## 2. Profil klienta
 
-**Základní údaje.** Obchodní firma je Liberty Ostrava a.s., IČO 45193258, právní forma a.s. [ARES]. Sídlo je na adrese Vratimovská 689/117, Kunčice, 71900 Ostrava [ARES]. Společnost vznikla 22. 1. 1992, její stáří je tedy 34 let [ARES]. Nejde o mladou firmu a historie podnikání je dlouhá.
+Klientem je **Liberty Ostrava a.s.**, IČO 45193258 [ARES], právní forma akciová společnost [ARES]. Sídlo je na adrese Vratimovská 689/117, Kunčice, 71900 Ostrava [ARES].
 
-**Převažující činnost.** Podle ARES je převažující činnost (NACE) 2410 [ARES].
+Společnost vznikla 22. 1. 1992 [ARES], její stáří je tedy 34 let [ARES]. Nejde o mladou firmu a z hlediska historie subjektu není důvod k zvýšené opatrnosti. Převažující činnost je v ARES vedena pod kódem NACE 2410 [ARES].
 
-**Statutární orgán.** Statutárním orgánem je představenstvo [ARES]:
-- Ajay Kumar Aggarwal, předseda představenstva,
-- Iain Mark Hunter, místopředseda představenstva,
-- Sanjeev Gupta, člen představenstva.
+Statutárním orgánem je představenstvo ve složení [ARES]:
+- Ajay Kumar Aggarwal – předseda představenstva,
+- Iain Mark Hunter – místopředseda představenstva,
+- Sanjeev Gupta – člen představenstva.
 
-**Insolvenční rejstřík.** ISIR byl ověřen a **insolvenční řízení bylo nalezeno**. Jde o řízení sp. zn. 37 INS 10270/2024 vedené u Krajského soudu v Ostravě, způsob řešení úpadku je konkurs [ISIR]. Podklady neobsahují aktuální stav řízení, například datum rozhodnutí o úpadku nebo osobu insolvenčního správce.
-
-**Dopad na úvěrové riziko.** Vedený konkurs je pro posouzení úvěrové způsobilosti zásadní skutečnost. Analytik by měl před dalším postupem v ISIR a v obchodním rejstříku ověřit aktuální stav řízení. Měl by také posoudit, zda mají uvedené osoby stále oprávnění jednat za společnost. Dlouhá historie firmy tento nález nevyvažuje.
+**Insolvenční rejstřík:** ISIR byl ověřen a insolvenční řízení bylo nalezeno. Jde o řízení sp. zn. 37 INS 10270/2024 vedené u Krajského soudu v Ostravě, druh řízení: konkurs [ISIR]. Jde o zásadní negativní skutečnost pro posouzení úvěrové způsobilosti. Podklady neobsahují aktuální stav řízení ani jeho dopad na oprávnění statutárního orgánu jednat. Tyto údaje musí analytik doplnit z ISIR a z veřejných listin před dalším posouzením žádosti.
 
 ## 3. Požadovaný úvěr
 
-Žádost se týká provozního úvěru ve výši 5 000 tis. Kč [Vstup analytika]. Účelem financování je provozní úvěr [Vstup analytika]. Splatnost je 5 let [Vstup analytika] a úroková sazba 6,50 % p. a. [Vstup analytika]. Všechny uvedené parametry zadal analytik a nevycházejí z návrhu klienta ani ze schváleného produktu banky.
+Žádost se týká provozního úvěru ve výši 5 000 tis. Kč [Vstup analytika]. Účelem je provozní úvěr [Vstup analytika]. Splatnost je navržena na 5 let [Vstup analytika] a úroková sazba na 6,50 % p. a. [Vstup analytika].
 
-Modelová roční splátka anuitního úvěru při těchto parametrech činí 1 174 tis. Kč [Výpočet: Roční anuita]. Jde o modelový výpočet založený na měsíční anuitě. Skutečné splátky se mohou lišit podle výsledných smluvních podmínek, zejména sazby, způsobu úročení a termínu čerpání.
+Všechny uvedené parametry (částka, účel, splatnost a sazba) zadal analytik. Nejde o údaje převzaté z potvrzené nabídky ani smlouvy a před finálním schválením je nutné je ověřit.
 
-Pro posouzení úvěrového rizika je tato roční splátka výchozí zátěží pro ukazatele krytí dluhové služby. Její únosnost je vyhodnocena v kapitolách věnovaných cash flow a DSCR. Provozní charakter úvěru znamená, že splácení bude záviset na schopnosti klienta generovat provozní cash flow. Úvěr není kryt investičním majetkem, jehož hodnota by mohla sloužit jako sekundární zdroj splácení. Případné zajištění je řešeno v samostatné kapitole.
+Modelová roční splátka anuitního úvěru při těchto parametrech činí 1 174 tis. Kč [Výpočet: Roční anuita]. Výpočet vychází z měsíční anuity (konstantní měsíční splátky) a roční hodnota udává souhrn splátek za rok. Jde o modelovou hodnotu, nikoli o splátkový kalendář sjednaný s klientem.
+
+Pro posouzení úvěrového rizika je roční splátka 1 174 tis. Kč [Výpočet: Roční anuita] zásadním vstupem do ukazatelů krytí dluhové služby. Jejich výsledky jsou uvedeny v kapitolách o hospodaření a schopnosti splácet. Údaje o zajištění úvěru nejsou součástí podkladů této kapitoly.
 
 ## 4. Finanční analýza
 
@@ -65,13 +61,15 @@ Pro posouzení úvěrového rizika je tato roční splátka výchozí zátěží
 | Doba obratu závazků (DPO) | 26 dní | 77 dní | 28 dní | — |
 | IN05 (2022) | 1,88 | | | — |
 
-**Tržby a ziskovost.** Tržby v roce 2022 dosáhly 56 269 071 tis. Kč [Výpočet: Tržby], tedy růst 155,5 % [Výpočet: Růst tržeb] po poklesu o −40,5 % v roce 2021 [Výpočet: Růst tržeb]. Meziroční srovnání je omezené, protože účetní období mají různou délku (2021 zkrácené, 2020 prodloužené) a pro rok 2020 se v listinách liší některé rozvahové údaje. EBITDA se z −673 793 tis. Kč v roce 2021 [Výpočet: EBITDA] zvýšila na 8 293 876 tis. Kč v roce 2022 [Výpočet: EBITDA], marže na 14,7 % [Výpočet: EBITDA marže]. ROE činilo 32,2 % [Výpočet: ROE] oproti 3,8 % v roce 2021 [Výpočet: ROE]. Zlepšení je výrazné, ale jednoroční a vychází z nízké základny.
+Tržby v roce 2022 dosáhly 56 269 071 tis. Kč [Výpočet: Tržby], což odpovídá růstu 155,5 % [Výpočet: Růst tržeb]. V roce 2021 přitom klesly na 22 022 094 tis. Kč [Výpočet: Tržby] (−40,5 % [Výpočet: Růst tržeb]). Účetní období 2021 je zkrácené a období 2020 prodloužené, takže meziroční srovnání je omezeně vypovídající. Růst tržeb za rok 2020 není k dispozici, protože chybí tržby předchozího roku [Výpočet: Růst tržeb].
 
-**Zadluženost.** Podíl vlastního kapitálu vzrostl na 46,2 % [Výpočet: Podíl vlastního kapitálu], celková zadluženost klesla na 53,8 % [Výpočet: Celková zadluženost]. Čistý dluh činí 1 511 703 tis. Kč [Výpočet: Čistý dluh], v roce 2020 byl záporný (−1 453 067 tis. Kč) [Výpočet: Čistý dluh]. Čistý dluh / EBITDA je 0,18x [Výpočet: Čistý dluh / EBITDA] a úrokové krytí 31,22x [Výpočet: Úrokové krytí], v roce 2021 jen 0,05x [Výpočet: Úrokové krytí].
+**Ziskovost:** EBITDA se obrátila ze záporných hodnot (−1 437 812 tis. Kč v roce 2020 a −673 793 tis. Kč v roce 2021) na 8 293 876 tis. Kč v roce 2022 [Výpočet: EBITDA]. EBITDA marže činí 14,7 % [Výpočet: EBITDA marže] a ROE 32,2 % [Výpočet: ROE]. Výsledek roku 2022 je tedy výrazně nad předchozími obdobími a je třeba ověřit jeho udržitelnost.
 
-**Likvidita a pracovní kapitál.** Běžná likvidita se zlepšila na 1,70x [Výpočet: Běžná likvidita], pohotová klesla na 0,77x [Výpočet: Pohotová likvidita] (2021: 0,89x [Výpočet: Pohotová likvidita]), takže likvidita závisí na zásobách. Čistý pracovní kapitál vzrostl na 10 898 961 tis. Kč [Výpočet: Čistý pracovní kapitál]. DSO se snížilo z 80 dní na 20 dní [Výpočet: Doba obratu pohledávek (DSO)], DIO ze 125 dní na 94 dní [Výpočet: Doba obratu zásob (DIO)] a DPO ze 77 dní na 26 dní [Výpočet: Doba obratu závazků (DPO)].
+**Zadluženost:** Celková zadluženost klesla na 53,8 % [Výpočet: Celková zadluženost] a podíl vlastního kapitálu vzrostl na 46,2 % [Výpočet: Podíl vlastního kapitálu]. Čistý dluh je 1 511 703 tis. Kč [Výpočet: Čistý dluh], tedy 0,18x EBITDA [Výpočet: Čistý dluh / EBITDA], a úrokové krytí je 31,22x [Výpočet: Úrokové krytí]. Čistý dluh / EBITDA za roky 2021 a 2020 není k dispozici, protože EBITDA není kladná nebo chybí [Výpočet: Čistý dluh / EBITDA]. Úrokové krytí v roce 2021 bylo jen 0,05x [Výpočet: Úrokové krytí].
 
-**Chybějící údaje.** Oborové srovnání není k dispozici. Růst tržeb 2020 nelze určit, protože chybí tržby předchozího roku. Čistý dluh / EBITDA za roky 2021 a 2020 chybí, protože EBITDA není kladná nebo chybí údaje o dluhu.
+**Likvidita a pracovní kapitál:** Běžná likvidita je 1,70x [Výpočet: Běžná likvidita], pohotová likvidita 0,77x po 0,89x v roce 2021 [Výpočet: Pohotová likvidita]. Čistý pracovní kapitál vzrostl na 10 898 961 tis. Kč [Výpočet: Čistý pracovní kapitál]. DSO se snížilo z 80 na 20 dní [Výpočet: Doba obratu pohledávek (DSO)], DPO z 77 na 26 dní [Výpočet: Doba obratu závazků (DPO)] a DIO je 94 dní [Výpočet: Doba obratu zásob (DIO)].
+
+Oborové srovnání není k dispozici.
 
 ## 5. Dluhová služba
 
@@ -83,16 +81,16 @@ Pro posouzení úvěrového rizika je tato roční splátka výchozí zátěží
 | EBITDA −20 % | 22,08x | ano |
 | Sazba +2 p. b. | 29,22x | ano |
 
-Pro forma DSCR v základní variantě vychází 29,23x [Výpočet: DSCR] a ve variantě konzervativní také 29,23x [Výpočet: DSCR]. Minimální hodnota kovenantu je 1,2x [Výpočet: kovenant]. Obě varianty ji splňují. Nový úvěr je provozní úvěr ve výši 5 000 tis. Kč [Vstup analytika] se splatností 5 let [Vstup analytika], sazbou 6,50 % p. a. [Vstup analytika] a roční anuitou 1 174 tis. Kč [Výpočet: Roční anuita].
+Pro forma DSCR v základním scénáři vychází na 29,23x [Výpočet: DSCR] při minimální hodnotě kovenantu 1,2x [Výpočet: kovenant]. Počítá se s novým provozním úvěrem 5 000 tis. Kč [Vstup analytika] se splatností 5 let [Vstup analytika] a sazbou 6,50 % p. a. [Vstup analytika]. Roční anuita činí 1 174 tis. Kč [Výpočet: Roční anuita].
 
-**Předpoklad:** splátky jistiny stávajících úvěrů z výkazů neznáme. Základní varianta je proto nezahrnuje. Konzervativní varianta k dluhové službě připočítává krátkodobé bankovní úvěry. Shodná hodnota obou variant [Výpočet: DSCR] znamená, že připočtení krátkodobých úvěrů výsledek nezměnilo. Důvod z podkladů nevyplývá a analytik by měl ověřit, zda jde o nulový zůstatek těchto úvěrů, nebo o nedostatek vstupních dat.
+**Předpoklad:** splátky jistiny stávajících úvěrů z výkazů neznáme. Základní varianta je proto nezahrnuje. Konzervativní varianta k dluhové službě připočítává krátkodobé bankovní úvěry. Ty jsou ve výkazech nulové, a konzervativní DSCR se proto shoduje se základním a činí 29,23x [Výpočet: DSCR]. Konzervativní varianta tedy v tomto případě neposkytuje dodatečnou informaci o zátěži. Případné splátky dlouhodobých úvěrů v ní zahrnuty nejsou.
 
 **Citlivostní scénáře:**
-- Při poklesu EBITDA o 10 % vychází DSCR 25,66x [Výpočet: DSCR].
-- Při poklesu EBITDA o 20 % vychází DSCR 22,08x [Výpočet: DSCR].
-- Při zvýšení sazby o 2 p. b. vychází DSCR 29,22x [Výpočet: DSCR].
+- Pokles EBITDA o 10 % snižuje DSCR na 25,66x [Výpočet: DSCR].
+- Pokles EBITDA o 20 % snižuje DSCR na 22,08x [Výpočet: DSCR].
+- Zvýšení sazby o 2 p. b. vede k DSCR 29,22x [Výpočet: DSCR], dopad je tedy zanedbatelný.
 
-Všechny scénáře leží výrazně nad kovenantem 1,2x [Výpočet: kovenant]. Z čísel plyne, že schopnost obsluhy dluhu je při zadaných předpokladech vysoká a rezerva vůči kovenantu je velká. Vzhledem k úrovni ukazatele a minimální citlivosti na sazbu [Výpočet: DSCR] doporučuji před finálním závěrem ověřit správnost vstupů, zejména EBITDA, daně z příjmů a stavu stávajících závazků.
+Všechny scénáře splňují kovenant 1,2x [Výpočet: kovenant] s velkou rezervou. Z čísel plyne nízké riziko z hlediska schopnosti obsluhovat nový úvěr. Přesnost závěru je však omezena neznámými splátkami jistiny stávajících úvěrů. Analytik by měl před finalizací tento údaj ověřit, například z úvěrové dokumentace nebo od klienta.
 
 ## 6. Rizika a signály
 
@@ -100,7 +98,7 @@ Všechny scénáře leží výrazně nad kovenantem 1,2x [Výpočet: kovenant]. 
 |---|---|---|---|
 | Insolvenční řízení | vysoká | spuštěn | 37 INS 10270/2024 (Krajský soud v Ostravě), konkurs |
 | Výhrada auditora / going concern | vysoká | spuštěn | výrok: s výhradou; going concern: ano |
-| Pozdní nebo chybějící účetní závěrka | střední | spuštěn | poslední závěrka ve Sbírce listin je za rok 2021; novější chybí |
+| Pozdní nebo chybějící účetní závěrka | střední | spuštěn | poslední závěrka ve Sbírce listin je za rok 2021 (hospodářský rok končící 31. 3. 2022, ve výkazech rok 2022); novější chybí |
 | Záporný vlastní kapitál | vysoká | v pořádku | vlastní kapitál 2022: 18 945 699 tis. Kč |
 | Ztráta dva roky po sobě | vysoká | v pořádku | VH 2022: 6 109 224 tis. Kč; VH 2021: 489 870 tis. Kč |
 | Nízké krytí dluhové služby (DSCR) | vysoká | v pořádku | pro forma DSCR 29,23x (práh 1,2x) |
@@ -108,33 +106,38 @@ Všechny scénáře leží výrazně nad kovenantem 1,2x [Výpočet: kovenant]. 
 | Výrazný pokles tržeb | střední | v pořádku | meziroční změna tržeb 155,5 % (práh -20 %) |
 | Vysoké zadlužení (čistý dluh / EBITDA) | střední | v pořádku | čistý dluh / EBITDA 0,18x (práh 4,0x) |
 | Nízké úrokové krytí | střední | v pořádku | úrokové krytí 31,22x (práh 2,0x) |
+| Nízké DSCR v konzervativní variantě (vč. krátkodobých úvěrů) | střední | v pořádku | DSCR včetně krátkodobých bankovních úvěrů 29,23x (práh 1,2x) |
 | Nízká běžná likvidita | nízká | v pořádku | běžná likvidita 1,70x (práh 1,0x) |
 | Krátká historie firmy | nízká | v pořádku | firma vznikla 22. 1. 1992 (34,8 roku) |
 | Nesoulad účetních identit (kvalita dat) | nízká | v pořádku | účetní identity souhlasí |
 
-Spuštěny jsou tři signály, seřazené od nejzávažnějších:
+Spuštěny jsou tři signály. Jsou řazeny od nejzávažnějších.
 
-- **Insolvenční řízení (vysoká závažnost):** v ISIR je vedeno řízení sp. zn. 37 INS 10270/2024 u Krajského soudu v Ostravě, druh řízení konkurs [ISIR].
-- **Výhrada auditora / going concern (vysoká závažnost):** výrok auditora je s výhradou a going concern je označen „ano" [Výpočet: Výhrada auditora / going concern].
-- **Pozdní nebo chybějící účetní závěrka (střední závažnost):** poslední závěrka ve Sbírce listin je za rok 2021, novější závěrky chybí [Sbírka listin].
+- **Insolvenční řízení (vysoká závažnost).** Řízení je vedeno pod sp. zn. 37 INS 10270/2024 u Krajského soudu v Ostravě a způsob řešení úpadku je konkurs [ISIR].
+- **Výhrada auditora / going concern (vysoká závažnost).** Výrok auditora je s výhradou a údaj o going concern je „ano" [Výpočet: Výhrada auditora / going concern].
+- **Pozdní nebo chybějící účetní závěrka (střední závažnost).** Poslední závěrka ve Sbírce listin je za rok 2021, tedy za hospodářský rok končící 31. 3. 2022, který je ve výkazech vedený jako rok 2022. Novější závěrka ve Sbírce listin chybí [Sbírka listin].
 
-**Index IN05:** hodnota za rok 2022 je 1,88 [Výpočet: IN05], což odpovídá zóně tvorby hodnoty (> 1,6) [Výpočet: IN05]. Index je počítán za rok 2022, zatímco poslední závěrka ve Sbírce listin je za rok 2021 [Sbírka listin]. Podklady neuvádějí, z jakého zdroje údaje za rok 2022 pocházejí. Analytik by měl ověřit, z jakého zdroje údaje za rok 2022 vycházejí.
+**Index IN05.** Hodnota je 1,88 za rok 2022 a spadá do zóny tvorby hodnoty (> 1,6) [Výpočet: IN05]. Index se tedy vztahuje k poslednímu dostupnému období. K novějším obdobím závěrky k dispozici nejsou [Sbírka listin]. Zónu IN05 je třeba číst společně se spuštěnými signály uvedenými výše.
 
-**Neověřitelné signály:** žádný signál nebyl označen jako neověřitelný, seznam nezjištěných signálů je prázdný.
+**Signály, které nebylo možné ověřit.** Seznam neověřitelných signálů je v podkladech prázdný, takže všechny signály v tabulce bylo možné vyhodnotit.
 
 ## 7. Návrh podmínek a kovenantů
 
-Na základě výsledku scorecard, stupně rizika **E** (8 bodů) [Výpočet: scorecard], **se úvěr nedoporučuje** (doporučení: nedoporučit) [Výpočet: scorecard]. Níže uvedené kovenanty jsou proto jen návrhem parametrů pro případ, že by se podmínky úvěru znovu posuzovaly:
+Podle scorecard je navržen stupeň rizika E (8 bodů) [Výpočet: scorecard]. Doporučení zní: **úvěr nedoporučit** [Výpočet: scorecard]. Podmínky čerpání proto nejsou formulovány. Kovenanty z podkladů jsou uvedeny jen jako referenční rámec pro případ přehodnocení:
 
-- Čistý dluh / EBITDA nejvýše 1,2x (aktuálně 0,2x + rezerva 1,0x, strop 4,5x) [Výpočet: kovenant]
-- DSCR nejméně 1,2x, testováno ročně [Výpočet: kovenant]
-- Informační povinnost: roční účetní závěrka do 6 měsíců, pololetní výkazy do 3 měsíců [Výpočet: kovenant]
+- Čistý dluh / EBITDA nejvýše 1,2x (aktuálně 0,2x + rezerva 1,0x, strop 4,5x) [Výpočet: kovenant].
+- DSCR nejméně 1,2x, testováno ročně [Výpočet: kovenant].
+- Informační povinnost: roční účetní závěrka do 6 měsíců, pololetní výkazy do 3 měsíců [Výpočet: kovenant].
 
-Minimální hodnota DSCR je navržena na úrovni 1,2x [Výpočet: kovenant].
+Minimální hodnota DSCR je nastavena na 1,2x [Výpočet: kovenant].
 
-**Podmínky pro přehodnocení.** Přehodnocení by přicházelo v úvahu až po prokazatelném a udržitelném zlepšení skóre, tedy po posunu do vyššího stupně rizika. Zlepšení by se muselo opírat o ověřitelné údaje z řádné účetní závěrky. Analytik by dále musel znovu posoudit schopnost generovat provozní cash flow a krýt dluhovou službu. Kovenanty a informační povinnosti by se pak nastavily na základě aktualizovaných podkladů.
+**Podmínky pro přehodnocení (obecně):**
 
-*Poznámka pro analytika: podklady u jednotlivých kovenantů neuvádějí samostatnou značku zdroje, proto je použita značka [Výpočet: kovenant] z pole `min_dscr`. Doporučuji ji před finalizací ověřit.*
+- Žadatel musí prokazatelně zlepšit faktory, které stupeň E způsobily, a to na základě nových ověřených účetních výkazů.
+- Scorecard je nutné přepočítat a stupeň musí vyjít podstatně lepší.
+- Případné nové kovenanty je třeba znovu nastavit podle aktualizovaných údajů a případně doplnit o zajištění či jiné podmínky.
+
+Poznámka pro analytika: podklady neuvádějí důvody nízkého skóre. Před případným přehodnocením je proto nutné je dohledat v ostatních kapitolách memoranda.
 
 ## 8. Zdroje a kvalita dat
 
@@ -155,5 +158,6 @@ Minimální hodnota DSCR je navržena na úrovni 1,2x [Výpočet: kovenant].
 - B 297/SL233/KSOS: Současné období je 9měsíční (1.7.2020–31.3.2021); minulé období ve VZZ je 18měsíční (1.1.2019–30.6.2020). Hodnoty minulého období jsou po opravě chyby minulých let. Ve VZZ je Úpravy hodnot v provozní oblasti (E.) za současné období záporné (-683 358).
 - B 297/SL221/KSOS: Prodloužené účetní období 1.1.2019–30.6.2020 (18 měsíců). Srovnávací údaje jsou zahajovací rozvaha k 1.1.2019 (po fúzi); VZZ za minulé období není uvedeno. Pozn.: v rozvaze (PDF) je částka C.I.9 Závazky - ostatní uvedena jako 830 827 / 830 (nejasné formátování), proto nepřepsáno.
 - Rok 2020: total_assets, equity, net_profit se liší mezi B 297/SL233/KSOS a B 297/SL221/KSOS; použita novější listina B 297/SL233/KSOS
+- Hospodářský rok: poslední období končí 31. 3. 2022. Roky v tabulkách jsou označeny podle konce období (2022); Sbírka listin vede tutéž závěrku pod rokem začátku období (2021). Jde o tutéž závěrku, ne o chybějící data.
 
-Vygenerováno 09. 12. 2026 15:13, model `anthropic/claude-sonnet-5.5` (openrouter), verze promptů: extract_statements c0269fd3f931, extract_audit_notes 8e6da7a97a00, memo_common 81d51dba8565, memo_profile 3117bf4dafe6, memo_loan e286100cd716, memo_financials a47c5ef86143, memo_debt_service 28876c5dff13, memo_risks a2f91c518e50, memo_covenants abd83a491afe, memo_summary 3263507d01d9
+Vygenerováno 09. 12. 2026 16:24, model `anthropic/claude-sonnet-5.5` (openrouter), verze promptů: extract_statements c0269fd3f931, extract_audit_notes 8e6da7a97a00, memo_common 81d51dba8565, memo_profile 3117bf4dafe6, memo_loan e286100cd716, memo_financials a47c5ef86143, memo_debt_service 28876c5dff13, memo_risks a2f91c518e50, memo_covenants 54df718432a5, memo_summary 5058e7d96f55

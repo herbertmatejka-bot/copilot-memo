@@ -179,7 +179,8 @@ def gather(ico: str, *, years: int = 3, uploads: list[tuple[str, bytes]] | None 
             try:
                 res.audit = _find_audit(ico, newest, res.all_documents, refresh=refresh)
             except Exception as exc:
-                res.warnings.append(f"Výrok auditora se nepodařilo zjistit: {type(exc).__name__}")
+                if not config.demo_mode():  # demo snapshots: an uncached call is blocked on purpose
+                    res.warnings.append(f"Výrok auditora se nepodařilo zjistit: {type(exc).__name__}")
 
     # manual uploads are the analyst's choice: they go first and win year conflicts
     exts.sort(key=lambda e: not e.doc_number.startswith("Ruční"))
@@ -243,8 +244,12 @@ def analyze(data: DataResult, loan: LoanRequest, *, nace2: str | None = None,
                         f"jsou označeny podle konce období ({last.year}); Sbírka listin vede tutéž závěrku "
                         f"pod rokem začátku období ({last.year - 1}). Jde o tutéž závěrku, ne o chybějící data.")
     if last.abbreviated:
-        warnings.append(f"Výkazy za rok {last.year} jsou ve zkráceném rozsahu nebo bez VZZ – "
-                        "ukazatele z VZZ nejsou k dispozici")
+        if metrics.revenue(last) is None and last.operating_profit is None:
+            warnings.append(f"Výkazy za rok {last.year} jsou ve zkráceném rozsahu bez VZZ – "
+                            "ukazatele z VZZ nejsou k dispozici")
+        else:
+            warnings.append(f"Rozvaha za rok {last.year} je ve zkráceném rozsahu (např. bankovní úvěry nebo "
+                            "obchodní pohledávky nejsou rozepsány); VZZ je k dispozici")
     if not nace2:
         warnings.append("Převažující NACE není známo – srovnání s oborem nedostupné")
     return AnalysisResult(

@@ -17,16 +17,16 @@
    "ok": true
   },
   "financials": {
-   "numbers": 23,
-   "verified": 23,
+   "numbers": 25,
+   "verified": 25,
    "sentences_with_numbers": 9,
    "unverified": [],
    "sentences_without_citation": [],
    "ok": true
   },
   "debt_service": {
-   "numbers": 13,
-   "verified": 13,
+   "numbers": 15,
+   "verified": 15,
    "sentences_with_numbers": 7,
    "unverified": [],
    "sentences_without_citation": [],
@@ -41,9 +41,9 @@
    "ok": true
   },
   "covenants": {
-   "numbers": 5,
-   "verified": 5,
-   "sentences_with_numbers": 4,
+   "numbers": 7,
+   "verified": 7,
+   "sentences_with_numbers": 6,
    "unverified": [],
    "sentences_without_citation": [],
    "ok": true
@@ -57,9 +57,9 @@
    "ok": true
   }
  },
- "numbers": 71,
- "verified": 71,
+ "numbers": 77,
+ "verified": 77,
  "unverified": 0,
- "sentences_with_numbers": 40,
+ "sentences_with_numbers": 42,
  "sentences_without_citation": 0
 }

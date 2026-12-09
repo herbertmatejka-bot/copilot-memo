@@ -6,47 +6,46 @@ Datum: 9. 12. 2026 · Stupeň rizika: **A** · Doporučení: **schválit**
 
 ## 1. Shrnutí a doporučení
 
-**Doporučení: schválit, stupeň rizika A** [Výpočet: scorecard].
+Doporučuji úvěr schválit při stupni rizika A [Výpočet: scorecard].
 
-Klientem je Alza.cz a.s., IČO 27082440 [ARES]. V insolvenčním rejstříku není vedeno žádné řízení [ISIR]. Žádá o provozní úvěr 5 000 tis. Kč na 5 let při sazbě 6,50 % p. a. [Vstup analytika]. Roční anuita činí 1 174 tis. Kč [Výpočet: Roční anuita].
+Klient Alza.cz a.s., IČO 27082440 [ARES], je veden bez insolvenčního řízení [ISIR]. Žádá o provozní úvěr 5 000 tis. Kč [Vstup analytika] se splatností 5 let [Vstup analytika] a sazbou 6,50 % p. a. [Vstup analytika]. Roční anuita činí 1 174 tis. Kč [Výpočet: Roční anuita].
 
-**Rizika:** v podkladech je spuštěn jediný signál, a to nízké závažnosti: nízká běžná likvidita 0,96x při prahu 1,0x [Výpočet: Nízká běžná likvidita]. Další dva signály podklady neobsahují.
+Spuštěný signál (závažnost nízká):
+- nízká běžná likvidita, 0,96x při prahu 1,0x [Výpočet: Nízká běžná likvidita].
 
-**Klíčové ukazatele (2024):**
+Klíčové ukazatele za rok 2024:
 - tržby 61 074 905 tis. Kč [Výpočet: Tržby],
 - EBITDA marže 6,8 % [Výpočet: EBITDA marže],
 - podíl vlastního kapitálu 12,9 % [Výpočet: Podíl vlastního kapitálu],
 - čistý dluh / EBITDA 0,21x [Výpočet: Čistý dluh / EBITDA],
 - úrokové krytí 13,77x [Výpočet: Úrokové krytí],
-- DSCR v základním scénáři 13,95x [Výpočet: DSCR].
+- DSCR v základním scénáři 13,95x [Výpočet: DSCR],
+- IN05 2,10, tedy pásmo tvorby hodnoty (> 1,6) [Výpočet: IN05].
 
 ## 2. Profil klienta
 
-Obchodní firma klienta je Alza.cz a.s. [ARES], IČO 27082440 [ARES]. Jde o akciovou společnost [ARES] se sídlem Jankovcova 1522/53, Holešovice, 17000 Praha 7 [ARES].
+**Identifikace.** Obchodní firma je Alza.cz a.s. [ARES], IČO 27082440 [ARES]. Právní forma je akciová společnost [ARES]. Sídlo je na adrese Jankovcova 1522/53, Holešovice, 17000 Praha 7 [ARES].
 
-Společnost vznikla 26. 8. 2003 [ARES], její stáří je 23 let [ARES]. Nejde tedy o mladou firmu a z hlediska historie podnikání nejsou důvody k zvýšené obezřetnosti.
+**Vznik a stáří.** Společnost vznikla 26. 8. 2003 [ARES] a její stáří je 23 let [ARES]. Nejde tedy o mladou firmu a údaje o její činnosti pokrývají dlouhé období.
 
-Převažující činnost je dle NACE vedena pod kódem 47911 [ARES]. Činnost se tedy týká maloobchodu prostřednictvím internetu (zařazení kódu do klasifikace je třeba ověřit analytikem; podklady uvádějí pouze číselný kód).
+**Předmět činnosti.** Převažující činnost je v ARES vedena pod kódem NACE 47911 [ARES]. Věcné ověření, zda tento kód odpovídá skutečnému obchodnímu modelu, je na analytikovi.
 
-Statutární orgán tvoří představenstvo [ARES]:
-- Aleš Zavoral – předseda představenstva [ARES]
-- Miroslav Köváry – místopředseda představenstva [ARES]
-- Petr Bena – místopředseda představenstva [ARES]
-- Jakub Krejčíř – místopředseda představenstva [ARES]
+**Statutární orgán.** Statutárním orgánem je představenstvo [ARES]. Předsedou je Aleš Zavoral a místopředsedy jsou Miroslav Köváry, Petr Bena a Jakub Krejčíř [ARES]. Způsob jednání členů představenstva (samostatně, nebo společně) podklady neuvádějí. Před podpisem dokumentace je nutné ho ověřit ve výpisu z obchodního rejstříku.
 
-Způsob jednání členů představenstva (samostatně či společně) podklady neuvádějí a je nutné jej ověřit ve výpisu z obchodního rejstříku.
-
-Insolvenční rejstřík byl ověřen: klient je evidován jako „bez insolvenčního řízení“ [ISIR], seznam vedených řízení je prázdný [ISIR]. Z hlediska insolvenčního rizika tak nebyla zjištěna žádná negativní skutečnost.
+**Insolvenční rejstřík.** ISIR byl ověřen. Výsledkem je „bez insolvenčního řízení“ a nejsou evidována žádná probíhající řízení [ISIR]. Z hlediska profilu klienta tedy nejsou zjištěny negativní skutečnosti. Stav je nutné aktualizovat k datu rozhodnutí o úvěru.
 
 ## 3. Požadovaný úvěr
 
-Žádost se týká provozního úvěru ve výši 5 000 tis. Kč [Vstup analytika]. Účelem financování je provozní úvěr [Vstup analytika]. Splatnost je navržena na 5 let [Vstup analytika] a úroková sazba na 6,50 % p. a. [Vstup analytika].
+Požadovaný úvěr vychází z parametrů zadaných analytikem, nikoli z formální žádosti klienta. Údaje níže jsou proto vstupem do modelu.
 
-Všechny uvedené parametry (částka, účel, splatnost i sazba) zadal analytik. Nejde o údaje z podkladů klienta ani o schválené podmínky.
+- **Částka:** 5 000 tis. Kč [Vstup analytika]
+- **Účel:** provozní úvěr [Vstup analytika]
+- **Splatnost:** 5 let [Vstup analytika]
+- **Úroková sazba:** 6,50 % p. a. [Vstup analytika]
 
-Roční splátka anuitního úvěru vychází modelově na 1 174 tis. Kč [Výpočet: Roční anuita]. Výpočet vychází z měsíční anuity, tedy z konstantní měsíční splátky, a údaj je uveden v ročním vyjádření. Skutečný splátkový kalendář se může lišit podle konečných podmínek úvěrové smlouvy.
+Při těchto parametrech vychází roční splátka anuitního úvěru na 1 174 tis. Kč [Výpočet: Roční anuita]. Jde o modelovou hodnotu, která předpokládá měsíční anuitu. Skutečný splátkový kalendář se může lišit podle podmínek sjednaných ve smlouvě, například podle způsobu připisování úroků, data splatnosti nebo případné změny sazby.
 
-Pro posouzení úvěrového rizika je rozhodující, zda je klient schopen hradit roční splátku 1 174 tis. Kč [Výpočet: Roční anuita] z provozních peněžních toků. Tuto schopnost hodnotí kapitola o ukazatelích krytí dluhové služby. Při změně vstupních parametrů je nutné splátku přepočítat.
+Provozní účel znamená, že úvěr nezakládá novou majetkovou položku, ze které by se dal přímo odvozovat zdroj splácení. Splácení tak bude záviset na provozním cash flow klienta. Zda je splátka 1 174 tis. Kč [Výpočet: Roční anuita] pro klienta udržitelná, posuzuje kapitola o schopnosti splácet, zejména podle ukazatele DSCR. Tato kapitola o udržitelnosti nerozhoduje.
 
 ## 4. Finanční analýza
 
@@ -71,16 +70,13 @@ Pro posouzení úvěrového rizika je rozhodující, zda je klient schopen hradi
 | Doba obratu závazků (DPO) | 65 dní | 66 dní | 48 dní | — |
 | IN05 (2024) | 2,10 | | | — |
 
-Tržby v roce 2024 dosáhly 61 074 905 tis. Kč [Výpočet: Tržby] při růstu 33,2 % [Výpočet: Růst tržeb]. V roce 2023 byl růst 11,9 % [Výpočet: Růst tržeb] a v roce 2022 tržby klesly o −8,9 % [Výpočet: Růst tržeb]. EBITDA vzrostla na 4 183 186 tis. Kč [Výpočet: EBITDA], EBITDA marže na 6,8 % [Výpočet: EBITDA marže] a EBIT marže na 5,7 % [Výpočet: EBIT marže]. Ziskovost je tedy dlouhodobě nízká, ale zlepšuje se. Meziroční růst je výrazný a je třeba ověřit jeho udržitelnost.
+Tržby v roce 2024 dosáhly 61 074 905 tis. Kč [Výpočet: Tržby]. Meziroční růst činil 33,2 % [Výpočet: Růst tržeb], po 11,9 % v roce 2023 [Výpočet: Růst tržeb] a poklesu o −8,9 % v roce 2022 [Výpočet: Růst tržeb]. Zrychlení růstu je výrazná změna a je třeba ověřit jeho udržitelnost. EBITDA marže se zlepšila na 6,8 % [Výpočet: EBITDA marže] z 5,7 % [Výpočet: EBITDA marže] a 4,1 % [Výpočet: EBITDA marže]. EBIT marže činí 5,7 % [Výpočet: EBIT marže] proti 2,2 % v roce 2022 [Výpočet: EBIT marže]. Absolutní marže jsou ale nízké.
 
-ROE je 100,0 % [Výpočet: ROE] za rok 2024 a 99,9 % [Výpočet: ROE] za rok 2023. Při podílu vlastního kapitálu 12,9 % [Výpočet: Podíl vlastního kapitálu] a 7,7 % [Výpočet: Podíl vlastního kapitálu] považuji tyto hodnoty za málo vypovídající. Doporučuji ověřit je podle struktury vlastního kapitálu. Celková zadluženost činí 82,7 % [Výpočet: Celková zadluženost], po 88,4 % [Výpočet: Celková zadluženost] v předchozím roce. Čistý dluh je 857 790 tis. Kč [Výpočet: Čistý dluh], tedy 0,21x EBITDA [Výpočet: Čistý dluh / EBITDA]. Úrokové krytí se zlepšilo na 13,77x [Výpočet: Úrokové krytí] z 5,97x [Výpočet: Úrokové krytí].
+Podíl vlastního kapitálu je 12,9 % [Výpočet: Podíl vlastního kapitálu], po 7,7 % v roce 2023 [Výpočet: Podíl vlastního kapitálu] a 23,5 % v roce 2022 [Výpočet: Podíl vlastního kapitálu]. Celková zadluženost je 82,7 % [Výpočet: Celková zadluženost], předtím 88,4 % [Výpočet: Celková zadluženost]. Kapitalizace je tedy slabá. ROE 100,0 % [Výpočet: ROE] a 99,9 % [Výpočet: ROE] vychází pravděpodobně z velmi nízké základny vlastního kapitálu a nelze jej brát jako ukazatel kvality zisku. Čistý dluh / EBITDA je 0,21x [Výpočet: Čistý dluh / EBITDA] (2023: 0,28x [Výpočet: Čistý dluh / EBITDA]) a úrokové krytí 13,77x [Výpočet: Úrokové krytí] (2022: 2,84x [Výpočet: Úrokové krytí]). Schopnost obsluhy dluhu se tedy výrazně zlepšila.
 
-Běžná likvidita je 0,96x [Výpočet: Běžná likvidita] a pohotová likvidita 0,48x [Výpočet: Pohotová likvidita]. Čistý pracovní kapitál je záporný, −501 552 tis. Kč [Výpočet: Čistý pracovní kapitál], ale oproti roku 2023 se zlepšil z −1 554 567 tis. Kč [Výpočet: Čistý pracovní kapitál]. Doba obratu závazků je 65 dní [Výpočet: Doba obratu závazků (DPO)], doba obratu pohledávek 21 dní [Výpočet: Doba obratu pohledávek (DSO)] a doba obratu zásob 37 dní [Výpočet: Doba obratu zásob (DIO)]. Záporný pracovní kapitál je tedy z velké části financován dodavateli.
+Běžná likvidita je 0,96x [Výpočet: Běžná likvidita] a pohotová 0,48x [Výpočet: Pohotová likvidita]. Čistý pracovní kapitál zůstává záporný: −501 552 tis. Kč [Výpočet: Čistý pracovní kapitál] po −1 554 567 tis. Kč v roce 2023 [Výpočet: Čistý pracovní kapitál]. Závazky se hradí v průměru za 65 dní [Výpočet: Doba obratu závazků (DPO)], pohledávky se inkasují za 21 dní [Výpočet: Doba obratu pohledávek (DSO)]. Závislost na dodavatelském financování je riziko.
 
-**Omezení:**
-- Oborové srovnání není k dispozici a podklady neuvádějí důvod.
-- U vybraných položek výkazů jsou datová upozornění: čistý obrat za minulé období je uveden jako nulový a krátkodobé závazky k úvěrovým institucím jsou prázdné. Obojí bylo při zpracování vynecháno.
-- Neověřený signál „výhrada auditora / going concern“ je nutné před finalizací memoranda ověřit v auditorské zprávě.
+Oborové srovnání není k dispozici, sloupec „Obor“ je prázdný. Chybějící ukazatele: žádný není null. Část údajů ve výkazu však chyběla: čistý obrat za minulé období byl vykázán jako nulový a byl vynechán a prázdné jsou krátkodobé závazky k úvěrovým institucím [B 8573/SL91/MSPH]. Neověřený signál výhrady auditora / going concern je nutné ověřit v auditorské zprávě [B 8573/SL88/MSPH].
 
 ## 5. Dluhová služba
 
@@ -92,26 +88,25 @@ Běžná likvidita je 0,96x [Výpočet: Běžná likvidita] a pohotová likvidit
 | EBITDA −20 % | 10,66x | ano |
 | Sazba +2 p. b. | 13,95x | ano |
 
-Pro forma DSCR zohledňuje navrhovaný provozní úvěr ve výši 5 000 tis. Kč [Vstup analytika] se splatností 5 let [Vstup analytika] a sazbou 6,50 % p. a. [Vstup analytika]. Roční anuita činí 1 174 tis. Kč [Výpočet: Roční anuita]. Minimální hodnota kovenantu je 1,2x [Výpočet: kovenant].
+Pro forma DSCR zohledňuje novou anuitu ve výši 1 174 tis. Kč ročně [Výpočet: Roční anuita] z provozního úvěru 5 000 tis. Kč [Vstup analytika] se splatností 5 let [Vstup analytika] a sazbou 6,50 % p. a. [Vstup analytika].
 
-**Předpoklad:** splátky jistiny stávajících úvěrů z výkazů neznáme. Základní varianta je nezahrnuje, konzervativní varianta připočítává krátkodobé bankovní úvěry.
+**Předpoklad:** splátky jistiny stávajících úvěrů z výkazů neznáme. Základní varianta je proto nezahrnuje. Konzervativní varianta k dluhové službě připočítává krátkodobé bankovní úvěry.
 
-**Výsledky:**
-- Základní scénář vychází na 13,95x [Výpočet: DSCR] a konzervativní také na 13,95x [Výpočet: DSCR]. Obě hodnoty jsou výrazně nad kovenantem 1,2x [Výpočet: kovenant].
-- Při poklesu EBITDA o 10 % klesá DSCR na 12,31x [Výpočet: DSCR] a při poklesu o 20 % na 10,66x [Výpočet: DSCR]. Kovenant 1,2x [Výpočet: kovenant] je tedy splněn i ve stresu s velkou rezervou.
-- Při zvýšení sazby o 2 p. b. je DSCR 13,95x [Výpočet: DSCR].
+- **Základní scénář:** DSCR je 13,95x [Výpočet: DSCR] při minimální hodnotě kovenantu 1,2x [Výpočet: kovenant].
+- **Konzervativní varianta:** DSCR je 13,95x [Výpočet: DSCR]. Shoduje se se základním scénářem, protože krátkodobé bankovní úvěry jsou ve výkazech nulové [Výpočet: DSCR].
+- **Pokles EBITDA:** při poklesu o 10 % vychází DSCR 12,31x [Výpočet: DSCR], při poklesu o 20 % 10,66x [Výpočet: DSCR].
+- **Citlivost na sazbu:** při zvýšení sazby o 2 p. b. zůstává DSCR 13,95x [Výpočet: DSCR]. Vliv vyšší sazby je menší než zobrazená přesnost, tedy dvě desetinná místa [Výpočet: DSCR].
 
-**Poznámky pro analytika:**
-- Shoda základní a konzervativní varianty (13,95x [Výpočet: DSCR]) znamená, že připočtení krátkodobých úvěrů výsledek nezměnilo. Je třeba ověřit, zda je výkazy vykazují a zda se do výpočtu promítly.
-- Stejně je třeba ověřit, zda se zvýšená sazba do scénáře „Sazba +2 p. b." skutečně promítla, protože jeho hodnota 13,95x [Výpočet: DSCR] je shodná se základní.
-- Vzhledem k neznámým splátkám jistiny stávajících úvěrů doporučuji doplnit jejich splátkové kalendáře a výpočet přepočítat, než se z vysokých hodnot DSCR vyvodí závěr o dluhové službě.
+Ve všech scénářích je DSCR výrazně nad minimem kovenantu 1,2x [Výpočet: kovenant]. I při poklesu EBITDA o 20 % zůstává na hodnotě 10,66x [Výpočet: DSCR], takže kovenant podle předloženého výpočtu není ohrožen.
+
+Závěr však platí jen za uvedeného předpokladu. Splátky jistiny stávajících úvěrů nejsou do výpočtu zahrnuty, proto je nutné je před schválením ověřit mimo výkazy, například z úvěrových smluv nebo od klienta. Pokud existují, pro forma DSCR by byl nižší než uvedené hodnoty.
 
 ## 6. Rizika a signály
 
 | Signál | Závažnost | Stav | Zdůvodnění |
 |---|---|---|---|
 | Nízká běžná likvidita | nízká | spuštěn | běžná likvidita 0,96x (práh 1,0x) |
-| Výhrada auditora / going concern | vysoká | neověřeno | výrok auditora nebyl vyhodnocen |
+| Výhrada auditora / going concern | vysoká | neověřeno | zpráva auditora existuje, ale výrok se nepodařilo vytěžit |
 | Záporný vlastní kapitál | vysoká | v pořádku | vlastní kapitál 2024: 2 298 488 tis. Kč |
 | Ztráta dva roky po sobě | vysoká | v pořádku | VH 2024: 2 297 883 tis. Kč; VH 2023: 1 143 900 tis. Kč |
 | Nízké krytí dluhové služby (DSCR) | vysoká | v pořádku | pro forma DSCR 13,95x (práh 1,2x) |
@@ -120,33 +115,34 @@ Pro forma DSCR zohledňuje navrhovaný provozní úvěr ve výši 5 000 tis. Kč
 | Výrazný pokles tržeb | střední | v pořádku | meziroční změna tržeb 33,2 % (práh -20 %) |
 | Vysoké zadlužení (čistý dluh / EBITDA) | střední | v pořádku | čistý dluh / EBITDA 0,21x (práh 4,0x) |
 | Nízké úrokové krytí | střední | v pořádku | úrokové krytí 13,77x (práh 2,0x) |
+| Nízké DSCR v konzervativní variantě (vč. krátkodobých úvěrů) | střední | v pořádku | DSCR včetně krátkodobých bankovních úvěrů 13,95x (práh 1,2x) |
 | Pozdní nebo chybějící účetní závěrka | střední | v pořádku | poslední závěrka za rok 2024, podávány včas |
 | Krátká historie firmy | nízká | v pořádku | firma vznikla 26. 8. 2003 (23,2 roku) |
 | Nesoulad účetních identit (kvalita dat) | nízká | v pořádku | účetní identity souhlasí |
 
+Ze signálů byl spuštěn jediný, a to s nízkou závažností. Signál vysoké závažnosti spuštěn nebyl.
+
 **Spuštěné signály**
 
-Spuštěn je jediný signál, s nízkou závažností: *Nízká běžná likvidita*. Běžná likvidita je 0,96x při prahu 1,0x [Výpočet: Nízká běžná likvidita], tedy pod stanoveným prahem. Žádný signál střední ani vysoké závažnosti spuštěn nebyl.
+- **Nízká běžná likvidita (závažnost nízká):** běžná likvidita dosahuje 0,96x při prahu 1,0x [Výpočet: Nízká běžná likvidita]. Hodnota je tedy těsně pod stanoveným prahem.
 
 **Index IN05**
 
-Index IN05 za rok 2024 dosahuje hodnoty 2,10 [Výpočet: IN05]. Odpovídá zóně tvorba hodnoty (> 1,6) [Výpočet: IN05]. Index tedy nepotvrzuje signál nízké likvidity a v podkladech s ním nestojí v rozporu žádný další spuštěný signál.
+Index IN05 za rok 2024 vychází na 2,10 [Výpočet: IN05]. Hodnota spadá do zóny tvorby hodnoty (> 1,6) [Výpočet: IN05]. Index nespustil žádný signál a podklady neobsahují další údaje, které by jeho výsledek upřesňovaly.
 
 **Signály, které nebylo možné ověřit**
 
-- *Výhrada auditora / going concern*: signál nebylo možné ověřit, protože výrok auditora nebyl vyhodnocen. Absenci signálu proto nelze z podkladů dovodit. Úvěrový analytik by měl výrok auditora k účetní závěrce posoudit samostatně.
+- **Výhrada auditora / going concern:** zpráva auditora existuje, ale výrok se nepodařilo vytěžit. Signál proto nelze vyhodnotit ani jako spuštěný, ani jako nespuštěný. Obsah výroku je nutné ověřit přímo v originálu zprávy auditora.
 
 ## 7. Návrh podmínek a kovenantů
 
-Stupeň rizika je **A** [Výpočet: scorecard] a scorecard vychází s doporučením **schválit** [Výpočet: scorecard]. Úvěr proto navrhujeme schválit za standardních podmínek doplněných o finanční a informační kovenanty. Ty mají zajistit, aby se případné zhoršení hospodaření odhalilo včas.
+Úvěr je zařazen do stupně rizika A a doporučení zní schválit [Výpočet: scorecard]. Podklady neuvádějí žádnou zvláštní poznámku ke stupni ani samostatnou podmínku čerpání. Doporučuji proto schválení s následujícími finančními kovenanty a informační povinností:
 
-**Navržené kovenanty:**
+- Čistý dluh / EBITDA nejvýše 1,2x (aktuálně 0,2x + rezerva 1,0x, strop 4,5x) [Výpočet: kovenant].
+- DSCR nejméně 1,2x, testováno ročně [Výpočet: kovenant].
+- Informační povinnost: roční účetní závěrka do 6 měsíců, pololetní výkazy do 3 měsíců [Výpočet: kovenant].
 
-- Čistý dluh / EBITDA nejvýše 1,2x (aktuálně 0,2x + rezerva 1,0x, strop 4,5x) [Výpočet: kovenant]
-- DSCR nejméně 1,2x, testováno ročně [Výpočet: kovenant]
-- Informační povinnost: roční účetní závěrka do 6 měsíců, pololetní výkazy do 3 měsíců [Výpočet: kovenant]
-
-Minimální hodnota DSCR je nastavena na 1,2x [Výpočet: kovenant]. Podklady neobsahují další údaje, které by si vyžádaly zvláštní podmínky nad rámec uvedených kovenantů. Případné porušení kovenantu doporučujeme řešit podle standardního postupu banky, tedy vyžádáním vysvětlení a posouzením nápravných opatření.
+Kovenant zadluženosti je nastaven z aktuální úrovně 0,2x s přiměřenou rezervou a zůstává pod stropem 4,5x [Výpočet: kovenant]. Minimální hodnota DSCR je stanovena na 1,2x [Výpočet: kovenant]. Pravidelné testování a informační povinnost umožní bance včas zachytit zhoršení finanční situace dlužníka. Před finalizací doporučuji, aby analytik potvrdil, že navržené úrovně kovenantů odpovídají standardní úvěrové dokumentaci.
 
 ## 8. Zdroje a kvalita dat
 
@@ -167,4 +163,4 @@ Minimální hodnota DSCR je nastavena na 1,2x [Výpočet: kovenant]. Podklady ne
 - B 8573/SL88/MSPH: Individuální účetní závěrka v plném rozsahu, auditovaná (PKM Audit & Tax). Hodnoty rozvahy ze sloupce Netto.
 - Neověřené signály (1): Výhrada auditora / going concern
 
-Vygenerováno 09. 12. 2026 15:14, model `anthropic/claude-sonnet-5.5` (openrouter), verze promptů: extract_statements c0269fd3f931, extract_audit_notes 8e6da7a97a00, memo_common 81d51dba8565, memo_profile 3117bf4dafe6, memo_loan e286100cd716, memo_financials a47c5ef86143, memo_debt_service 28876c5dff13, memo_risks a2f91c518e50, memo_covenants abd83a491afe, memo_summary 3263507d01d9
+Vygenerováno 09. 12. 2026 16:25, model `anthropic/claude-sonnet-5.5` (openrouter), verze promptů: extract_statements c0269fd3f931, extract_audit_notes 8e6da7a97a00, memo_common 81d51dba8565, memo_profile 3117bf4dafe6, memo_loan e286100cd716, memo_financials a47c5ef86143, memo_debt_service 28876c5dff13, memo_risks a2f91c518e50, memo_covenants 54df718432a5, memo_summary 5058e7d96f55

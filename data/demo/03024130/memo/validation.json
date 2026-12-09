@@ -25,9 +25,9 @@
    "ok": true
   },
   "debt_service": {
-   "numbers": 18,
-   "verified": 18,
-   "sentences_with_numbers": 10,
+   "numbers": 16,
+   "verified": 16,
+   "sentences_with_numbers": 9,
    "unverified": [],
    "sentences_without_citation": [],
    "ok": true
@@ -35,31 +35,31 @@
   "risks": {
    "numbers": 8,
    "verified": 8,
-   "sentences_with_numbers": 2,
+   "sentences_with_numbers": 3,
    "unverified": [],
    "sentences_without_citation": [],
    "ok": true
   },
   "covenants": {
-   "numbers": 9,
-   "verified": 9,
-   "sentences_with_numbers": 5,
+   "numbers": 10,
+   "verified": 10,
+   "sentences_with_numbers": 6,
    "unverified": [],
    "sentences_without_citation": [],
    "ok": true
   },
   "summary": {
-   "numbers": 18,
-   "verified": 18,
-   "sentences_with_numbers": 10,
+   "numbers": 21,
+   "verified": 21,
+   "sentences_with_numbers": 13,
    "unverified": [],
    "sentences_without_citation": [],
    "ok": true
   }
  },
- "numbers": 90,
- "verified": 90,
+ "numbers": 92,
+ "verified": 92,
  "unverified": 0,
- "sentences_with_numbers": 46,
+ "sentences_with_numbers": 50,
  "sentences_without_citation": 0
 }

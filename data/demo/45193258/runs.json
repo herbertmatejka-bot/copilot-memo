@@ -1,5 +1,102 @@
 [
  {
+  "id": "20261209-162426",
+  "summary": {
+   "Běh": "09. 12. 2026 16:24",
+   "Model": "anthropic/claude-sonnet-5.5",
+   "Stupeň": "E",
+   "Volání": 8,
+   "Tokeny vstup": 17059,
+   "Tokeny výstup": 8335,
+   "Tokeny z cache": 0,
+   "Extrakce ($)": 0,
+   "Memo ($)": 0.1175,
+   "Cena ($)": 0.1175
+  },
+  "calls": [
+   {
+    "label": "memo profile",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 1202,
+    "output_tokens": 834,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.010744,
+    "seconds": 7.31,
+    "attempt": 1
+   },
+   {
+    "label": "memo loan",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 860,
+    "output_tokens": 476,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.00648,
+    "seconds": 3.76,
+    "attempt": 1
+   },
+   {
+    "label": "memo financials",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 6302,
+    "output_tokens": 1640,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.029004,
+    "seconds": 10.59,
+    "attempt": 1
+   },
+   {
+    "label": "memo debt_service",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 1520,
+    "output_tokens": 939,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.01243,
+    "seconds": 7.27,
+    "attempt": 1
+   },
+   {
+    "label": "memo risks",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 1878,
+    "output_tokens": 896,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.012716,
+    "seconds": 6.73,
+    "attempt": 1
+   },
+   {
+    "label": "memo risks (oprava)",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 2029,
+    "output_tokens": 1461,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.018668,
+    "seconds": 10.33,
+    "attempt": 1
+   },
+   {
+    "label": "memo covenants",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 1069,
+    "output_tokens": 956,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.011698,
+    "seconds": 7.98,
+    "attempt": 1
+   },
+   {
+    "label": "memo summary",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 2199,
+    "output_tokens": 1133,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.015728,
+    "seconds": 6.5,
+    "attempt": 1
+   }
+  ]
+ },
+ {
   "id": "20261209-151303",
   "summary": {
    "Běh": "09. 12. 2026 15:13",

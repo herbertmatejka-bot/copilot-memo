@@ -1,6 +1,6 @@
 {
  "version": 1,
- "created_at": "2026-12-09T16:11:07",
+ "created_at": "2026-12-09T16:48:10",
  "ico": "29149908",
  "profile": {
   "ico": "29149908",
@@ -5401,5 +5401,8 @@
   "C 204311/SL22/MSPH: Rozvaha je ve zkráceném rozsahu pro malou účetní jednotku, VZZ je v plném rozsahu. Minulé období: A.V v rozvaze (2989) se liší od VZZ (2992), přepsáno tak, jak je uvedeno. Název firmy ve výkazu není uveden (pouze IČ 29149908)."
  ],
  "errors": [],
- "audit": null
+ "audit": {
+  "not_in_registry": true,
+  "last_report_filed": null
+ }
 }

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "created_at": "2026-12-09T16:11:05",
+ "created_at": "2026-12-09T16:48:08",
  "ico": "46357238",
  "profile": {
   "ico": "46357238",
@@ -6312,5 +6312,8 @@
   "Rok 2023: total_assets se liší mezi B 2548/SL96/MSPH a B 2548/SL90/MSPH; použita novější listina B 2548/SL96/MSPH"
  ],
  "errors": [],
- "audit": null
+ "audit": {
+  "not_in_registry": true,
+  "last_report_filed": 2022
+ }
 }

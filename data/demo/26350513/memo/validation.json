@@ -19,15 +19,15 @@
   "financials": {
    "numbers": 26,
    "verified": 26,
-   "sentences_with_numbers": 10,
+   "sentences_with_numbers": 9,
    "unverified": [],
    "sentences_without_citation": [],
    "ok": true
   },
   "debt_service": {
-   "numbers": 14,
-   "verified": 14,
-   "sentences_with_numbers": 8,
+   "numbers": 13,
+   "verified": 13,
+   "sentences_with_numbers": 6,
    "unverified": [],
    "sentences_without_citation": [],
    "ok": true
@@ -57,9 +57,9 @@
    "ok": true
   }
  },
- "numbers": 74,
- "verified": 74,
+ "numbers": 73,
+ "verified": 73,
  "unverified": 0,
- "sentences_with_numbers": 44,
+ "sentences_with_numbers": 41,
  "sentences_without_citation": 0
 }

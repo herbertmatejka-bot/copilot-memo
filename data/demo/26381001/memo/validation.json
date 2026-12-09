@@ -3,14 +3,14 @@
   "profile": {
    "numbers": 8,
    "verified": 8,
-   "sentences_with_numbers": 4,
+   "sentences_with_numbers": 5,
    "unverified": [],
    "sentences_without_citation": [],
    "ok": true
   },
   "loan": {
-   "numbers": 6,
-   "verified": 6,
+   "numbers": 5,
+   "verified": 5,
    "sentences_with_numbers": 5,
    "unverified": [],
    "sentences_without_citation": [],
@@ -27,7 +27,7 @@
   "debt_service": {
    "numbers": 8,
    "verified": 8,
-   "sentences_with_numbers": 6,
+   "sentences_with_numbers": 4,
    "unverified": [],
    "sentences_without_citation": [],
    "ok": true
@@ -49,17 +49,17 @@
    "ok": true
   },
   "summary": {
-   "numbers": 10,
-   "verified": 10,
+   "numbers": 9,
+   "verified": 9,
    "sentences_with_numbers": 6,
    "unverified": [],
    "sentences_without_citation": [],
    "ok": true
   }
  },
- "numbers": 55,
- "verified": 55,
+ "numbers": 53,
+ "verified": 53,
  "unverified": 0,
- "sentences_with_numbers": 34,
+ "sentences_with_numbers": 33,
  "sentences_without_citation": 0
 }

@@ -8,19 +8,19 @@ Vzorek: 13 firem, z toho 11 v rozsahu nástroje. Zdroj: `runs/sample_results.jso
 | Přesnost extrakce – textová PDF | 100.0% | 1220/1220 polí |
 | Přesnost extrakce – skeny | — | 0/0 polí |
 | Pass rate účetních identit | 93.2% | 41/44 let |
-| Věrnost čísel v memo | 100.0% | 886/886 čísel ověřeno validátorem |
-| Pokrytí citacemi | 99.6% | 2 vět s číslem bez značky zdroje |
+| Věrnost čísel v memo | 100.0% | 888/888 čísel ověřeno validátorem |
+| Pokrytí citacemi | 99.4% | 3 vět s číslem bez značky zdroje |
 | Robustnost | 100.0% | 11/11 firem v rozsahu doběhlo |
-| Efektivita – medián doby | 59 s | na jedno memo v tomto běhu (extrakce z cache se nepočítá) |
+| Efektivita – medián doby | 60 s | na jedno memo v tomto běhu (extrakce z cache se nepočítá) |
 | Efektivita – medián ceny | $0.11 | API zaplacené v tomto běhu; extrakce načtená z cache = 0 $, plná cena memo od nuly je vyšší |
 | Ruční hodnocení – spravnost | — | doplňte eval/human_scores.csv |
 | Ruční hodnocení – uplnost | — | doplňte eval/human_scores.csv |
 | Ruční hodnocení – srozumitelnost | — | doplňte eval/human_scores.csv |
 | Ruční hodnocení – pouzitelnost | — | doplňte eval/human_scores.csv |
-| Hodnocení modelem (LLM) – spravnost | 3.64 / 5 | n = 11, eval/model_scores.csv; není ruční hodnocení |
+| Hodnocení modelem (LLM) – spravnost | 3.82 / 5 | n = 11, eval/model_scores.csv; není ruční hodnocení |
 | Hodnocení modelem (LLM) – uplnost | 3.73 / 5 | n = 11, eval/model_scores.csv; není ruční hodnocení |
-| Hodnocení modelem (LLM) – srozumitelnost | 3.91 / 5 | n = 11, eval/model_scores.csv; není ruční hodnocení |
-| Hodnocení modelem (LLM) – pouzitelnost | 3.55 / 5 | n = 11, eval/model_scores.csv; není ruční hodnocení |
+| Hodnocení modelem (LLM) – srozumitelnost | 4.00 / 5 | n = 11, eval/model_scores.csv; není ruční hodnocení |
+| Hodnocení modelem (LLM) – pouzitelnost | 3.64 / 5 | n = 11, eval/model_scores.csv; není ruční hodnocení |
 
 Přesnost extrakce se měří jen u závěrek podaných přes daňový portál, kde je ve Sbírce listin i strukturované XML (ground truth: `data/ground_truth/gt.csv`).
 
