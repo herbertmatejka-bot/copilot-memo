@@ -88,16 +88,20 @@ def _find_audit(ico: str, newest: DocResult, documents: list[FilingDocument], *,
     year = max(newest.doc.years) if newest.doc.years else None
     since = (newest.doc.filed_on or date.min) - timedelta(days=400)  # undated reports: filed around then
 
-    def same_year(d: FilingDocument) -> bool:
-        return year in d.years if d.years and year else (d.filed_on or date.min) >= since
+    def recent(d: FilingDocument) -> bool:
+        # a fiscal year 2024/2025 is year 2025 in the statements but [2024] in Sbírka listin
+        if d.years and year:
+            return year in d.years or (year - 1 in d.years and (d.filed_on or date.min) >= since)
+        return (d.filed_on or date.min) >= since
 
-    reports = [d for d in documents if _has_audit_report(d) and d.number != newest.doc.number and same_year(d)]
+    reports = [d for d in documents if _has_audit_report(d) and d.number != newest.doc.number and recent(d)]
     for doc in sorted(reports, key=lambda d: d.filed_on or date.min, reverse=True)[:1]:
         found = audit_mod.extract(ico, sl.download(ico, doc, refresh=refresh), refresh=refresh, allow_scan=True)
         if found:
             return found | {"document": doc.number}
-    if not any(_has_audit_report(d) for d in documents) and not _has_audit_report(newest.doc):
-        return {"not_in_registry": True}
+    if not reports and not _has_audit_report(newest.doc):
+        older = [d.filed_on.year for d in documents if _has_audit_report(d) and d.filed_on]
+        return {"not_in_registry": True, "last_report_filed": max(older) if older else None}
     return None
 
 

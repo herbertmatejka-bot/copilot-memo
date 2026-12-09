@@ -174,8 +174,11 @@ def evaluate(*, statements: list[Statement], metrics: list[Metric], in05: Metric
             f"({_fmt(age, 1)} roku)", [SourceRef(kind="ares")])
 
     if audit and audit.get("not_in_registry"):
-        add("audit_qualification", "unknown", "ve Sbírce listin není zpráva auditora (menší účetní jednotky "
-            "nemusí mít povinný audit); výrok nelze ověřit")
+        last_rep = audit.get("last_report_filed")
+        add("audit_qualification", "unknown",
+            "ve Sbírce listin není zpráva auditora k posledním závěrkám"
+            + (f" (poslední byla založena v roce {last_rep})" if last_rep else "")
+            + "; menší účetní jednotky nemusí mít povinný audit, výrok nelze ověřit")
     elif not audit:
         add("audit_qualification", "unknown", "zpráva auditora existuje, ale výrok se nepodařilo vytěžit")
     else:

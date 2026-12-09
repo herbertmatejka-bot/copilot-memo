@@ -32,7 +32,7 @@ def test_audit_found_in_separate_filing(monkeypatch):
 def test_no_auditor_report_in_registry(monkeypatch):
     monkeypatch.setattr(pipeline.audit_mod, "extract", lambda *a, **k: None)
     fs = doc("SL33", "účetní závěrka [2025]", [2025], date(2026, 6, 1))
-    assert pipeline._find_audit("1", pipeline.DocResult(doc=fs), [fs]) == {"not_in_registry": True}
+    assert pipeline._find_audit("1", pipeline.DocResult(doc=fs), [fs]) == {"not_in_registry": True, "last_report_filed": None}
 
 
 def test_audited_filing_allows_scanned_pages(monkeypatch):
@@ -43,3 +43,22 @@ def test_audited_filing_allows_scanned_pages(monkeypatch):
     fs = doc("SL91", "účetní závěrka [2024] , výroční zpráva [2024] , zpráva auditora [2024]", [2024], date(2025, 6, 1))
     assert pipeline._find_audit("1", pipeline.DocResult(doc=fs), [fs]) is None  # report exists, not readable
     assert seen["scan"] is True
+
+
+def test_fiscal_year_report_labelled_previous_year(monkeypatch):
+    """STATUS: FY 2024/2025 statements are year 2025, the auditor's report is filed as [2024]."""
+    fs = doc("SL120", "účetní závěrka [2025]", [2025], date(2026, 1, 20))
+    rep = doc("SL119", "výroční zpráva [2024] , zpráva auditora [2024] 2024/2025", [2024], date(2025, 12, 18))
+    monkeypatch.setattr(pipeline.sl, "download", lambda ico, d, refresh=False: [Path(d.number)])
+    monkeypatch.setattr(pipeline.audit_mod, "extract", lambda ico, paths, refresh=False, allow_scan=False:
+                        {"opinion": "bez výhrad"} if paths == [Path("SL119")] else None)
+    assert pipeline._find_audit("1", pipeline.DocResult(doc=fs), [fs, rep])["document"] == "SL119"
+
+
+def test_only_old_auditor_reports_count_as_not_in_registry(monkeypatch):
+    """Mlékárna: last auditor's report filed in 2022, statements for 2025 have none."""
+    monkeypatch.setattr(pipeline.audit_mod, "extract", lambda *a, **k: None)
+    fs = doc("SL38", "účetní závěrka [2025]", [2025], date(2026, 7, 6))
+    old = doc("SL33", "zpráva auditora", [], date(2022, 5, 19))
+    assert pipeline._find_audit("1", pipeline.DocResult(doc=fs), [fs, old]) == {"not_in_registry": True,
+                                                                               "last_report_filed": 2022}

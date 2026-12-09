@@ -66,25 +66,17 @@ def find_scan_pages(path: Path, edge: int = 6) -> list[int]:
     return sorted(set(blank[:edge] + blank[-edge:]))
 
 
-def extract(ico: str, paths: list[Path], *, refresh: bool = False, allow_scan: bool = False) -> dict | None:
-    """allow_scan: the filing is known to contain an auditor's report (doc type says so), so when no
-    text page mentions it, send the scanned pages instead."""
-    best: tuple[Path, list[int]] | None = None
+def _best(paths: list[Path], finder) -> tuple[Path, list[int]] | None:
+    best = None
     for p in paths:
-        if p.suffix.lower() != ".pdf":
-            continue
-        pages = find_audit_pages(p)
-        if pages and (best is None or len(pages) > len(best[1])):
-            best = (p, pages)
-    if best is None and allow_scan:
-        for p in paths:
-            if p.suffix.lower() == ".pdf":
-                pages = find_scan_pages(p)
-                if pages and (best is None or len(pages) > len(best[1])):
-                    best = (p, pages)
-    if best is None:
-        return None
-    path, pages = best
+        if p.suffix.lower() == ".pdf":
+            pages = finder(p)
+            if pages and (best is None or len(pages) > len(best[1])):
+                best = (p, pages)
+    return best
+
+
+def _ask(ico: str, path: Path, pages: list[int], refresh: bool) -> dict | None:
     pdf = subset_pdf(path, pages)
     prompt = llm.load_prompt("extract_audit_notes")
     key = hashlib.sha256(pdf + prompt.encode() + config.model_name().encode()).hexdigest()[:16]
@@ -101,3 +93,18 @@ def extract(ico: str, paths: list[Path], *, refresh: bool = False, allow_scan: b
     page = pages[out.page - 1] + 1 if out.page and 1 <= out.page <= len(pages) else None
     return {"opinion": out.opinion, "going_concern": out.going_concern, "quote": out.quote,
             "page": page, "pdf": path.name}
+
+
+def extract(ico: str, paths: list[Path], *, refresh: bool = False, allow_scan: bool = False) -> dict | None:
+    """Pages that mention the auditor first. allow_scan: the filing is known to contain an auditor's
+    report (its type says so); when the text pages do not hold it (often a scanned signed report, or the
+    words matched in the notes), try the pages without a text layer."""
+    candidates = [_best(paths, find_audit_pages)]
+    if allow_scan:
+        candidates.append(_best(paths, find_scan_pages))
+    for cand in candidates:
+        if cand is not None:
+            found = _ask(ico, *cand, refresh)
+            if found:
+                return found
+    return None
