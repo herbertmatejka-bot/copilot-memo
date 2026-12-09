@@ -16,7 +16,7 @@ import sys
 
 os.environ["CMC_DEMO"] = "1"
 
-from cmc import config, demo, pipeline  # noqa: E402
+from cmc import config, demo, pipeline, run_history  # noqa: E402
 from cmc.sources import ares  # noqa: E402
 
 
@@ -40,7 +40,7 @@ def main() -> int:
             continue
         data = pipeline.gather(ico)
         memo_dir = newest_memo(ico)
-        demo.save(data, memo_dir)
+        demo.save(data, memo_dir, runs=run_history.history(ico))
         years = ",".join(str(s.year) for s in data.statements) or "—"
         print(f"ok     {ico} {row['name'][:40]:40} roky={years:20} memo={'ano' if memo_dir else 'ne'}")
     size = sum(p.stat().st_size for p in config.DEMO_DIR.rglob("*") if p.is_file())

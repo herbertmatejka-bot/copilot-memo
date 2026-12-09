@@ -1,0 +1,246 @@
+[
+ {
+  "id": "20261209-152142",
+  "summary": {
+   "Běh": "09. 12. 2026 15:21",
+   "Model": "anthropic/claude-sonnet-5.5",
+   "Stupeň": "A",
+   "Volání": 9,
+   "Tokeny vstup": 29105,
+   "Tokeny výstup": 9442,
+   "Tokeny z cache": 0,
+   "Extrakce ($)": 0.0522,
+   "Memo ($)": 0.1004,
+   "Cena ($)": 0.1526
+  },
+  "calls": [
+   {
+    "label": "extract 26350513 C 14661/SL36/KSPL",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 7481,
+    "output_tokens": 1115,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.026112,
+    "seconds": 6.53,
+    "attempt": 1
+   },
+   {
+    "label": "extract 26350513 C 14661/SL29/KSPL",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 7479,
+    "output_tokens": 1115,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.026108,
+    "seconds": 6.06,
+    "attempt": 1
+   },
+   {
+    "label": "memo profile",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 1127,
+    "output_tokens": 631,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.008564,
+    "seconds": 5.22,
+    "attempt": 1
+   },
+   {
+    "label": "memo loan",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 860,
+    "output_tokens": 430,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.00602,
+    "seconds": 4.08,
+    "attempt": 1
+   },
+   {
+    "label": "memo financials",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 6228,
+    "output_tokens": 1566,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.028116,
+    "seconds": 9.94,
+    "attempt": 1
+   },
+   {
+    "label": "memo debt_service",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 1608,
+    "output_tokens": 1266,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.015876,
+    "seconds": 9.33,
+    "attempt": 1
+   },
+   {
+    "label": "memo risks",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 1571,
+    "output_tokens": 859,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.011732,
+    "seconds": 6.64,
+    "attempt": 1
+   },
+   {
+    "label": "memo covenants",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 917,
+    "output_tokens": 1094,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.012774,
+    "seconds": 8.34,
+    "attempt": 1
+   },
+   {
+    "label": "memo summary",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 1834,
+    "output_tokens": 1366,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.017328,
+    "seconds": 8.45,
+    "attempt": 1
+   }
+  ]
+ },
+ {
+  "id": "20261209-150413",
+  "summary": {
+   "Běh": "09. 12. 2026 15:04",
+   "Model": "anthropic/claude-sonnet-5.5",
+   "Stupeň": "A",
+   "Volání": 12,
+   "Tokeny vstup": 59215,
+   "Tokeny výstup": 11099,
+   "Tokeny z cache": 0,
+   "Extrakce ($)": 0.1014,
+   "Memo ($)": 0.128,
+   "Cena ($)": 0.2294
+  },
+  "calls": [
+   {
+    "label": "extract 26350513 C 14661/SL37/KSPL",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 11263,
+    "output_tokens": 1489,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.037416,
+    "seconds": 8.03,
+    "attempt": 1
+   },
+   {
+    "label": "extract 26350513 C 14661/SL36/KSPL",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 12282,
+    "output_tokens": 475,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.029314,
+    "seconds": 3.83,
+    "attempt": 1
+   },
+   {
+    "label": "extract 26350513 C 14661/SL29/KSPL",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 12263,
+    "output_tokens": 429,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.028816,
+    "seconds": 3.19,
+    "attempt": 1
+   },
+   {
+    "label": "audit 26350513",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 2717,
+    "output_tokens": 44,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.005874,
+    "seconds": 1.06,
+    "attempt": 1
+   },
+   {
+    "label": "memo profile",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 1127,
+    "output_tokens": 707,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.009324,
+    "seconds": 5.47,
+    "attempt": 1
+   },
+   {
+    "label": "memo loan",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 860,
+    "output_tokens": 480,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.00652,
+    "seconds": 3.95,
+    "attempt": 1
+   },
+   {
+    "label": "memo financials",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 6327,
+    "output_tokens": 1363,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.026284,
+    "seconds": 9.88,
+    "attempt": 1
+   },
+   {
+    "label": "memo financials (oprava)",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 6446,
+    "output_tokens": 1809,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.030982,
+    "seconds": 11.97,
+    "attempt": 1
+   },
+   {
+    "label": "memo debt_service",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 1608,
+    "output_tokens": 1141,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.014626,
+    "seconds": 8.47,
+    "attempt": 1
+   },
+   {
+    "label": "memo risks",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 1571,
+    "output_tokens": 872,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.011862,
+    "seconds": 7.75,
+    "attempt": 1
+   },
+   {
+    "label": "memo covenants",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 917,
+    "output_tokens": 1140,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.013234,
+    "seconds": 8.75,
+    "attempt": 1
+   },
+   {
+    "label": "memo summary",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 1834,
+    "output_tokens": 1150,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.015168,
+    "seconds": 7.3,
+    "attempt": 1
+   }
+  ]
+ }
+]

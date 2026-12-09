@@ -58,3 +58,10 @@ def test_demo_mode_blocks_llm_and_network(monkeypatch):
         llm.client()
     with pytest.raises(http.FetchError):
         http.request("GET", "https://ares.gov.cz/")
+
+
+def test_snapshot_keeps_run_history(tmp_path):
+    runs = [{"id": "20261209-145502", "summary": {"Cena ($)": 0.33}, "calls": [{"label": "extract x"}]}]
+    demo.save(make_data(), None, root=tmp_path, runs=runs)
+    assert demo.load_runs("27082440", root=tmp_path) == runs
+    assert demo.load_runs("12345678", root=tmp_path) == []

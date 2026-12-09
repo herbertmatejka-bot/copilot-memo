@@ -14,7 +14,7 @@ import sys
 import time
 from datetime import datetime
 
-from cmc import config, llm, pipeline
+from cmc import config, llm, pipeline, run_history
 from cmc.extraction.fields import FIELD_NAMES
 from cmc.extraction.llm_extract import inspect_pdf
 from cmc.models import LoanRequest
@@ -126,6 +126,8 @@ def main() -> int:
             rec["error"] = str(exc)[:300]
         rec["seconds"] = round(time.monotonic() - t0, 1)
         rec["cost_usd"] = llm.usage.summary()["total_cost_usd"]
+        if not rec.get("memo_dir"):  # memo generation records its own run; keep paid extraction too
+            run_history.record(ico, llm.usage.summary()["calls"], {"failure": rec.get("failure")})
         results.append(rec)
         print(f"{rec['stage']:8} {ico} {rec['name'][:40]:40} grade={rec.get('grade', '—')} "
               f"{rec.get('failure') or ''}", flush=True)

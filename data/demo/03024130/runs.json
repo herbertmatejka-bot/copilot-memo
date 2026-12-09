@@ -1,0 +1,186 @@
+[
+ {
+  "id": "20261209-151621",
+  "summary": {
+   "Běh": "09. 12. 2026 15:16",
+   "Model": "anthropic/claude-sonnet-5.5",
+   "Stupeň": "B",
+   "Volání": 7,
+   "Tokeny vstup": 14407,
+   "Tokeny výstup": 7070,
+   "Tokeny z cache": 0,
+   "Extrakce ($)": 0,
+   "Memo ($)": 0.0995,
+   "Cena ($)": 0.0995
+  },
+  "calls": [
+   {
+    "label": "memo profile",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 1132,
+    "output_tokens": 812,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.010384,
+    "seconds": 6.61,
+    "attempt": 1
+   },
+   {
+    "label": "memo loan",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 860,
+    "output_tokens": 455,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.00627,
+    "seconds": 3.94,
+    "attempt": 1
+   },
+   {
+    "label": "memo financials",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 6220,
+    "output_tokens": 1599,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.02843,
+    "seconds": 10.67,
+    "attempt": 1
+   },
+   {
+    "label": "memo debt_service",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 1617,
+    "output_tokens": 918,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.012414,
+    "seconds": 7.09,
+    "attempt": 1
+   },
+   {
+    "label": "memo risks",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 1687,
+    "output_tokens": 922,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.012594,
+    "seconds": 7.72,
+    "attempt": 1
+   },
+   {
+    "label": "memo covenants",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 929,
+    "output_tokens": 1006,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.011918,
+    "seconds": 7.59,
+    "attempt": 1
+   },
+   {
+    "label": "memo summary",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 1962,
+    "output_tokens": 1358,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.017504,
+    "seconds": 8.95,
+    "attempt": 1
+   }
+  ]
+ },
+ {
+  "id": "20261209-145707",
+  "summary": {
+   "Běh": "09. 12. 2026 14:57",
+   "Model": "anthropic/claude-sonnet-5.5",
+   "Stupeň": "B",
+   "Volání": 8,
+   "Tokeny vstup": 76211,
+   "Tokeny výstup": 13817,
+   "Tokeny z cache": 0,
+   "Extrakce ($)": 0.1878,
+   "Memo ($)": 0.1028,
+   "Cena ($)": 0.2906
+  },
+  "calls": [
+   {
+    "label": "extract 03024130 C 226550/SL53/MSPH",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 61804,
+    "output_tokens": 6421,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.187818,
+    "seconds": 64.11,
+    "attempt": 1
+   },
+   {
+    "label": "memo profile",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 1132,
+    "output_tokens": 927,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.011534,
+    "seconds": 7.67,
+    "attempt": 1
+   },
+   {
+    "label": "memo loan",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 860,
+    "output_tokens": 431,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.00603,
+    "seconds": 3.75,
+    "attempt": 1
+   },
+   {
+    "label": "memo financials",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 6220,
+    "output_tokens": 1751,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.02995,
+    "seconds": 11.39,
+    "attempt": 1
+   },
+   {
+    "label": "memo debt_service",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 1617,
+    "output_tokens": 983,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.013064,
+    "seconds": 7.27,
+    "attempt": 1
+   },
+   {
+    "label": "memo risks",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 1687,
+    "output_tokens": 885,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.012224,
+    "seconds": 6.64,
+    "attempt": 1
+   },
+   {
+    "label": "memo covenants",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 929,
+    "output_tokens": 934,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.011198,
+    "seconds": 7.62,
+    "attempt": 1
+   },
+   {
+    "label": "memo summary",
+    "model": "anthropic/claude-sonnet-5.5",
+    "input_tokens": 1962,
+    "output_tokens": 1485,
+    "cache_read_tokens": 0,
+    "cost_usd": 0.018774,
+    "seconds": 10.06,
+    "attempt": 1
+   }
+  ]
+ }
+]

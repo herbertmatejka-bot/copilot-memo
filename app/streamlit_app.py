@@ -11,7 +11,7 @@ from datetime import date
 import pandas as pd
 import streamlit as st
 
-from cmc import config, demo, llm, pipeline
+from cmc import config, demo, llm, pipeline, run_history
 from cmc.analytics import in05 as in05_mod, metrics as metrics_mod, scorecard, signals as signals_mod
 from cmc.extraction.fields import FIELDS
 from cmc.models import LoanRequest
@@ -141,6 +141,8 @@ elif submitted:
             except Exception as exc:
                 st.error(f"Generování memo selhalo: {type(exc).__name__}: {exc}")
         st.session_state["timings"] = timer.finish()
+        if st.session_state.get("memo") is None:
+            run_history.record(result.ico, llm.usage.summary()["calls"], {"note": "běh bez memo"})
         status.update(label="Hotovo" if not result.errors else "Dokončeno s chybami",
                       state="complete" if not result.errors else "error", expanded=False)
     st.session_state["result"] = result
@@ -494,3 +496,23 @@ with tab_run:
         st.write("Verze promptů:", u["prompt_versions"])
     if u.get("calls"):
         st.dataframe(pd.DataFrame(u["calls"]), hide_index=True, width="stretch")
+
+    if result is not None:
+        st.subheader(f"Historie běhů – {result.profile.name if result.profile else result.ico}")
+        runs = demo.load_runs(result.ico) if DEMO else run_history.history(result.ico)
+        if not runs:
+            st.caption("Pro tuto firmu zatím není uložený žádný běh s voláním AI.")
+        else:
+            table = pd.DataFrame([r["summary"] for r in runs])
+            st.dataframe(table, hide_index=True, width="stretch", column_config={
+                c: st.column_config.NumberColumn(format="$%.3f") for c in ("Extrakce ($)", "Memo ($)", "Cena ($)")})
+            c = st.columns(3)
+            c[0].metric("Běhů", len(runs))
+            c[1].metric("Tokeny vstup / výstup celkem",
+                        f"{int(table['Tokeny vstup'].sum()):,} / {int(table['Tokeny výstup'].sum()):,}".replace(",", " "))
+            c[2].metric("Cena celkem", f"${table['Cena ($)'].sum():.2f}")
+            st.caption("Extrakce výkazů se ukládá do cache: běh, který ji načte z cache, za ni neplatí "
+                       "(Extrakce = 0 $). Plnou cenu memo od nuly ukazuje první běh u firmy.")
+            for r in runs:
+                with st.expander(f"Volání v běhu {r['summary']['Běh']}"):
+                    st.dataframe(pd.DataFrame(r["calls"]), hide_index=True, width="stretch")

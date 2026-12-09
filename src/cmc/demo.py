@@ -90,7 +90,8 @@ def load(d: dict) -> DataResult:
     )
 
 
-def save(data: DataResult, memo_dir: Path | None = None, root: Path | None = None) -> Path:
+def save(data: DataResult, memo_dir: Path | None = None, root: Path | None = None,
+         runs: list[dict] | None = None) -> Path:
     """Write the snapshot (and copy the memo files from a runs/ directory, if given)."""
     target = (root or config.DEMO_DIR) / data.ico
     target.mkdir(parents=True, exist_ok=True)
@@ -109,7 +110,14 @@ def save(data: DataResult, memo_dir: Path | None = None, root: Path | None = Non
             meta = {k: run.get(k) for k in ("loan", "grade", "model", "provider")}
         meta["generated_at"] = memo_dir.name  # runs/{ico}/{YYYYmmdd-HHMMSS}
         (memo_target / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
+    if runs is not None:  # run history (tokens, cost) for the Běh tab
+        (target / "runs.json").write_text(json.dumps(runs, ensure_ascii=False, indent=1), encoding="utf-8")
     return target
+
+
+def load_runs(ico: str, root: Path | None = None) -> list[dict]:
+    path = (root or config.DEMO_DIR) / ico / "runs.json"
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
 
 
 def available(root: Path | None = None) -> list[dict]:
