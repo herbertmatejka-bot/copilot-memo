@@ -62,3 +62,13 @@ def test_only_old_auditor_reports_count_as_not_in_registry(monkeypatch):
     old = doc("SL33", "zpráva auditora", [], date(2022, 5, 19))
     assert pipeline._find_audit("1", pipeline.DocResult(doc=fs), [fs, old]) == {"not_in_registry": True,
                                                                                "last_report_filed": 2022}
+
+
+def test_never_borrows_opinion_of_another_year(monkeypatch):
+    """Velká Pecka: the newest filing lists an auditor's report; an older year's report must not be used."""
+    fs = doc("SL57", "účetní závěrka [2024] , zpráva auditora [2024] 1.5.2024 - 30.4.2025", [2024], date(2026, 2, 18))
+    old = doc("SL54", "účetní závěrka [2023] , zpráva auditora [2023]", [2023], date(2025, 3, 1))
+    monkeypatch.setattr(pipeline.sl, "download", lambda *a, **k: [Path("old.pdf")])
+    monkeypatch.setattr(pipeline.audit_mod, "extract", lambda ico, paths, refresh=False, allow_scan=False:
+                        {"opinion": "bez výhrad"} if paths == [Path("old.pdf")] else None)
+    assert pipeline._find_audit("1", pipeline.DocResult(doc=fs, files=[Path("new.pdf")]), [fs, old]) is None

@@ -83,8 +83,8 @@ def _find_audit(ico: str, newest: DocResult, documents: list[FilingDocument], *,
     'zpráva auditora' filing for the same year. {"not_in_registry": True} when Sbírka listin holds
     no auditor's report at all (smaller entities need no statutory audit)."""
     found = audit_mod.extract(ico, newest.files, refresh=refresh, allow_scan=_has_audit_report(newest.doc))
-    if found:
-        return found
+    if found or _has_audit_report(newest.doc):
+        return found  # the newest filing holds the report: never borrow another year's opinion
     year = max(newest.doc.years) if newest.doc.years else None
     since = (newest.doc.filed_on or date.min) - timedelta(days=400)  # undated reports: filed around then
 

@@ -48,6 +48,28 @@ def find_audit_pages(path: Path, limit: int = 8) -> list[int]:
     return sorted(pages)[:limit]
 
 
+def _blank_pages(path: Path) -> list[int]:
+    try:
+        reader = PdfReader(path)
+    except Exception:
+        return []
+    out = []
+    for i, page in enumerate(reader.pages):
+        try:
+            text = page.extract_text() or ""
+        except Exception:
+            text = ""
+        if len(text.strip()) < 100:
+            out.append(i)
+    return out
+
+
+def find_other_scan_pages(path: Path, edge: int = 6, limit: int = 60) -> list[int]:
+    """Scanned pages in the middle of the file (a fully scanned annual report), after the edges failed."""
+    blank = _blank_pages(path)
+    return [p for p in blank if p not in set(blank[:edge] + blank[-edge:])][:limit]
+
+
 def find_scan_pages(path: Path, edge: int = 6) -> list[int]:
     """Pages without a text layer at the start and end of the file. An auditor's report is often a
     scanned signed document bound before or after the (text) statements."""
@@ -101,7 +123,7 @@ def extract(ico: str, paths: list[Path], *, refresh: bool = False, allow_scan: b
     words matched in the notes), try the pages without a text layer."""
     candidates = [_best(paths, find_audit_pages)]
     if allow_scan:
-        candidates.append(_best(paths, find_scan_pages))
+        candidates += [_best(paths, find_scan_pages), _best(paths, find_other_scan_pages)]
     for cand in candidates:
         if cand is not None:
             found = _ask(ico, *cand, refresh)
