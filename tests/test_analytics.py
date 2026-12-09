@@ -212,3 +212,12 @@ def test_covenants_add_drawdown_condition_when_repayment_unverified():
     c = covenants.propose(None, repayment_unverified=True)
     assert len(c) == 4 and c[3].startswith("Podmínka čerpání: před čerpáním doložit výkaz zisku a ztráty")
     assert len(covenants.propose(None)) == 3
+
+
+def test_fiscal_year_is_explained_in_late_filing_signal():
+    """Liberty Ostrava: FY 1. 4. 2021 – 31. 3. 2022 is year 2022 in statements, 2021 in Sbírka listin."""
+    s = stmt(2022, period_end=date(2022, 3, 31))
+    sig = run_signals([s], documents=[FilingDocument(number="SL238", doc_type="účetní závěrka [2021]", years=[2021],
+                                                     received_on=date(2023, 11, 21), detail_url="u", is_financial=True)])
+    ev = sig["late_or_missing_filing"].evidence
+    assert sig["late_or_missing_filing"].status == "triggered" and "končící 31. 3. 2022, ve výkazech rok 2022" in ev

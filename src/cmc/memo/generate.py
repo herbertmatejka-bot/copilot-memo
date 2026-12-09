@@ -43,16 +43,46 @@ SEVERITY_CZ = {"high": "vysoká", "medium": "střední", "low": "nízká"}
 
 
 def _missing_reason(a: AnalysisResult, name: str, year: int) -> str:
+    """The concrete reason a metric is missing: look at its inputs first, generic text last."""
     s = next((x for x in a.statements if x.year == year), None)
-    if s is not None and s.abbreviated:
-        return "závěrka je ve zkráceném rozsahu nebo bez výkazu zisku a ztráty"
-    reasons = {
+    if s is None:
+        return "výkazy za tento rok nejsou k dispozici"
+    no_pl = M.revenue(s) is None and s.operating_profit is None
+    if no_pl and name in ("revenue", "revenue_growth", "ebitda", "ebitda_margin", "ebit_margin", "roe",
+                          "net_debt_ebitda", "interest_cover", "dso", "dio", "dpo"):
+        return "závěrka neobsahuje výkaz zisku a ztráty"
+    specific = {
         "revenue_growth": "chybí tržby předchozího roku",
-        "net_debt_ebitda": "EBITDA není kladná nebo chybí údaje o dluhu",
-        "interest_cover": "firma nevykazuje nákladové úroky" if s and s.interest_expense == 0 else "chybí VZZ",
-        "roe": "vlastní kapitál není kladný",
+        "ebitda": "chybí provozní výsledek nebo odpisy",
+        "ebitda_margin": "chybí provozní výsledek nebo odpisy",
+        "net_debt": "zkrácená rozvaha neuvádí bankovní úvěry" if M.financial_debt(s) is None else "chybí peněžní prostředky",
+        "net_debt_ebitda": ("zkrácená rozvaha neuvádí bankovní úvěry" if M.financial_debt(s) is None
+                            else "EBITDA není kladná nebo chybí"),
+        "interest_cover": ("firma nevykazuje nákladové úroky" if s.interest_expense == 0
+                           else "nákladové úroky nejsou ve výkazech uvedeny"),
+        "roe": "vlastní kapitál není kladný" if (s.equity or 0) <= 0 else "chybí výsledek hospodaření",
+        "quick_ratio": "chybí zásoby nebo krátkodobé závazky",
+        "dso": "výkazy neuvádějí pohledávky z obchodních vztahů",
+        "dpo": "výkazy neuvádějí závazky z obchodních vztahů",
+        "dio": "výkazy neuvádějí zásoby",
     }
-    return reasons.get(name, "chybí vstupní údaj ve výkazech")
+    if name in specific:
+        return specific[name]
+    if s.abbreviated:
+        return "závěrka je ve zkráceném rozsahu"
+    return "chybí vstupní údaj ve výkazech"
+
+
+def _dscr_note(a: AnalysisResult, key: str) -> dict:
+    """Explain scenarios that look identical to the base case, so the text does not call them suspicious."""
+    base, v = a.sensitivity.get("dscr_base"), a.sensitivity.get(key)
+    if key == "dscr_base" or base is None or v is None or fmt.num(base, 2) != fmt.num(v, 2):
+        return {}
+    if key == "dscr_conservative":
+        return {"note": "krátkodobé bankovní úvěry jsou ve výkazech nulové, proto se shoduje se základním scénářem"}
+    if key == "dscr_rate_plus_2":
+        return {"note": "vliv vyšší sazby je menší než zobrazená přesnost (dvě desetinná místa)"}
+    return {}
 
 
 def _dscr_missing_reason(a: AnalysisResult, key: str) -> str:
@@ -120,6 +150,7 @@ def facts(a: AnalysisResult, data: DataResult, loan: LoanRequest) -> dict:
                 | ({} if a.in05 is not None else {"missing_reason": "chybí údaje z rozvahy nebo VZZ"}),
         "dscr": {k: {"label": SENS_LABELS[k], "display": fmt.metric_display(v, "x"), "ref": "[Výpočet: DSCR]"}
                     | ({} if v is not None else {"missing_reason": _dscr_missing_reason(a, k)})
+                    | _dscr_note(a, k)
                  for k, v in a.sensitivity.items()},
         "min_dscr": {"display": f"{fmt.num(config.rules()['covenants']['min_dscr'], 1)}x", "ref": "[Výpočet: kovenant]"},
         "signals_triggered": [{"label": S.LABELS[s.code], "severity": SEVERITY_CZ[s.severity],
@@ -129,7 +160,7 @@ def facts(a: AnalysisResult, data: DataResult, loan: LoanRequest) -> dict:
         "grade": {"display": a.grade, "points": f"{a.score_points} bodů", "ref": "[Výpočet: scorecard]",
                   "recommendation": scorecard.RECOMMENDATION[a.grade]}
                  | ({"note": a.grade_note} if a.grade_note else {}),
-        "covenants": a.covenants,
+        "covenants": [{"text": c, "ref": "[Výpočet: kovenant]"} for c in a.covenants],
         "data_warnings": a.data_warnings,
     }
 

@@ -153,8 +153,12 @@ def evaluate(*, statements: list[Statement], metrics: list[Metric], in05: Metric
             if y >= today.year - 4 and arrived and _months(date(y, 12, 31), arrived) > months_cfg:
                 late.append(f"{y} došla {arrived.day}. {arrived.month}. {arrived.year}")
         if overdue:
+            fy = ""
+            if last and last.period_end and (last.period_end.month, last.period_end.day) != (12, 31):
+                pe = last.period_end
+                fy = f" (hospodářský rok končící {pe.day}. {pe.month}. {pe.year}, ve výkazech rok {last.year})"
             add("late_or_missing_filing", "triggered",
-                f"poslední závěrka ve Sbírce listin je za rok {latest_year}; novější chybí")
+                f"poslední závěrka ve Sbírce listin je za rok {latest_year}{fy}; novější chybí")
         elif late:
             add("late_or_missing_filing", "triggered", "závěrka podána po lhůtě: " + "; ".join(sorted(set(late))))
         else:
@@ -169,8 +173,11 @@ def evaluate(*, statements: list[Statement], metrics: list[Metric], in05: Metric
             f"firma vznikla {profile.founded.day}. {profile.founded.month}. {profile.founded.year} "
             f"({_fmt(age, 1)} roku)", [SourceRef(kind="ares")])
 
-    if not audit:
-        add("audit_qualification", "unknown", "výrok auditora nebyl vyhodnocen")
+    if audit and audit.get("not_in_registry"):
+        add("audit_qualification", "unknown", "ve Sbírce listin není zpráva auditora (menší účetní jednotky "
+            "nemusí mít povinný audit); výrok nelze ověřit")
+    elif not audit:
+        add("audit_qualification", "unknown", "zpráva auditora existuje, ale výrok se nepodařilo vytěžit")
     else:
         bad = audit.get("opinion") in ("s výhradou", "záporný", "odmítnutí") or audit.get("going_concern")
         add("audit_qualification", "triggered" if bad else "ok",

@@ -8,7 +8,7 @@ from __future__ import annotations
 import hashlib
 import logging
 from dataclasses import dataclass, field
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 from typing import Callable
 
@@ -71,6 +71,34 @@ def _xml_ground_truth(paths: list[Path]) -> dict[int, Statement]:
             if parsed:
                 return {s.year: s for s in parsed}
     return {}
+
+
+def _has_audit_report(doc: FilingDocument) -> bool:
+    return "auditor" in doc.doc_type.lower()
+
+
+def _find_audit(ico: str, newest: DocResult, documents: list[FilingDocument], *,
+                refresh: bool = False) -> dict | None:
+    """Auditor's opinion for the newest statements: in their own filing, else in a separate
+    'zpráva auditora' filing for the same year. {"not_in_registry": True} when Sbírka listin holds
+    no auditor's report at all (smaller entities need no statutory audit)."""
+    found = audit_mod.extract(ico, newest.files, refresh=refresh, allow_scan=_has_audit_report(newest.doc))
+    if found:
+        return found
+    year = max(newest.doc.years) if newest.doc.years else None
+    since = (newest.doc.filed_on or date.min) - timedelta(days=400)  # undated reports: filed around then
+
+    def same_year(d: FilingDocument) -> bool:
+        return year in d.years if d.years and year else (d.filed_on or date.min) >= since
+
+    reports = [d for d in documents if _has_audit_report(d) and d.number != newest.doc.number and same_year(d)]
+    for doc in sorted(reports, key=lambda d: d.filed_on or date.min, reverse=True)[:1]:
+        found = audit_mod.extract(ico, sl.download(ico, doc, refresh=refresh), refresh=refresh, allow_scan=True)
+        if found:
+            return found | {"document": doc.number}
+    if not any(_has_audit_report(d) for d in documents) and not _has_audit_report(newest.doc):
+        return {"not_in_registry": True}
+    return None
 
 
 def gather(ico: str, *, years: int = 3, uploads: list[tuple[str, bytes]] | None = None,
@@ -141,11 +169,11 @@ def gather(ico: str, *, years: int = 3, uploads: list[tuple[str, bytes]] | None 
         res.docs.append(dr)
 
     if extract:
-        newest = next((dr for dr in res.docs if dr.extraction), None)
+        newest = next((dr for dr in res.docs if dr.extraction and dr.extraction in exts), None)
         if newest is not None:
             progress("Výrok auditora (AI)")
             try:
-                res.audit = audit_mod.extract(ico, newest.files)
+                res.audit = _find_audit(ico, newest, res.all_documents, refresh=refresh)
             except Exception as exc:
                 res.warnings.append(f"Výrok auditora se nepodařilo zjistit: {type(exc).__name__}")
 
@@ -205,6 +233,11 @@ def analyze(data: DataResult, loan: LoanRequest, *, nace2: str | None = None,
     unknown = [signals.LABELS[s.code] for s in sigs if s.status == "unknown"]
     if unknown:
         warnings.append(f"Neověřené signály ({len(unknown)}): " + ", ".join(unknown))
+    if last.period_end and (last.period_end.month, last.period_end.day) != (12, 31):
+        pe = last.period_end
+        warnings.append(f"Hospodářský rok: poslední období končí {pe.day}. {pe.month}. {pe.year}. Roky v tabulkách "
+                        f"jsou označeny podle konce období ({last.year}); Sbírka listin vede tutéž závěrku "
+                        f"pod rokem začátku období ({last.year - 1}). Jde o tutéž závěrku, ne o chybějící data.")
     if last.abbreviated:
         warnings.append(f"Výkazy za rok {last.year} jsou ve zkráceném rozsahu nebo bez VZZ – "
                         "ukazatele z VZZ nejsou k dispozici")

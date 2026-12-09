@@ -48,7 +48,27 @@ def find_audit_pages(path: Path, limit: int = 8) -> list[int]:
     return sorted(pages)[:limit]
 
 
-def extract(ico: str, paths: list[Path], *, refresh: bool = False) -> dict | None:
+def find_scan_pages(path: Path, edge: int = 6) -> list[int]:
+    """Pages without a text layer at the start and end of the file. An auditor's report is often a
+    scanned signed document bound before or after the (text) statements."""
+    try:
+        reader = PdfReader(path)
+    except Exception:
+        return []
+    blank = []
+    for i, page in enumerate(reader.pages):
+        try:
+            text = page.extract_text() or ""
+        except Exception:
+            text = ""
+        if len(text.strip()) < 100:
+            blank.append(i)
+    return sorted(set(blank[:edge] + blank[-edge:]))
+
+
+def extract(ico: str, paths: list[Path], *, refresh: bool = False, allow_scan: bool = False) -> dict | None:
+    """allow_scan: the filing is known to contain an auditor's report (doc type says so), so when no
+    text page mentions it, send the scanned pages instead."""
     best: tuple[Path, list[int]] | None = None
     for p in paths:
         if p.suffix.lower() != ".pdf":
@@ -56,6 +76,12 @@ def extract(ico: str, paths: list[Path], *, refresh: bool = False) -> dict | Non
         pages = find_audit_pages(p)
         if pages and (best is None or len(pages) > len(best[1])):
             best = (p, pages)
+    if best is None and allow_scan:
+        for p in paths:
+            if p.suffix.lower() == ".pdf":
+                pages = find_scan_pages(p)
+                if pages and (best is None or len(pages) > len(best[1])):
+                    best = (p, pages)
     if best is None:
         return None
     path, pages = best
