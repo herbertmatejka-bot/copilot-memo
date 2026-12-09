@@ -94,6 +94,9 @@ def main() -> int:
           "| Metrika | Hodnota | Poznámka |", "|---|---:|---|"] + [f"| {a} | {b} | {c} |" for a, b, c in rows]
     md += ["", "Přesnost extrakce se měří jen u závěrek podaných přes daňový portál, kde je ve Sbírce listin "
            "i strukturované XML (ground truth: `data/ground_truth/gt.csv`)."]
+    notes = ROOT / "eval" / "manual_notes.md"  # hand-written context, e.g. full uncached cost
+    if notes.exists():
+        md += ["", notes.read_text(encoding="utf-8").strip()]
     OUT_MD.write_text("\n".join(md) + "\n", encoding="utf-8")
     print("\n".join(md))
     return 0
